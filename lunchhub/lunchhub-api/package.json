@@ -1,0 +1,13 @@
+{
+  "name": "lunchhub-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend LunchHub (đặt suất ăn trưa văn phòng) cho Mock Project React Native",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "start:test": "API_DELAY_MS=0 API_ALLOW_RESET=1 node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

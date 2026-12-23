@@ -1,0 +1,16 @@
+services:
+  gearlend-api:
+    build: .
+    ports:
+      - "${PORT:-4100}:4100"
+    environment:
+      API_DELAY_MS: ${API_DELAY_MS:-0}
+      API_JWT_SECRET: ${API_JWT_SECRET:-change-me-on-server}
+      API_PUBLIC_URL: ${API_PUBLIC_URL:-}
+      API_TZ_OFFSET_MIN: ${API_TZ_OFFSET_MIN:-420}
+    volumes:
+      - gearlend-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  gearlend-data:

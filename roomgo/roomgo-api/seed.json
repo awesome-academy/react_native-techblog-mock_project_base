@@ -1,0 +1,475 @@
+{
+ "users": [
+  {
+   "id": 1,
+   "name": "Nguyễn Văn An",
+   "email": "an@roomgo.dev",
+   "role": "employee",
+   "department": "Phòng Kinh doanh",
+   "phone": "0901234561",
+   "reminderMinutes": 15
+  },
+  {
+   "id": 2,
+   "name": "Trần Thị Bình",
+   "email": "binh@roomgo.dev",
+   "role": "employee",
+   "department": "Phòng Nhân sự",
+   "phone": null,
+   "reminderMinutes": 10
+  },
+  {
+   "id": 3,
+   "name": "Lê Minh Chi",
+   "email": "chi@roomgo.dev",
+   "role": "employee",
+   "department": "Phòng Kỹ thuật",
+   "phone": "0901234563",
+   "reminderMinutes": 10
+  },
+  {
+   "id": 4,
+   "name": "Phạm Quốc Dũng",
+   "email": "dung@roomgo.dev",
+   "role": "employee",
+   "department": "Phòng Marketing",
+   "phone": "0901234564",
+   "reminderMinutes": 5
+  },
+  {
+   "id": 5,
+   "name": "Võ Thị Hoa",
+   "email": "hoa@roomgo.dev",
+   "role": "room_admin",
+   "department": "Hành chính",
+   "phone": "0901234565",
+   "reminderMinutes": 10
+  },
+  {
+   "id": 6,
+   "name": "Đặng Gia Khánh",
+   "email": "khanh@roomgo.dev",
+   "role": "room_admin",
+   "department": "Hành chính",
+   "phone": "0901234566",
+   "reminderMinutes": 10
+  }
+ ],
+ "rooms": [
+  {
+   "id": 1,
+   "code": "RG-5-HALONG",
+   "name": "Hạ Long",
+   "floor": 5,
+   "capacity": 6,
+   "equipment": [
+    "tv",
+    "whiteboard"
+   ],
+   "requiresApproval": false,
+   "description": "Phòng họp nhỏ cạnh khu Kinh doanh"
+  },
+  {
+   "id": 2,
+   "code": "RG-5-SAPA",
+   "name": "Sa Pa",
+   "floor": 5,
+   "capacity": 4,
+   "equipment": [
+    "whiteboard"
+   ],
+   "requiresApproval": false,
+   "description": "Phòng 4 chỗ, hợp phỏng vấn và họp nhanh"
+  },
+  {
+   "id": 3,
+   "code": "RG-5-HUE",
+   "name": "Huế",
+   "floor": 5,
+   "capacity": 10,
+   "equipment": [
+    "projector",
+    "whiteboard",
+    "video_conf"
+   ],
+   "requiresApproval": false,
+   "description": "Phòng họp chính tầng 5"
+  },
+  {
+   "id": 4,
+   "code": "RG-6-HOIAN",
+   "name": "Hội An",
+   "floor": 6,
+   "capacity": 8,
+   "equipment": [
+    "projector",
+    "speakerphone"
+   ],
+   "requiresApproval": false,
+   "description": "Phòng họp có loa hội nghị"
+  },
+  {
+   "id": 5,
+   "code": "RG-6-DALAT",
+   "name": "Đà Lạt",
+   "floor": 6,
+   "capacity": 2,
+   "equipment": [
+    "tv"
+   ],
+   "requiresApproval": false,
+   "description": "Buồng gọi điện 2 chỗ"
+  },
+  {
+   "id": 6,
+   "code": "RG-6-SAIGON",
+   "name": "Sài Gòn",
+   "floor": 6,
+   "capacity": 30,
+   "equipment": [
+    "projector",
+    "video_conf",
+    "speakerphone",
+    "whiteboard"
+   ],
+   "requiresApproval": true,
+   "description": "Hội trường; đặt phải chờ Hành chính duyệt"
+  },
+  {
+   "id": 7,
+   "code": "RG-7-MEKONG",
+   "name": "Mê Kông",
+   "floor": 7,
+   "capacity": 12,
+   "equipment": [
+    "tv",
+    "video_conf"
+   ],
+   "requiresApproval": true,
+   "description": "Phòng họp ban giám đốc; đặt phải chờ Hành chính duyệt"
+  }
+ ],
+ "bookings": [
+  {
+   "id": 1,
+   "roomId": 3,
+   "organizerId": 1,
+   "title": "Họp nhóm Kinh doanh hằng tuần",
+   "at": {
+    "day": -7,
+    "time": "09:00"
+   },
+   "durationMin": 60,
+   "status": "completed",
+   "attendeeIds": [
+    2
+   ],
+   "seriesId": 1
+  },
+  {
+   "id": 2,
+   "roomId": 4,
+   "organizerId": 3,
+   "title": "Review thiết kế hệ thống",
+   "at": {
+    "day": -3,
+    "time": "15:00"
+   },
+   "durationMin": 60,
+   "status": "completed",
+   "attendeeIds": [
+    4
+   ]
+  },
+  {
+   "id": 3,
+   "roomId": 1,
+   "organizerId": 1,
+   "title": "Gọi khách hàng Minh Phát",
+   "at": {
+    "day": -2,
+    "time": "10:00"
+   },
+   "durationMin": 30,
+   "status": "cancelled",
+   "attendeeIds": [],
+   "cancelReason": "Khách dời lịch"
+  },
+  {
+   "id": 4,
+   "roomId": 1,
+   "organizerId": 1,
+   "title": "Lập kế hoạch quý",
+   "at": {
+    "day": -1,
+    "time": "09:00"
+   },
+   "durationMin": 60,
+   "status": "completed",
+   "attendeeIds": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": 5,
+   "roomId": 2,
+   "organizerId": 2,
+   "title": "Phỏng vấn ứng viên",
+   "at": {
+    "day": -1,
+    "time": "14:00"
+   },
+   "durationMin": 60,
+   "status": "no_show",
+   "attendeeIds": []
+  },
+  {
+   "id": 6,
+   "roomId": 1,
+   "organizerId": 1,
+   "title": "Daily stand-up",
+   "at": {
+    "minutes": 15
+   },
+   "durationMin": 60,
+   "status": "confirmed",
+   "attendeeIds": [
+    3
+   ],
+   "note": "Mỗi người cập nhật 2 phút"
+  },
+  {
+   "id": 7,
+   "roomId": 2,
+   "organizerId": 2,
+   "title": "Đào tạo nhân viên mới",
+   "at": {
+    "minutes": -60
+   },
+   "durationMin": 90,
+   "status": "checked_in",
+   "attendeeIds": [
+    1
+   ]
+  },
+  {
+   "id": 8,
+   "roomId": 3,
+   "organizerId": 3,
+   "title": "Sửa lỗi bản phát hành",
+   "at": {
+    "minutes": -30
+   },
+   "durationMin": 60,
+   "status": "confirmed",
+   "attendeeIds": []
+  },
+  {
+   "id": 9,
+   "roomId": 6,
+   "organizerId": 1,
+   "title": "Townhall phòng Kinh doanh",
+   "at": {
+    "minutes": 120
+   },
+   "durationMin": 60,
+   "status": "pending",
+   "attendeeIds": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 10,
+   "roomId": 4,
+   "organizerId": 4,
+   "title": "Chốt chiến dịch Tết",
+   "at": {
+    "minutes": 60
+   },
+   "durationMin": 60,
+   "status": "confirmed",
+   "attendeeIds": [
+    1
+   ]
+  },
+  {
+   "id": 11,
+   "roomId": 2,
+   "organizerId": 1,
+   "title": "Họp với đối tác Minh Phát",
+   "at": {
+    "day": 1,
+    "time": "09:00"
+   },
+   "durationMin": 90,
+   "status": "confirmed",
+   "attendeeIds": [
+    2
+   ]
+  },
+  {
+   "id": 12,
+   "roomId": 6,
+   "organizerId": 2,
+   "title": "Đào tạo an toàn lao động",
+   "at": {
+    "day": 1,
+    "time": "14:00"
+   },
+   "durationMin": 120,
+   "status": "pending",
+   "attendeeIds": []
+  },
+  {
+   "id": 13,
+   "roomId": 7,
+   "organizerId": 4,
+   "title": "Họp với ban giám đốc",
+   "at": {
+    "day": 1,
+    "time": "10:00"
+   },
+   "durationMin": 60,
+   "status": "rejected",
+   "attendeeIds": [],
+   "rejectReason": "Ban giám đốc dùng phòng cả buổi sáng"
+  },
+  {
+   "id": 14,
+   "roomId": 1,
+   "organizerId": 3,
+   "title": "Sprint planning",
+   "at": {
+    "day": 2,
+    "time": "10:00"
+   },
+   "durationMin": 60,
+   "status": "confirmed",
+   "attendeeIds": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": 15,
+   "roomId": 3,
+   "organizerId": 1,
+   "title": "Họp nhóm Kinh doanh hằng tuần",
+   "at": {
+    "day": 7,
+    "time": "09:00"
+   },
+   "durationMin": 60,
+   "status": "confirmed",
+   "attendeeIds": [
+    2
+   ],
+   "seriesId": 1
+  },
+  {
+   "id": 16,
+   "roomId": 3,
+   "organizerId": 1,
+   "title": "Họp nhóm Kinh doanh hằng tuần",
+   "at": {
+    "day": 14,
+    "time": "09:00"
+   },
+   "durationMin": 60,
+   "status": "confirmed",
+   "attendeeIds": [
+    2
+   ],
+   "seriesId": 1
+  }
+ ],
+ "maintenance": [
+  {
+   "id": 1,
+   "roomId": 5,
+   "at": {
+    "minutes": -60
+   },
+   "durationMin": 240,
+   "reason": "Thay thảm và vệ sinh"
+  },
+  {
+   "id": 2,
+   "roomId": 4,
+   "at": {
+    "day": 2,
+    "time": "13:00"
+   },
+   "durationMin": 240,
+   "reason": "Sửa máy chiếu"
+  }
+ ],
+ "notifications": [
+  {
+   "id": 1,
+   "userId": 5,
+   "bookingId": 9,
+   "type": "booking_requested",
+   "message": "Nguyễn Văn An đặt Sài Gòn, chờ bạn duyệt: Townhall phòng Kinh doanh",
+   "read": false,
+   "minutesAgo": 180
+  },
+  {
+   "id": 2,
+   "userId": 6,
+   "bookingId": 9,
+   "type": "booking_requested",
+   "message": "Nguyễn Văn An đặt Sài Gòn, chờ bạn duyệt: Townhall phòng Kinh doanh",
+   "read": false,
+   "minutesAgo": 180
+  },
+  {
+   "id": 3,
+   "userId": 5,
+   "bookingId": 12,
+   "type": "booking_requested",
+   "message": "Trần Thị Bình đặt Sài Gòn, chờ bạn duyệt: Đào tạo an toàn lao động",
+   "read": true,
+   "minutesAgo": 170
+  },
+  {
+   "id": 4,
+   "userId": 6,
+   "bookingId": 12,
+   "type": "booking_requested",
+   "message": "Trần Thị Bình đặt Sài Gòn, chờ bạn duyệt: Đào tạo an toàn lao động",
+   "read": false,
+   "minutesAgo": 170
+  },
+  {
+   "id": 5,
+   "userId": 4,
+   "bookingId": 13,
+   "type": "rejected",
+   "message": "Đặt phòng Mê Kông bị từ chối: Ban giám đốc dùng phòng cả buổi sáng",
+   "read": false,
+   "minutesAgo": 120
+  },
+  {
+   "id": 6,
+   "userId": 1,
+   "bookingId": 10,
+   "type": "invited",
+   "message": "Phạm Quốc Dũng mời bạn họp \"Chốt chiến dịch Tết\" ở Hội An",
+   "read": false,
+   "minutesAgo": 100
+  },
+  {
+   "id": 7,
+   "userId": 2,
+   "bookingId": 11,
+   "type": "invited",
+   "message": "Nguyễn Văn An mời bạn họp \"Họp với đối tác Minh Phát\" ở Sa Pa",
+   "read": true,
+   "minutesAgo": 90
+  }
+ ]
+}

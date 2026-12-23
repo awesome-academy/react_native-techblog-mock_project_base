@@ -1,0 +1,15 @@
+services:
+  officefix-api:
+    build: .
+    ports:
+      - "${PORT:-4000}:4000"
+    environment:
+      API_DELAY_MS: ${API_DELAY_MS:-0}
+      API_JWT_SECRET: ${API_JWT_SECRET:-change-me-on-server}
+      API_PUBLIC_URL: ${API_PUBLIC_URL:-}
+    volumes:
+      - officefix-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  officefix-data:

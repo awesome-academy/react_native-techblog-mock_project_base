@@ -1,0 +1,935 @@
+{
+ "users": [
+  {
+   "id": 1,
+   "name": "Nguyễn Văn An",
+   "email": "an@gearlend.dev",
+   "role": "employee",
+   "team": "Mobile",
+   "phone": "0901234561",
+   "avatarPath": null
+  },
+  {
+   "id": 2,
+   "name": "Trần Thị Bình",
+   "email": "binh@gearlend.dev",
+   "role": "employee",
+   "team": "Mobile",
+   "phone": null,
+   "avatarPath": null
+  },
+  {
+   "id": 3,
+   "name": "Lê Minh Chi",
+   "email": "chi@gearlend.dev",
+   "role": "employee",
+   "team": "Web",
+   "phone": "0901234563",
+   "avatarPath": null
+  },
+  {
+   "id": 4,
+   "name": "Phạm Văn Đức",
+   "email": "duc@gearlend.dev",
+   "role": "manager",
+   "team": "Mobile",
+   "phone": "0901234564",
+   "avatarPath": null
+  },
+  {
+   "id": 5,
+   "name": "Hoàng Thu Giang",
+   "email": "giang@gearlend.dev",
+   "role": "manager",
+   "team": "Web",
+   "phone": "0901234565",
+   "avatarPath": null
+  },
+  {
+   "id": 6,
+   "name": "Vũ Quang Hiếu",
+   "email": "hieu@gearlend.dev",
+   "role": "it_staff",
+   "team": "IT",
+   "phone": "0901234566",
+   "avatarPath": null
+  },
+  {
+   "id": 7,
+   "name": "Đỗ Mai Khánh",
+   "email": "khanh@gearlend.dev",
+   "role": "it_staff",
+   "team": "IT",
+   "phone": null,
+   "avatarPath": null
+  }
+ ],
+ "categories": [
+  {
+   "id": 1,
+   "name": "Laptop",
+   "maxLoanDays": 14
+  },
+  {
+   "id": 2,
+   "name": "Màn hình",
+   "maxLoanDays": 30
+  },
+  {
+   "id": 3,
+   "name": "Máy chiếu",
+   "maxLoanDays": 3
+  },
+  {
+   "id": 4,
+   "name": "Điện thoại test",
+   "maxLoanDays": 7
+  }
+ ],
+ "devices": [
+  {
+   "id": 1,
+   "assetCode": "GL-LAP-001",
+   "name": "MacBook Pro 14\" M3",
+   "categoryId": 1,
+   "brand": "Apple",
+   "serialNumber": "SN001-LAP",
+   "specs": {
+    "CPU": "Apple M3 Pro",
+    "RAM": "18 GB",
+    "Ổ cứng": "512 GB SSD",
+    "Hệ điều hành": "macOS 15"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 2,
+   "assetCode": "GL-LAP-002",
+   "name": "Dell XPS 13 9340",
+   "categoryId": 1,
+   "brand": "Dell",
+   "serialNumber": "SN002-LAP",
+   "specs": {
+    "CPU": "Intel Core Ultra 7",
+    "RAM": "16 GB",
+    "Ổ cứng": "512 GB SSD",
+    "Hệ điều hành": "Windows 11"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 3,
+   "assetCode": "GL-LAP-003",
+   "name": "ThinkPad T14 Gen 4",
+   "categoryId": 1,
+   "brand": "Lenovo",
+   "serialNumber": "SN003-LAP",
+   "specs": {
+    "CPU": "AMD Ryzen 7 7840U",
+    "RAM": "32 GB",
+    "Ổ cứng": "1 TB SSD",
+    "Hệ điều hành": "Ubuntu 24.04"
+   },
+   "condition": "damaged",
+   "status": "maintenance",
+   "note": "Bàn phím liệt phím Enter, chờ thay",
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 4,
+   "assetCode": "GL-MON-001",
+   "name": "Dell UltraSharp U2723QE 27\"",
+   "categoryId": 2,
+   "brand": "Dell",
+   "serialNumber": "SN004-MON",
+   "specs": {
+    "Độ phân giải": "3840×2160",
+    "Cổng": "USB-C 90W, HDMI, DP"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 5,
+   "assetCode": "GL-MON-002",
+   "name": "LG 24MP400 24\"",
+   "categoryId": 2,
+   "brand": "LG",
+   "serialNumber": "SN005-MON",
+   "specs": {
+    "Độ phân giải": "1920×1080",
+    "Cổng": "HDMI, VGA"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 6,
+   "assetCode": "GL-MON-003",
+   "name": "Samsung ViewFinity S8 32\"",
+   "categoryId": 2,
+   "brand": "Samsung",
+   "serialNumber": "SN006-MON",
+   "specs": {
+    "Độ phân giải": "3840×2160",
+    "Cổng": "USB-C, HDMI"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 7,
+   "assetCode": "GL-PRJ-001",
+   "name": "Epson EB-X51",
+   "categoryId": 3,
+   "brand": "Epson",
+   "serialNumber": "SN007-PRJ",
+   "specs": {
+    "Độ sáng": "3800 lumen",
+    "Độ phân giải": "XGA",
+    "Cổng": "HDMI, VGA"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 8,
+   "assetCode": "GL-PRJ-002",
+   "name": "BenQ MW560",
+   "categoryId": 3,
+   "brand": "BenQ",
+   "serialNumber": "SN008-PRJ",
+   "specs": {
+    "Độ sáng": "4000 lumen",
+    "Độ phân giải": "WXGA",
+    "Cổng": "HDMI x2"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 9,
+   "assetCode": "GL-PHN-001",
+   "name": "iPhone 15",
+   "categoryId": 4,
+   "brand": "Apple",
+   "serialNumber": "SN009-PHN",
+   "specs": {
+    "Hệ điều hành": "iOS 18",
+    "Màn hình": "6.1\"",
+    "Bộ nhớ": "128 GB"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 10,
+   "assetCode": "GL-PHN-002",
+   "name": "iPhone SE 2022",
+   "categoryId": 4,
+   "brand": "Apple",
+   "serialNumber": "SN010-PHN",
+   "specs": {
+    "Hệ điều hành": "iOS 17",
+    "Màn hình": "4.7\"",
+    "Bộ nhớ": "64 GB"
+   },
+   "condition": "fair",
+   "status": "active",
+   "note": "Xước nhẹ góc trên",
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 11,
+   "assetCode": "GL-PHN-003",
+   "name": "Samsung Galaxy S23",
+   "categoryId": 4,
+   "brand": "Samsung",
+   "serialNumber": "SN011-PHN",
+   "specs": {
+    "Hệ điều hành": "Android 14",
+    "Màn hình": "6.1\"",
+    "Bộ nhớ": "256 GB"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 12,
+   "assetCode": "GL-PHN-004",
+   "name": "Xiaomi Redmi Note 12",
+   "categoryId": 4,
+   "brand": "Xiaomi",
+   "serialNumber": "SN012-PHN",
+   "specs": {
+    "Hệ điều hành": "Android 13",
+    "Màn hình": "6.67\"",
+    "Bộ nhớ": "128 GB"
+   },
+   "condition": "good",
+   "status": "active",
+   "note": null,
+   "photoPath": null,
+   "purchasedAt": "2024-03-15"
+  },
+  {
+   "id": 13,
+   "assetCode": "GL-PRJ-003",
+   "name": "Sony VPL-DX221",
+   "categoryId": 3,
+   "brand": "Sony",
+   "serialNumber": "SN013-PRJ",
+   "specs": {
+    "Độ sáng": "2800 lumen",
+    "Độ phân giải": "XGA"
+   },
+   "condition": "damaged",
+   "status": "retired",
+   "note": "Hỏng bóng, đã thanh lý",
+   "photoPath": null,
+   "purchasedAt": "2018-06-01"
+  }
+ ],
+ "loans": [
+  {
+   "id": 1,
+   "code": "LN-0001",
+   "deviceId": 1,
+   "borrowerId": 1,
+   "startDate": "@day-10",
+   "endDate": "@day-3",
+   "purpose": "Build bản iOS cho dự án khách hàng Nhật",
+   "status": "borrowed",
+   "originalEndDate": null,
+   "approverId": 4,
+   "decidedAt": "@day-11 10:00",
+   "rejectReason": null,
+   "cancelReason": null,
+   "handedOverAt": "@day-10 09:30",
+   "handedOverById": 6,
+   "handoverPhotos": [],
+   "handoverNote": "Kèm sạc 70W",
+   "returnedAt": null,
+   "returnedById": null,
+   "returnCondition": null,
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-11 09:00",
+   "updatedAt": "@day-10 09:30",
+   "history": [
+    {
+     "at": "@day-11 09:00",
+     "actorId": 1,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    },
+    {
+     "at": "@day-11 10:00",
+     "actorId": 4,
+     "action": "approved",
+     "fromStatus": "pending",
+     "toStatus": "approved",
+     "note": null
+    },
+    {
+     "at": "@day-10 09:30",
+     "actorId": 6,
+     "action": "handed_over",
+     "fromStatus": "approved",
+     "toStatus": "borrowed",
+     "note": "Kèm sạc 70W"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "code": "LN-0002",
+   "deviceId": 9,
+   "borrowerId": 2,
+   "startDate": "@day-2",
+   "endDate": "@day+3",
+   "purpose": "Test giao diện app trên iOS 18",
+   "status": "borrowed",
+   "originalEndDate": null,
+   "approverId": 4,
+   "decidedAt": "@day-3 15:00",
+   "rejectReason": null,
+   "cancelReason": null,
+   "handedOverAt": "@day-2 08:45",
+   "handedOverById": 7,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": null,
+   "returnedById": null,
+   "returnCondition": null,
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-3 14:00",
+   "updatedAt": "@day-2 08:45",
+   "history": [
+    {
+     "at": "@day-3 14:00",
+     "actorId": 2,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    },
+    {
+     "at": "@day-3 15:00",
+     "actorId": 4,
+     "action": "approved",
+     "fromStatus": "pending",
+     "toStatus": "approved",
+     "note": null
+    },
+    {
+     "at": "@day-2 08:45",
+     "actorId": 7,
+     "action": "handed_over",
+     "fromStatus": "approved",
+     "toStatus": "borrowed",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "code": "LN-0003",
+   "deviceId": 4,
+   "borrowerId": 1,
+   "startDate": "@day+1",
+   "endDate": "@day+14",
+   "purpose": "Màn hình phụ khi làm việc ở nhà",
+   "status": "pending",
+   "originalEndDate": null,
+   "approverId": null,
+   "decidedAt": null,
+   "rejectReason": null,
+   "cancelReason": null,
+   "handedOverAt": null,
+   "handedOverById": null,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": null,
+   "returnedById": null,
+   "returnCondition": null,
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-1 16:20",
+   "updatedAt": "@day-1 16:20",
+   "history": [
+    {
+     "at": "@day-1 16:20",
+     "actorId": 1,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "code": "LN-0004",
+   "deviceId": 7,
+   "borrowerId": 3,
+   "startDate": "@day+2",
+   "endDate": "@day+3",
+   "purpose": "Demo sản phẩm cho khách ở phòng họp lớn",
+   "status": "pending",
+   "originalEndDate": null,
+   "approverId": null,
+   "decidedAt": null,
+   "rejectReason": null,
+   "cancelReason": null,
+   "handedOverAt": null,
+   "handedOverById": null,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": null,
+   "returnedById": null,
+   "returnCondition": null,
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-1 18:10",
+   "updatedAt": "@day-1 18:10",
+   "history": [
+    {
+     "at": "@day-1 18:10",
+     "actorId": 3,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "code": "LN-0005",
+   "deviceId": 11,
+   "borrowerId": 2,
+   "startDate": "@day0",
+   "endDate": "@day+4",
+   "purpose": "Test bản Android trước khi phát hành",
+   "status": "approved",
+   "originalEndDate": null,
+   "approverId": 4,
+   "decidedAt": "@day-1 09:15",
+   "rejectReason": null,
+   "cancelReason": null,
+   "handedOverAt": null,
+   "handedOverById": null,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": null,
+   "returnedById": null,
+   "returnCondition": null,
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-2 10:00",
+   "updatedAt": "@day-1 09:15",
+   "history": [
+    {
+     "at": "@day-2 10:00",
+     "actorId": 2,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    },
+    {
+     "at": "@day-1 09:15",
+     "actorId": 4,
+     "action": "approved",
+     "fromStatus": "pending",
+     "toStatus": "approved",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "code": "LN-0006",
+   "deviceId": 2,
+   "borrowerId": 3,
+   "startDate": "@day-20",
+   "endDate": "@day-12",
+   "purpose": "Laptop tạm thời khi máy cá nhân đi bảo hành",
+   "status": "returned",
+   "originalEndDate": null,
+   "approverId": 5,
+   "decidedAt": "@day-21 13:00",
+   "rejectReason": null,
+   "cancelReason": null,
+   "handedOverAt": "@day-20 09:00",
+   "handedOverById": 6,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": "@day-12 17:00",
+   "returnedById": 6,
+   "returnCondition": "good",
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-21 11:00",
+   "updatedAt": "@day-12 17:00",
+   "history": [
+    {
+     "at": "@day-21 11:00",
+     "actorId": 3,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    },
+    {
+     "at": "@day-21 13:00",
+     "actorId": 5,
+     "action": "approved",
+     "fromStatus": "pending",
+     "toStatus": "approved",
+     "note": null
+    },
+    {
+     "at": "@day-20 09:00",
+     "actorId": 6,
+     "action": "handed_over",
+     "fromStatus": "approved",
+     "toStatus": "borrowed",
+     "note": null
+    },
+    {
+     "at": "@day-12 17:00",
+     "actorId": 6,
+     "action": "returned",
+     "fromStatus": "borrowed",
+     "toStatus": "returned",
+     "note": "Tình trạng: tốt"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "code": "LN-0007",
+   "deviceId": 10,
+   "borrowerId": 1,
+   "startDate": "@day-15",
+   "endDate": "@day-10",
+   "purpose": "Kiểm thử trên màn hình nhỏ",
+   "status": "returned",
+   "originalEndDate": null,
+   "approverId": 4,
+   "decidedAt": "@day-16 11:00",
+   "rejectReason": null,
+   "cancelReason": null,
+   "handedOverAt": "@day-15 09:00",
+   "handedOverById": 7,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": "@day-9 10:30",
+   "returnedById": 7,
+   "returnCondition": "fair",
+   "returnPhotos": [],
+   "damageNote": "Xước nhẹ góc trên",
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-16 10:00",
+   "updatedAt": "@day-9 10:30",
+   "history": [
+    {
+     "at": "@day-16 10:00",
+     "actorId": 1,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    },
+    {
+     "at": "@day-16 11:00",
+     "actorId": 4,
+     "action": "approved",
+     "fromStatus": "pending",
+     "toStatus": "approved",
+     "note": null
+    },
+    {
+     "at": "@day-15 09:00",
+     "actorId": 7,
+     "action": "handed_over",
+     "fromStatus": "approved",
+     "toStatus": "borrowed",
+     "note": null
+    },
+    {
+     "at": "@day-9 10:30",
+     "actorId": 7,
+     "action": "returned",
+     "fromStatus": "borrowed",
+     "toStatus": "returned",
+     "note": "Tình trạng: còn dùng được. Xước nhẹ góc trên"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "code": "LN-0008",
+   "deviceId": 5,
+   "borrowerId": 1,
+   "startDate": "@day+3",
+   "endDate": "@day+5",
+   "purpose": "Màn hình phụ cho buổi hackathon",
+   "status": "rejected",
+   "originalEndDate": null,
+   "approverId": 4,
+   "decidedAt": "@day-4 11:00",
+   "rejectReason": "Nhóm đã có đủ màn hình cho hackathon",
+   "cancelReason": null,
+   "handedOverAt": null,
+   "handedOverById": null,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": null,
+   "returnedById": null,
+   "returnCondition": null,
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-4 09:00",
+   "updatedAt": "@day-4 11:00",
+   "history": [
+    {
+     "at": "@day-4 09:00",
+     "actorId": 1,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    },
+    {
+     "at": "@day-4 11:00",
+     "actorId": 4,
+     "action": "rejected",
+     "fromStatus": "pending",
+     "toStatus": "rejected",
+     "note": "Nhóm đã có đủ màn hình cho hackathon"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "code": "LN-0009",
+   "deviceId": 12,
+   "borrowerId": 3,
+   "startDate": "@day+1",
+   "endDate": "@day+3",
+   "purpose": "Test app trên Android đời cũ",
+   "status": "cancelled",
+   "originalEndDate": null,
+   "approverId": null,
+   "decidedAt": null,
+   "rejectReason": null,
+   "cancelReason": "Khách hàng dời lịch test",
+   "handedOverAt": null,
+   "handedOverById": null,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": null,
+   "returnedById": null,
+   "returnCondition": null,
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-5 15:00",
+   "updatedAt": "@day-4 08:30",
+   "history": [
+    {
+     "at": "@day-5 15:00",
+     "actorId": 3,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    },
+    {
+     "at": "@day-4 08:30",
+     "actorId": 3,
+     "action": "cancelled",
+     "fromStatus": "pending",
+     "toStatus": "cancelled",
+     "note": "Khách hàng dời lịch test"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "code": "LN-0010",
+   "deviceId": 9,
+   "borrowerId": 4,
+   "startDate": "@day+8",
+   "endDate": "@day+10",
+   "purpose": "Demo app cho khách tại văn phòng khách",
+   "status": "approved",
+   "originalEndDate": null,
+   "approverId": 4,
+   "decidedAt": "@day-1 11:00",
+   "rejectReason": null,
+   "cancelReason": null,
+   "handedOverAt": null,
+   "handedOverById": null,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": null,
+   "returnedById": null,
+   "returnCondition": null,
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-1 11:00",
+   "updatedAt": "@day-1 11:00",
+   "history": [
+    {
+     "at": "@day-1 11:00",
+     "actorId": 4,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    },
+    {
+     "at": "@day-1 11:00",
+     "actorId": 4,
+     "action": "approved",
+     "fromStatus": "pending",
+     "toStatus": "approved",
+     "note": "Tự duyệt vì người mượn là trưởng nhóm"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "code": "LN-0011",
+   "deviceId": 9,
+   "borrowerId": 3,
+   "startDate": "@day-30",
+   "endDate": "@day-25",
+   "purpose": "Kiểm thử Safari trên iPhone",
+   "status": "returned",
+   "originalEndDate": null,
+   "approverId": 5,
+   "decidedAt": "@day-31 10:00",
+   "rejectReason": null,
+   "cancelReason": null,
+   "handedOverAt": "@day-30 09:00",
+   "handedOverById": 6,
+   "handoverPhotos": [],
+   "handoverNote": null,
+   "returnedAt": "@day-25 16:00",
+   "returnedById": 6,
+   "returnCondition": "good",
+   "returnPhotos": [],
+   "damageNote": null,
+   "extensionCount": 0,
+   "lastRemindedAt": null,
+   "createdAt": "@day-31 09:00",
+   "updatedAt": "@day-25 16:00",
+   "history": [
+    {
+     "at": "@day-31 09:00",
+     "actorId": 3,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "pending",
+     "note": null
+    },
+    {
+     "at": "@day-31 10:00",
+     "actorId": 5,
+     "action": "approved",
+     "fromStatus": "pending",
+     "toStatus": "approved",
+     "note": null
+    },
+    {
+     "at": "@day-30 09:00",
+     "actorId": 6,
+     "action": "handed_over",
+     "fromStatus": "approved",
+     "toStatus": "borrowed",
+     "note": null
+    },
+    {
+     "at": "@day-25 16:00",
+     "actorId": 6,
+     "action": "returned",
+     "fromStatus": "borrowed",
+     "toStatus": "returned",
+     "note": "Tình trạng: tốt"
+    }
+   ]
+  }
+ ],
+ "notifications": [
+  {
+   "id": 1,
+   "userId": 4,
+   "loanId": 3,
+   "loanCode": "LN-0003",
+   "type": "loan_requested",
+   "message": "Nguyễn Văn An xin mượn Dell UltraSharp U2723QE 27\" (LN-0003)",
+   "read": false,
+   "createdAt": "@day-1 16:20"
+  },
+  {
+   "id": 2,
+   "userId": 5,
+   "loanId": 4,
+   "loanCode": "LN-0004",
+   "type": "loan_requested",
+   "message": "Lê Minh Chi xin mượn Epson EB-X51 (LN-0004)",
+   "read": false,
+   "createdAt": "@day-1 18:10"
+  },
+  {
+   "id": 3,
+   "userId": 2,
+   "loanId": 5,
+   "loanCode": "LN-0005",
+   "type": "loan_approved",
+   "message": "LN-0005 đã được duyệt, nhận Samsung Galaxy S23 ở phòng IT từ ngày bắt đầu",
+   "read": true,
+   "createdAt": "@day-1 09:15"
+  },
+  {
+   "id": 4,
+   "userId": 6,
+   "loanId": 5,
+   "loanCode": "LN-0005",
+   "type": "loan_approved",
+   "message": "LN-0005 đã duyệt: chuẩn bị Samsung Galaxy S23 cho Trần Thị Bình",
+   "read": false,
+   "createdAt": "@day-1 09:15"
+  },
+  {
+   "id": 5,
+   "userId": 1,
+   "loanId": 8,
+   "loanCode": "LN-0008",
+   "type": "loan_rejected",
+   "message": "LN-0008 bị từ chối: Nhóm đã có đủ màn hình cho hackathon",
+   "read": true,
+   "createdAt": "@day-4 11:00"
+  }
+ ],
+ "reminderLog": [],
+ "idempotency": [],
+ "refreshTokens": []
+}

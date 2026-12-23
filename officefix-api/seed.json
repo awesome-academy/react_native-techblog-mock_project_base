@@ -1,0 +1,564 @@
+{
+ "users": [
+  {
+   "id": 1,
+   "name": "Nguyễn Văn An",
+   "email": "an@officefix.dev",
+   "role": "employee",
+   "department": "Phòng Kinh doanh",
+   "phone": "0901234561",
+   "avatarPath": null
+  },
+  {
+   "id": 2,
+   "name": "Trần Thị Bình",
+   "email": "binh@officefix.dev",
+   "role": "employee",
+   "department": "Phòng Nhân sự",
+   "phone": null,
+   "avatarPath": null
+  },
+  {
+   "id": 3,
+   "name": "Lê Văn Cường",
+   "email": "cuong@officefix.dev",
+   "role": "technician",
+   "department": "Hành chính · IT",
+   "phone": "0901234563",
+   "avatarPath": null
+  },
+  {
+   "id": 4,
+   "name": "Phạm Thị Dung",
+   "email": "dung@officefix.dev",
+   "role": "technician",
+   "department": "Hành chính · Cơ điện",
+   "phone": "0901234564",
+   "avatarPath": null
+  },
+  {
+   "id": 5,
+   "name": "Hoàng Văn Hải",
+   "email": "hai@officefix.dev",
+   "role": "admin",
+   "department": "Hành chính",
+   "phone": "0901234565",
+   "avatarPath": null
+  }
+ ],
+ "categories": [
+  {
+   "id": 1,
+   "name": "Điện",
+   "slaHours": 8
+  },
+  {
+   "id": 2,
+   "name": "Nước",
+   "slaHours": 8
+  },
+  {
+   "id": 3,
+   "name": "Điều hòa",
+   "slaHours": 24
+  },
+  {
+   "id": 4,
+   "name": "Mạng & IT",
+   "slaHours": 4
+  },
+  {
+   "id": 5,
+   "name": "Nội thất",
+   "slaHours": 48
+  },
+  {
+   "id": 6,
+   "name": "Vệ sinh",
+   "slaHours": 4
+  }
+ ],
+ "locations": [
+  {
+   "id": 1,
+   "code": "OF-A-501",
+   "name": "Phòng họp Hà Nội",
+   "building": "Tòa A",
+   "floor": 5
+  },
+  {
+   "id": 2,
+   "code": "OF-A-502",
+   "name": "Khu làm việc Dev",
+   "building": "Tòa A",
+   "floor": 5
+  },
+  {
+   "id": 3,
+   "code": "OF-A-503",
+   "name": "Pantry tầng 5",
+   "building": "Tòa A",
+   "floor": 5
+  },
+  {
+   "id": 4,
+   "code": "OF-A-601",
+   "name": "Phòng họp Đà Nẵng",
+   "building": "Tòa A",
+   "floor": 6
+  },
+  {
+   "id": 5,
+   "code": "OF-A-602",
+   "name": "Khu làm việc Sales",
+   "building": "Tòa A",
+   "floor": 6
+  },
+  {
+   "id": 6,
+   "code": "OF-A-6WC",
+   "name": "Nhà vệ sinh tầng 6",
+   "building": "Tòa A",
+   "floor": 6
+  }
+ ],
+ "tickets": [
+  {
+   "id": 1,
+   "code": "SC-0001",
+   "title": "Đèn trần phòng họp nhấp nháy",
+   "description": "Hai bóng đèn trần gần màn chiếu nhấp nháy liên tục, họp lâu bị mỏi mắt.",
+   "categoryId": 1,
+   "locationId": 1,
+   "priority": "medium",
+   "photos": [],
+   "status": "closed",
+   "reporterId": 1,
+   "assigneeId": 4,
+   "createdAt": "2026-12-15T02:10:00.000Z",
+   "updatedAt": "2026-12-15T09:05:00.000Z",
+   "dueAt": "2026-12-15T10:10:00.000Z",
+   "resolvedAt": "2026-12-15T08:20:00.000Z",
+   "closedAt": "2026-12-15T09:05:00.000Z",
+   "rating": 5,
+   "ratingComment": "Sửa nhanh, cảm ơn chị",
+   "rejectReason": null,
+   "history": [
+    {
+     "at": "2026-12-15T02:10:00.000Z",
+     "actorId": 1,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "new",
+     "note": null
+    },
+    {
+     "at": "2026-12-15T02:40:00.000Z",
+     "actorId": 5,
+     "action": "assigned",
+     "fromStatus": "new",
+     "toStatus": "assigned",
+     "note": "Giao cho Phạm Thị Dung"
+    },
+    {
+     "at": "2026-12-15T06:00:00.000Z",
+     "actorId": 4,
+     "action": "in_progress",
+     "fromStatus": "assigned",
+     "toStatus": "in_progress",
+     "note": null
+    },
+    {
+     "at": "2026-12-15T08:20:00.000Z",
+     "actorId": 4,
+     "action": "resolved",
+     "fromStatus": "in_progress",
+     "toStatus": "resolved",
+     "note": "Đã thay 2 bóng LED mới"
+    },
+    {
+     "at": "2026-12-15T09:05:00.000Z",
+     "actorId": 1,
+     "action": "closed",
+     "fromStatus": "resolved",
+     "toStatus": "closed",
+     "note": "Sửa nhanh, cảm ơn chị"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "code": "SC-0002",
+   "title": "Wi-Fi khu Dev chập chờn buổi chiều",
+   "description": "Từ 14h đến 17h mạng Wi-Fi OF-DEV rớt liên tục, mỗi lần mất khoảng 1–2 phút. Cả khu bị ảnh hưởng.",
+   "categoryId": 4,
+   "locationId": 2,
+   "priority": "high",
+   "photos": [],
+   "status": "in_progress",
+   "reporterId": 1,
+   "assigneeId": 3,
+   "createdAt": "2026-12-17T07:30:00.000Z",
+   "updatedAt": "2026-12-18T03:00:00.000Z",
+   "dueAt": "2026-12-17T11:30:00.000Z",
+   "resolvedAt": null,
+   "closedAt": null,
+   "rating": null,
+   "ratingComment": null,
+   "rejectReason": null,
+   "history": [
+    {
+     "at": "2026-12-17T07:30:00.000Z",
+     "actorId": 1,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "new",
+     "note": null
+    },
+    {
+     "at": "2026-12-17T07:45:00.000Z",
+     "actorId": 5,
+     "action": "assigned",
+     "fromStatus": "new",
+     "toStatus": "assigned",
+     "note": "Giao cho Lê Văn Cường"
+    },
+    {
+     "at": "2026-12-17T08:10:00.000Z",
+     "actorId": 3,
+     "action": "in_progress",
+     "fromStatus": "assigned",
+     "toStatus": "in_progress",
+     "note": null
+    },
+    {
+     "at": "2026-12-17T10:30:00.000Z",
+     "actorId": 3,
+     "action": "resolved",
+     "fromStatus": "in_progress",
+     "toStatus": "resolved",
+     "note": "Đổi kênh phát của access point, theo dõi thêm"
+    },
+    {
+     "at": "2026-12-18T03:00:00.000Z",
+     "actorId": 1,
+     "action": "reopened",
+     "fromStatus": "resolved",
+     "toStatus": "in_progress",
+     "note": "Sáng nay vẫn rớt mạng 2 lần"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "code": "SC-0003",
+   "title": "Điều hòa phòng họp Đà Nẵng không mát",
+   "description": "Điều hòa chạy nhưng chỉ ra gió, không lạnh. Nhiệt độ phòng khoảng 29 độ.",
+   "categoryId": 3,
+   "locationId": 4,
+   "priority": "medium",
+   "photos": [],
+   "status": "assigned",
+   "reporterId": 2,
+   "assigneeId": 4,
+   "createdAt": "2026-12-19T03:00:00.000Z",
+   "updatedAt": "2026-12-19T04:00:00.000Z",
+   "dueAt": "2026-12-20T03:00:00.000Z",
+   "resolvedAt": null,
+   "closedAt": null,
+   "rating": null,
+   "ratingComment": null,
+   "rejectReason": null,
+   "history": [
+    {
+     "at": "2026-12-19T03:00:00.000Z",
+     "actorId": 2,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "new",
+     "note": null
+    },
+    {
+     "at": "2026-12-19T04:00:00.000Z",
+     "actorId": 5,
+     "action": "assigned",
+     "fromStatus": "new",
+     "toStatus": "assigned",
+     "note": "Giao cho Phạm Thị Dung"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "code": "SC-0004",
+   "title": "Vòi nước pantry bị rò",
+   "description": "Vòi rửa ở pantry tầng 5 rò nước xuống tủ bếp, sàn bị ướt dễ trượt.",
+   "categoryId": 2,
+   "locationId": 3,
+   "priority": "urgent",
+   "photos": [],
+   "status": "resolved",
+   "reporterId": 2,
+   "assigneeId": 4,
+   "createdAt": "2026-12-20T01:15:00.000Z",
+   "updatedAt": "2026-12-20T03:10:00.000Z",
+   "dueAt": "2026-12-20T05:15:00.000Z",
+   "resolvedAt": "2026-12-20T03:10:00.000Z",
+   "closedAt": null,
+   "rating": null,
+   "ratingComment": null,
+   "rejectReason": null,
+   "history": [
+    {
+     "at": "2026-12-20T01:15:00.000Z",
+     "actorId": 2,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "new",
+     "note": null
+    },
+    {
+     "at": "2026-12-20T01:20:00.000Z",
+     "actorId": 5,
+     "action": "assigned",
+     "fromStatus": "new",
+     "toStatus": "assigned",
+     "note": "Giao cho Phạm Thị Dung"
+    },
+    {
+     "at": "2026-12-20T01:50:00.000Z",
+     "actorId": 4,
+     "action": "in_progress",
+     "fromStatus": "assigned",
+     "toStatus": "in_progress",
+     "note": null
+    },
+    {
+     "at": "2026-12-20T03:10:00.000Z",
+     "actorId": 4,
+     "action": "resolved",
+     "fromStatus": "in_progress",
+     "toStatus": "resolved",
+     "note": "Thay gioăng vòi, đã lau khô sàn"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "code": "SC-0005",
+   "title": "Ghế khu Sales bị gãy tay vịn",
+   "description": "Ghế số 12 khu Sales gãy tay vịn bên phải, ngồi dễ bị kẹp tay.",
+   "categoryId": 5,
+   "locationId": 5,
+   "priority": "low",
+   "photos": [],
+   "status": "new",
+   "reporterId": 1,
+   "assigneeId": null,
+   "createdAt": "2026-12-21T02:00:00.000Z",
+   "updatedAt": "2026-12-21T02:00:00.000Z",
+   "dueAt": "2026-12-23T02:00:00.000Z",
+   "resolvedAt": null,
+   "closedAt": null,
+   "rating": null,
+   "ratingComment": null,
+   "rejectReason": null,
+   "history": [
+    {
+     "at": "2026-12-21T02:00:00.000Z",
+     "actorId": 1,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "new",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "code": "SC-0006",
+   "title": "Máy in tầng 6 báo kẹt giấy",
+   "description": "Máy in báo kẹt giấy dù đã mở khay kiểm tra, không in được.",
+   "categoryId": 4,
+   "locationId": 5,
+   "priority": "medium",
+   "photos": [],
+   "status": "rejected",
+   "reporterId": 2,
+   "assigneeId": null,
+   "createdAt": "2026-12-21T04:20:00.000Z",
+   "updatedAt": "2026-12-21T04:40:00.000Z",
+   "dueAt": "2026-12-21T08:20:00.000Z",
+   "resolvedAt": null,
+   "closedAt": null,
+   "rating": null,
+   "ratingComment": null,
+   "rejectReason": "Máy in do nhà cung cấp bảo trì, đã chuyển yêu cầu sang hotline nhà cung cấp",
+   "history": [
+    {
+     "at": "2026-12-21T04:20:00.000Z",
+     "actorId": 2,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "new",
+     "note": null
+    },
+    {
+     "at": "2026-12-21T04:40:00.000Z",
+     "actorId": 5,
+     "action": "rejected",
+     "fromStatus": "new",
+     "toStatus": "rejected",
+     "note": "Máy in do nhà cung cấp bảo trì, đã chuyển yêu cầu sang hotline nhà cung cấp"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "code": "SC-0007",
+   "title": "Nhà vệ sinh tầng 6 hết giấy",
+   "description": "Cả 3 buồng đều hết giấy vệ sinh và nước rửa tay.",
+   "categoryId": 6,
+   "locationId": 6,
+   "priority": "high",
+   "photos": [],
+   "status": "new",
+   "reporterId": 1,
+   "assigneeId": null,
+   "createdAt": "2026-12-22T01:30:00.000Z",
+   "updatedAt": "2026-12-22T01:30:00.000Z",
+   "dueAt": "2026-12-22T05:30:00.000Z",
+   "resolvedAt": null,
+   "closedAt": null,
+   "rating": null,
+   "ratingComment": null,
+   "rejectReason": null,
+   "history": [
+    {
+     "at": "2026-12-22T01:30:00.000Z",
+     "actorId": 1,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "new",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "code": "SC-0008",
+   "title": "Ổ cắm bàn họp bị lỏng",
+   "description": "Ổ cắm giữa bàn họp lỏng, cắm sạc laptop hay bị ngắt.",
+   "categoryId": 1,
+   "locationId": 1,
+   "priority": "medium",
+   "photos": [],
+   "status": "cancelled",
+   "reporterId": 2,
+   "assigneeId": null,
+   "createdAt": "2026-12-18T09:00:00.000Z",
+   "updatedAt": "2026-12-18T09:30:00.000Z",
+   "dueAt": "2026-12-18T17:00:00.000Z",
+   "resolvedAt": null,
+   "closedAt": null,
+   "rating": null,
+   "ratingComment": null,
+   "rejectReason": null,
+   "history": [
+    {
+     "at": "2026-12-18T09:00:00.000Z",
+     "actorId": 2,
+     "action": "created",
+     "fromStatus": null,
+     "toStatus": "new",
+     "note": null
+    },
+    {
+     "at": "2026-12-18T09:30:00.000Z",
+     "actorId": 2,
+     "action": "cancelled",
+     "fromStatus": "new",
+     "toStatus": "cancelled",
+     "note": "Đã tự dùng ổ khác, không cần xử lý"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  {
+   "id": 1,
+   "ticketId": 2,
+   "authorId": 3,
+   "content": "Anh đang kiểm tra log của access point, nhờ em báo giờ bị rớt nếu còn gặp.",
+   "createdAt": "2026-12-17T08:15:00.000Z"
+  },
+  {
+   "id": 2,
+   "ticketId": 2,
+   "authorId": 1,
+   "content": "Sáng nay 9h05 và 9h40 bị rớt anh ạ.",
+   "createdAt": "2026-12-18T03:01:00.000Z"
+  },
+  {
+   "id": 3,
+   "ticketId": 3,
+   "authorId": 4,
+   "content": "Chiều nay 15h em qua kiểm tra gas điều hòa nhé.",
+   "createdAt": "2026-12-19T04:30:00.000Z"
+  }
+ ],
+ "notifications": [
+  {
+   "id": 1,
+   "userId": 4,
+   "ticketId": 3,
+   "ticketCode": "SC-0003",
+   "type": "assigned",
+   "message": "Bạn được giao xử lý SC-0003: Điều hòa phòng họp Đà Nẵng không mát",
+   "read": false,
+   "createdAt": "2026-12-19T04:00:00.000Z"
+  },
+  {
+   "id": 2,
+   "userId": 2,
+   "ticketId": 4,
+   "ticketCode": "SC-0004",
+   "type": "status_changed",
+   "message": "SC-0004 chuyển sang \"Đã xử lý\": Thay gioăng vòi, đã lau khô sàn",
+   "read": false,
+   "createdAt": "2026-12-20T03:10:00.000Z"
+  },
+  {
+   "id": 3,
+   "userId": 3,
+   "ticketId": 2,
+   "ticketCode": "SC-0002",
+   "type": "status_changed",
+   "message": "SC-0002 chuyển sang \"Đang xử lý\": Sáng nay vẫn rớt mạng 2 lần",
+   "read": false,
+   "createdAt": "2026-12-18T03:00:00.000Z"
+  },
+  {
+   "id": 4,
+   "userId": 5,
+   "ticketId": 5,
+   "ticketCode": "SC-0005",
+   "type": "created",
+   "message": "Phiếu mới SC-0005: Ghế khu Sales bị gãy tay vịn",
+   "read": true,
+   "createdAt": "2026-12-21T02:00:00.000Z"
+  },
+  {
+   "id": 5,
+   "userId": 5,
+   "ticketId": 7,
+   "ticketCode": "SC-0007",
+   "type": "created",
+   "message": "Phiếu mới SC-0007: Nhà vệ sinh tầng 6 hết giấy",
+   "read": false,
+   "createdAt": "2026-12-22T01:30:00.000Z"
+  }
+ ],
+ "refreshTokens": [],
+ "idempotency": []
+}

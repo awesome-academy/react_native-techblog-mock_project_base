@@ -1,0 +1,631 @@
+{
+ "users": [
+  {
+   "id": 1,
+   "name": "Nguyễn Văn An",
+   "email": "an@lunchhub.dev",
+   "role": "employee",
+   "department": "Phòng Kinh doanh",
+   "phone": "0901234561",
+   "avatarPath": null
+  },
+  {
+   "id": 2,
+   "name": "Trần Thị Bình",
+   "email": "binh@lunchhub.dev",
+   "role": "employee",
+   "department": "Phòng Nhân sự",
+   "phone": null,
+   "avatarPath": null
+  },
+  {
+   "id": 3,
+   "name": "Lê Minh Chi",
+   "email": "chi@lunchhub.dev",
+   "role": "employee",
+   "department": "Phòng Kỹ thuật",
+   "phone": "0901234563",
+   "avatarPath": null
+  },
+  {
+   "id": 4,
+   "name": "Phạm Quốc Dũng",
+   "email": "dung@lunchhub.dev",
+   "role": "employee",
+   "department": "Phòng Kế toán",
+   "phone": "0901234564",
+   "avatarPath": null,
+   "monthlyQuota": 1
+  },
+  {
+   "id": 5,
+   "name": "Võ Thị Hoa",
+   "email": "hoa@lunchhub.dev",
+   "role": "kitchen",
+   "department": "Bếp Cơm Nhà Hoa",
+   "phone": "0901234565",
+   "avatarPath": null
+  },
+  {
+   "id": 6,
+   "name": "Đặng Văn Khoa",
+   "email": "khoa@lunchhub.dev",
+   "role": "kitchen",
+   "department": "Bếp Cơm Nhà Hoa",
+   "phone": "0901234566",
+   "avatarPath": null
+  },
+  {
+   "id": 7,
+   "name": "Hoàng Văn Hải",
+   "email": "hai@lunchhub.dev",
+   "role": "admin",
+   "department": "Hành chính",
+   "phone": "0901234567",
+   "avatarPath": null
+  }
+ ],
+ "dishes": [
+  {
+   "id": 1,
+   "name": "Cơm gà xối mỡ",
+   "description": "Đùi gà chiên giòn, cơm chiên nước gà, dưa leo",
+   "tags": [],
+   "allergens": [
+    "gluten"
+   ],
+   "calories": 750,
+   "photoPath": "/uploads/dish-1.png",
+   "color": "#E9A23B"
+  },
+  {
+   "id": 2,
+   "name": "Cơm sườn nướng trứng ốp la",
+   "description": "Sườn cốt lết nướng mật ong, trứng ốp la, đồ chua",
+   "tags": [],
+   "allergens": [
+    "trung",
+    "dau-nanh"
+   ],
+   "calories": 820,
+   "photoPath": "/uploads/dish-2.png",
+   "color": "#C8553D"
+  },
+  {
+   "id": 3,
+   "name": "Bún bò Huế",
+   "description": "Bún bò giò heo, nước dùng sả ớt",
+   "tags": [
+    "cay",
+    "mon-nuoc"
+   ],
+   "allergens": [
+    "hai-san"
+   ],
+   "calories": 600,
+   "photoPath": "/uploads/dish-3.png",
+   "color": "#D1495B"
+  },
+  {
+   "id": 4,
+   "name": "Phở bò tái",
+   "description": "Phở bò tái nạm, rau thơm",
+   "tags": [
+    "mon-nuoc"
+   ],
+   "allergens": [],
+   "calories": 550,
+   "photoPath": "/uploads/dish-4.png",
+   "color": "#EDAE49"
+  },
+  {
+   "id": 5,
+   "name": "Cơm chay thập cẩm",
+   "description": "Đậu hũ, nấm, rau củ xào, canh rong biển",
+   "tags": [
+    "chay",
+    "it-dau-mo"
+   ],
+   "allergens": [
+    "dau-nanh"
+   ],
+   "calories": 520,
+   "photoPath": "/uploads/dish-5.png",
+   "color": "#66A182"
+  },
+  {
+   "id": 6,
+   "name": "Mì Quảng tôm thịt",
+   "description": "Mì Quảng tôm thịt, bánh tráng mè, đậu phộng rang",
+   "tags": [
+    "mon-nuoc"
+   ],
+   "allergens": [
+    "hai-san",
+    "dau-phong",
+    "trung"
+   ],
+   "calories": 650,
+   "photoPath": "/uploads/dish-6.png",
+   "color": "#F2C14E"
+  },
+  {
+   "id": 7,
+   "name": "Cơm cá kho tộ",
+   "description": "Cá basa kho tộ, canh chua, rau luộc",
+   "tags": [],
+   "allergens": [
+    "hai-san"
+   ],
+   "calories": 680,
+   "photoPath": "/uploads/dish-7.png",
+   "color": "#8D6A9F"
+  },
+  {
+   "id": 8,
+   "name": "Bún chả Hà Nội",
+   "description": "Chả nướng than hoa, bún, nước chấm chua ngọt",
+   "tags": [],
+   "allergens": [
+    "dau-nanh"
+   ],
+   "calories": 700,
+   "photoPath": "/uploads/dish-8.png",
+   "color": "#B5651D"
+  },
+  {
+   "id": 9,
+   "name": "Salad ức gà sốt mè",
+   "description": "Ức gà áp chảo, rau xà lách, sốt mè rang",
+   "tags": [
+    "it-dau-mo"
+   ],
+   "allergens": [
+    "dau-nanh",
+    "trung"
+   ],
+   "calories": 420,
+   "photoPath": "/uploads/dish-9.png",
+   "color": "#7FB069"
+  },
+  {
+   "id": 10,
+   "name": "Cơm thịt kho trứng",
+   "description": "Thịt ba chỉ kho trứng cút, dưa cải",
+   "tags": [],
+   "allergens": [
+    "trung"
+   ],
+   "calories": 780,
+   "photoPath": "/uploads/dish-10.png",
+   "color": "#A0522D"
+  },
+  {
+   "id": 11,
+   "name": "Bún riêu cua",
+   "description": "Bún riêu cua đồng, đậu hũ chiên, rau sống",
+   "tags": [
+    "mon-nuoc"
+   ],
+   "allergens": [
+    "hai-san",
+    "dau-nanh"
+   ],
+   "calories": 560,
+   "photoPath": "/uploads/dish-11.png",
+   "color": "#E07A5F"
+  },
+  {
+   "id": 12,
+   "name": "Cơm gạo lứt đậu hũ sốt cà",
+   "description": "Cơm gạo lứt, đậu hũ sốt cà chua, rau củ hấp",
+   "tags": [
+    "chay",
+    "it-dau-mo"
+   ],
+   "allergens": [
+    "dau-nanh"
+   ],
+   "calories": 480,
+   "photoPath": "/uploads/dish-12.png",
+   "color": "#81B29A"
+  },
+  {
+   "id": 13,
+   "name": "Cơm gà xào sả ớt",
+   "description": "Gà xào sả ớt cay, canh bí, cơm trắng",
+   "tags": [
+    "cay"
+   ],
+   "allergens": [],
+   "calories": 690,
+   "photoPath": "/uploads/dish-13.png",
+   "color": "#F4845F"
+  }
+ ],
+ "menus": [
+  {
+   "id": 1,
+   "dayOffset": -3,
+   "status": "published",
+   "items": [
+    {
+     "dishId": 1,
+     "stock": 30
+    },
+    {
+     "dishId": 3,
+     "stock": 25
+    },
+    {
+     "dishId": 5,
+     "stock": 20
+    },
+    {
+     "dishId": 8,
+     "stock": 15
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "dayOffset": -2,
+   "status": "published",
+   "items": [
+    {
+     "dishId": 2,
+     "stock": 30
+    },
+    {
+     "dishId": 4,
+     "stock": 25
+    },
+    {
+     "dishId": 9,
+     "stock": 20
+    },
+    {
+     "dishId": 11,
+     "stock": 15
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "dayOffset": -1,
+   "status": "published",
+   "items": [
+    {
+     "dishId": 10,
+     "stock": 30
+    },
+    {
+     "dishId": 6,
+     "stock": 25
+    },
+    {
+     "dishId": 12,
+     "stock": 20
+    },
+    {
+     "dishId": 7,
+     "stock": 15
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "dayOffset": 0,
+   "status": "published",
+   "items": [
+    {
+     "dishId": 1,
+     "stock": 30
+    },
+    {
+     "dishId": 3,
+     "stock": 25
+    },
+    {
+     "dishId": 5,
+     "stock": 20
+    },
+    {
+     "dishId": 13,
+     "stock": 10
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "dayOffset": 1,
+   "status": "published",
+   "items": [
+    {
+     "dishId": 2,
+     "stock": 30
+    },
+    {
+     "dishId": 4,
+     "stock": 25
+    },
+    {
+     "dishId": 12,
+     "stock": 20
+    },
+    {
+     "dishId": 13,
+     "stock": 1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "dayOffset": 2,
+   "status": "published",
+   "items": [
+    {
+     "dishId": 7,
+     "stock": 30
+    },
+    {
+     "dishId": 8,
+     "stock": 25
+    },
+    {
+     "dishId": 9,
+     "stock": 20
+    },
+    {
+     "dishId": 10,
+     "stock": 15
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "dayOffset": 3,
+   "status": "published",
+   "items": [
+    {
+     "dishId": 1,
+     "stock": 30
+    },
+    {
+     "dishId": 6,
+     "stock": 25
+    },
+    {
+     "dishId": 11,
+     "stock": 20
+    },
+    {
+     "dishId": 5,
+     "stock": 15
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "dayOffset": 4,
+   "status": "draft",
+   "items": [
+    {
+     "dishId": 2,
+     "stock": 30
+    },
+    {
+     "dishId": 3,
+     "stock": 25
+    },
+    {
+     "dishId": 12,
+     "stock": 20
+    },
+    {
+     "dishId": 8,
+     "stock": 15
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "dayOffset": 5,
+   "status": "draft",
+   "items": [
+    {
+     "dishId": 10,
+     "stock": 30
+    },
+    {
+     "dishId": 4,
+     "stock": 25
+    },
+    {
+     "dishId": 9,
+     "stock": 20
+    },
+    {
+     "dishId": 13,
+     "stock": 15
+    }
+   ]
+  }
+ ],
+ "orders": [
+  {
+   "id": 1,
+   "userId": 1,
+   "dayOffset": -3,
+   "dishId": 1,
+   "note": null,
+   "status": "picked_up",
+   "rating": 5,
+   "ratingComment": "Gà giòn, cơm vừa ăn"
+  },
+  {
+   "id": 2,
+   "userId": 1,
+   "dayOffset": -2,
+   "dishId": 4,
+   "note": null,
+   "status": "picked_up",
+   "rating": 4,
+   "ratingComment": null
+  },
+  {
+   "id": 3,
+   "userId": 1,
+   "dayOffset": -1,
+   "dishId": 6,
+   "note": null,
+   "status": "picked_up",
+   "rating": null,
+   "ratingComment": null
+  },
+  {
+   "id": 4,
+   "userId": 1,
+   "dayOffset": 0,
+   "dishId": 3,
+   "note": "Ít hành",
+   "status": "ready",
+   "rating": null,
+   "ratingComment": null
+  },
+  {
+   "id": 5,
+   "userId": 2,
+   "dayOffset": -2,
+   "dishId": 9,
+   "note": null,
+   "status": "picked_up",
+   "rating": 3,
+   "ratingComment": "Sốt hơi mặn"
+  },
+  {
+   "id": 6,
+   "userId": 2,
+   "dayOffset": -1,
+   "dishId": 12,
+   "note": null,
+   "status": "placed",
+   "rating": null,
+   "ratingComment": null
+  },
+  {
+   "id": 7,
+   "userId": 2,
+   "dayOffset": 0,
+   "dishId": 5,
+   "note": "Không lấy canh",
+   "status": "placed",
+   "rating": null,
+   "ratingComment": null
+  },
+  {
+   "id": 8,
+   "userId": 2,
+   "dayOffset": 1,
+   "dishId": 13,
+   "note": null,
+   "status": "placed",
+   "rating": null,
+   "ratingComment": null
+  },
+  {
+   "id": 9,
+   "userId": 3,
+   "dayOffset": -1,
+   "dishId": 7,
+   "note": null,
+   "status": "picked_up",
+   "rating": 4,
+   "ratingComment": "Cá kho đậm đà"
+  },
+  {
+   "id": 10,
+   "userId": 3,
+   "dayOffset": 0,
+   "dishId": 1,
+   "note": null,
+   "status": "picked_up",
+   "rating": null,
+   "ratingComment": null
+  },
+  {
+   "id": 11,
+   "userId": 3,
+   "dayOffset": 2,
+   "dishId": 8,
+   "note": null,
+   "status": "cancelled",
+   "rating": null,
+   "ratingComment": null
+  },
+  {
+   "id": 12,
+   "userId": 1,
+   "dayOffset": 1,
+   "dishId": 2,
+   "note": "Thêm đồ chua",
+   "status": "placed",
+   "rating": null,
+   "ratingComment": null
+  }
+ ],
+ "notifications": [
+  {
+   "id": 1,
+   "userId": 1,
+   "type": "menu_published",
+   "message": "Thực đơn ngày {date} đã có, đặt món trước giờ chốt",
+   "orderId": null,
+   "dayOffset": 3,
+   "read": true,
+   "minutesAgo": 300
+  },
+  {
+   "id": 2,
+   "userId": 1,
+   "type": "order_ready",
+   "message": "Suất {orderCode} đã sẵn sàng, mang mã QR tới quầy nhận",
+   "orderId": 4,
+   "dayOffset": 0,
+   "read": false,
+   "minutesAgo": 15
+  },
+  {
+   "id": 3,
+   "userId": 2,
+   "type": "menu_published",
+   "message": "Thực đơn ngày {date} đã có, đặt món trước giờ chốt",
+   "orderId": null,
+   "dayOffset": 3,
+   "read": false,
+   "minutesAgo": 300
+  },
+  {
+   "id": 4,
+   "userId": 3,
+   "type": "menu_published",
+   "message": "Thực đơn ngày {date} đã có, đặt món trước giờ chốt",
+   "orderId": null,
+   "dayOffset": 3,
+   "read": false,
+   "minutesAgo": 300
+  },
+  {
+   "id": 5,
+   "userId": 4,
+   "type": "menu_published",
+   "message": "Thực đơn ngày {date} đã có, đặt món trước giờ chốt",
+   "orderId": null,
+   "dayOffset": 3,
+   "read": false,
+   "minutesAgo": 300
+  }
+ ],
+ "refreshTokens": [],
+ "idempotency": []
+}
