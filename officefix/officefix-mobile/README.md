@@ -4,7 +4,6 @@ App React Native của Mock Project **OfficeFix: báo và xử lý sự cố vă
 
 - Đề bài, yêu cầu Base/Advanced và bàn giao theo mốc: [../README.md](../README.md)
 - Tài liệu API: [../officefix-api/docs/api.md](../officefix-api/docs/api.md)
-- Thiết kế UI/UX tham khảo: [../design/officefix/README.md](../design/officefix/README.md)
 
 ## 1. Chạy backend trên máy
 
