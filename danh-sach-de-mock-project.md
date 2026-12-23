@@ -16,7 +16,7 @@ Backend Trainer cấp là điểm xuất phát. Nếu thiết kế của bạn c
 | LunchHub | Đặt suất ăn trưa văn phòng | `employee`, `kitchen`, `admin` | Giờ chốt, hạn mức tháng, mã QR nhận suất, nhắc trước giờ chốt |
 | GearLend | Mượn và trả thiết bị nội bộ | `employee`, `manager`, `it_staff` | Trùng lịch theo khoảng ngày, quét QR tài sản, ảnh tình trạng máy, quá hạn |
 
-Mỗi đề có sẵn trong repo Trainer giao:
+Cả 4 đề nằm trong repo [react_native-techblog-mock_project_base](https://github.com/awesome-academy/react_native-techblog-mock_project_base), mỗi đề một thư mục (`officefix/`, `roomgo/`, `lunchhub/`, `gearlend/`) gồm `README.md` (đề đầy đủ) và:
 
 - Thư mục `<đề>-api`: backend chạy bằng `npm start` (không cần cài thêm thư viện), tài liệu API `docs/api.md`, dữ liệu mẫu, tài khoản mẫu, test, Docker để chạy trên server ở Mốc 4.
 - Thư mục `<đề>-mobile`: ban đầu chỉ có README hướng dẫn khởi tạo dự án Expo và quy ước làm việc.
