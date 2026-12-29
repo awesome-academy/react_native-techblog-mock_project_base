@@ -24,7 +24,7 @@ Gửi `?appid=<chuỗi bất kỳ>`. Thiếu thì trả 401.
 |---|---|
 | `GET /data/2.5/weather` | `lat` + `lon`, hoặc `q` (`City`, `City,CC`, `City,State,CC`), hoặc `id`; `units`, `lang` |
 | `GET /data/2.5/forecast` | như trên, thêm `cnt` (tối đa 40) |
-| `GET /geo/1.0/direct` | `q`, `limit` (tối đa 5) |
+| `GET /geo/1.0/direct` | `q` (khớp phần đầu tên, không phân biệt dấu: gõ `han` ra Hanoi), `limit` (tối đa 5) |
 | `GET /geo/1.0/reverse` | `lat`, `lon`, `limit` |
 | `GET /img/wn/{icon}@2x.png` | icon 100 px (`@4x` 200 px, không hậu tố 50 px), không cần khóa |
 

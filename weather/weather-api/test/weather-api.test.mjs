@@ -64,6 +64,10 @@ test('geocoding: tên trùng trả nhiều nước; "City,CC" lọc nước; lim
   assert.equal((await get('/geo/1.0/direct?q=Da%20Lat')).body[0].names.vi, 'Đà Lạt');
   assert.equal((await get('/geo/1.0/direct?q=Đà%20Nẵng')).body[0].name, 'Da Nang');
   assert.deepEqual((await get('/geo/1.0/direct?q=Atlantis')).body, []);
+  assert.deepEqual((await get('/geo/1.0/direct?q=han')).body.map((c) => c.name), ['Hanoi']);
+  assert.equal((await get('/geo/1.0/direct?q=ho%20chi')).body[0].name, 'Ho Chi Minh City');
+  assert.equal((await get('/geo/1.0/direct?q=da')).body[0].name, 'Da Nang');
+  assert.equal((await get('/data/2.5/weather?q=Han')).status, 404);
   assert.equal((await get('/geo/1.0/reverse?lat=21.03&lon=105.85&limit=5')).body[0].name, 'Hanoi');
 });
 

@@ -13,13 +13,19 @@ function coordinate(url, name, max) {
   return v;
 }
 
-/** q = "City", "City,CC" or "City,State,CC", matched without diacritics, like the provider. */
-function citiesByQuery(q) {
+/**
+ * q = "City", "City,CC" or "City,State,CC", matched without diacritics. A name matches from its start, so a search box
+ * gets suggestions while typing ("han" finds Hanoi); exact names come first, then larger cities.
+ */
+function citiesByQuery(q, { exact = false } = {}) {
   const [name, ...rest] = q.split(',').map((p) => foldText(p.trim()));
   const country = rest.at(-1);
   const state = rest.length === 2 ? rest[0] : null;
-  return cities.filter((c) => (foldText(c.name) === name || foldText(c.nameVi) === name)
-    && (!country || foldText(c.country) === country) && (!state || foldText(c.state ?? '') === state));
+  const names = (c) => [foldText(c.name), foldText(c.nameVi)];
+  const hit = (c) => names(c).some((n) => (exact ? n === name : n.startsWith(name)));
+  return cities
+    .filter((c) => hit(c) && (!country || foldText(c.country) === country) && (!state || foldText(c.state ?? '') === state))
+    .sort((a, b) => Number(names(b).includes(name)) - Number(names(a).includes(name)) || b.population - a.population);
 }
 
 /** Where the request points: lat/lon, q or id. `city` is the nearby named place, or null in the open. */
@@ -34,7 +40,7 @@ function locate(url) {
   const q = p.get('q')?.trim();
   const id = p.get('id');
   if (!q && !id) throw owError(400, 'Nothing to geocode');
-  const city = q ? citiesByQuery(q)[0] : cities.find((c) => String(c.id) === id);
+  const city = q ? citiesByQuery(q, { exact: true })[0] : cities.find((c) => String(c.id) === id);
   if (!city) throw owError(404, 'city not found');
   return { lat: city.lat, lon: city.lon, city };
 }
