@@ -1,0 +1,10 @@
+{
+ "source": "TMDB OpenAPI (developer.themoviedb.org) GET /3/genre/movie/list; keys renamed by src/moviedb-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.genres": "array",
+  "$.genres[]": "object",
+  "$.genres[].id": "number",
+  "$.genres[].name": "string"
+ }
+}

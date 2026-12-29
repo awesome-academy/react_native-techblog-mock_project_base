@@ -1,0 +1,60 @@
+// Fictional coins for the CryptoCurrency mock. Names and symbols are invented; none is a real asset.
+// [name, symbol, color, tags, basePriceUsd, circulatingSupply, maxSupply|null, website slug]
+export const COINS = [
+  ['Lotuscoin', 'LTSC', '#f7931a', ['layer-1', 'staking'], 61250, 19.2e6, 21e6, 'lotuscoin'],
+  ['Ethera', 'ETRA', '#627eea', ['layer-1', 'defi', 'staking'], 3120, 120.4e6, null, 'ethera'],
+  ['Saigon Dollar', 'SGDX', '#26a17b', ['stablecoin'], 1, 82.1e9, null, 'saigon-dollar'],
+  ['Mekong Chain', 'MKNG', '#14b8a6', ['layer-1'], 142.7, 410e6, 600e6, 'mekongchain'],
+  ['Pho Token', 'PHOT', '#f59e0b', ['meme'], 0.000034, 420e12, null, 'photoken'],
+  ['Halong Swap', 'HLSW', '#0ea5e9', ['defi'], 7.42, 590e6, 1e9, 'halongswap'],
+  ['Banh Mi Inu', 'BMIN', '#d97706', ['meme'], 0.0000081, 589e12, null, 'banhmiinu'],
+  ['Copper Credit', 'CPRC', '#b45309', ['stablecoin', 'defi'], 1, 4.3e9, null, 'coppercredit'],
+  ['Nimbus Layer', 'NMBS', '#6366f1', ['layer-1', 'staking'], 0.62, 35.5e9, 45e9, 'nimbuslayer'],
+  ['Kite Protocol', 'KITE', '#ec4899', ['defi'], 18.9, 74e6, 100e6, 'kiteprotocol'],
+  ['Rice Paper', 'RICE', '#a3a3a3', ['meme'], 0.0021, 92e9, null, 'ricepaper'],
+  ['Atlas Ledger', 'ATLG', '#0f766e', ['layer-1'], 24.6, 388e6, 720e6, 'atlasledger'],
+  ['Orchid Lend', 'ORLD', '#a855f7', ['defi'], 211.4, 14.8e6, 16e6, 'orchidlend'],
+  ['Harbor USD', 'HUSD', '#22c55e', ['stablecoin'], 1, 11.6e9, null, 'harborusd'],
+  ['Comet Fox', 'CFOX', '#fb923c', ['meme'], 0.41, 1.2e9, 2e9, 'cometfox'],
+  ['Granite Net', 'GRNT', '#64748b', ['layer-1', 'staking'], 5.87, 1.1e9, null, 'granitenet'],
+  ['Velvet Vault', 'VLVT', '#be123c', ['defi', 'staking'], 0.93, 860e6, 1e9, 'velvetvault'],
+  ['Pixel Panda', 'PXPD', '#111827', ['meme'], 0.00071, 690e9, null, 'pixelpanda'],
+  ['Tidal Bridge', 'TDBR', '#0284c7', ['defi'], 2.14, 2.6e9, 5e9, 'tidalbridge'],
+  ['Solace Chain', 'SOLC', '#9333ea', ['layer-1'], 0.0185, 88e9, 100e9, 'solacechain'],
+  ['Jade Euro', 'JEUR', '#059669', ['stablecoin'], 1.08, 310e6, null, 'jadeeuro'],
+  ['Monsoon Fi', 'MNSF', '#1d4ed8', ['defi'], 0.274, 3.9e9, 10e9, 'monsoonfi'],
+  ['Lantern Dog', 'LNDG', '#facc15', ['meme'], 0.0153, 14e9, null, 'lanterndog'],
+  ['Quartz One', 'QRTZ', '#e11d48', ['layer-1', 'staking'], 48.3, 52e6, 120e6, 'quartzone'],
+  ['Bamboo Yield', 'BMBY', '#65a30d', ['defi', 'staking'], 1.37, 470e6, 800e6, 'bambooyield'],
+  ['Ferry Pay', 'FRYP', '#0891b2', ['layer-1'], 0.0947, 9.4e9, 12e9, 'ferrypay'],
+  ['Mango Moon', 'MGMN', '#f97316', ['meme'], 0.000192, 51e12, null, 'mangomoon'],
+  ['Summit DAO', 'SMDO', '#4f46e5', ['defi'], 64.8, 3.1e6, 5e6, 'summitdao'],
+  ['Cobalt Cash', 'CBLT', '#2563eb', ['stablecoin', 'defi'], 1, 960e6, null, 'cobaltcash'],
+  ['Ember Grid', 'EMBR', '#dc2626', ['layer-1'], 3.08, 640e6, 1e9, 'embergrid'],
+  ['Origami Finance', 'ORGM', '#db2777', ['defi'], 0.0532, 18e9, 25e9, 'origamifinance'],
+  ['Turtle Coin Pro', 'TTLP', '#16a34a', ['meme'], 0.0067, 2.4e12, null, 'turtlecoinpro'],
+  ['Prism Layer', 'PRSM', '#7c3aed', ['layer-1', 'staking'], 11.2, 270e6, 500e6, 'prismlayer'],
+  ['Delta Rice Index', 'DRIX', '#ca8a04', ['defi'], 0.882, 120e6, 150e6, 'deltaricex'],
+  ['Cloud Kitten', 'CLKT', '#38bdf8', ['meme'], 0.0000412, 900e12, null, 'cloudkitten'],
+  ['Basalt', 'BSLT', '#475569', ['layer-1'], 0.335, 7.7e9, 10e9, 'basalt'],
+  ['Lagoon Stable', 'LGNS', '#10b981', ['stablecoin'], 1, 2.2e9, null, 'lagoonstable'],
+  ['Hive Lending', 'HIVL', '#eab308', ['defi', 'staking'], 9.71, 45e6, 60e6, 'hivelending'],
+  ['Night Market', 'NMKT', '#f43f5e', ['meme', 'defi'], 0.118, 6.6e9, 10e9, 'nightmarket'],
+  ['Zenith Core', 'ZNTH', '#0d9488', ['layer-1', 'staking'], 0.0049, 150e9, 200e9, 'zenithcore'],
+];
+
+export const TAGS = [
+  ['defi', 'DeFi', 'Decentralised finance: lending, swaps and yield.'],
+  ['stablecoin', 'Stablecoins', 'Coins designed to keep a stable price against a fiat currency.'],
+  ['layer-1', 'Layer 1', 'Base blockchains that settle their own transactions.'],
+  ['meme', 'Meme', 'Community coins that started as a joke.'],
+  ['staking', 'Staking', 'Coins that can be locked to help secure a network.'],
+];
+
+// [uuid, symbol, name, sign, usdPerUnit]. Fiat uuids follow the provider's published reference ids.
+export const FIAT = [
+  ['yhjMzLPhuIDl', 'USD', 'US Dollar', '$', 1],
+  ['5k-_VTxqtCEI', 'EUR', 'Euro', '€', 1.08],
+  ['vnd-fiat-mock', 'VND', 'Vietnamese Dong', '₫', 1 / 25400],
+  ['jpy-fiat-mock', 'JPY', 'Japanese Yen', '¥', 1 / 151.2],
+];

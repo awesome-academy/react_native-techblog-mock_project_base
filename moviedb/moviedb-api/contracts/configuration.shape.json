@@ -1,0 +1,21 @@
+{
+ "source": "TMDB OpenAPI (developer.themoviedb.org) GET /3/configuration; keys renamed by src/moviedb-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.images": "object",
+  "$.images.base_url": "string",
+  "$.images.secure_base_url": "string",
+  "$.images.backdrop_sizes": "array",
+  "$.images.backdrop_sizes[]": "string",
+  "$.images.logo_sizes": "array",
+  "$.images.logo_sizes[]": "string",
+  "$.images.poster_sizes": "array",
+  "$.images.poster_sizes[]": "string",
+  "$.images.profile_sizes": "array",
+  "$.images.profile_sizes[]": "string",
+  "$.images.still_sizes": "array",
+  "$.images.still_sizes[]": "string",
+  "$.change_keys": "array",
+  "$.change_keys[]": "string"
+ }
+}

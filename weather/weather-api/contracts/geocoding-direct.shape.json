@@ -1,0 +1,12 @@
+{
+ "source": "OpenWeather docs, Geocoding API, direct and reverse (state is absent for some countries, so it is not required); keys renamed by src/weather-response-key-renames.mjs",
+ "shape": {
+  "$": "array",
+  "$[]": "object",
+  "$[].name": "string",
+  "$[].names": "object",
+  "$[].lat": "number",
+  "$[].lon": "number",
+  "$[].country": "string"
+ }
+}

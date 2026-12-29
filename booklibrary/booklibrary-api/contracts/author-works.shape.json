@@ -1,0 +1,30 @@
+{
+ "source": "Open Library response captured 29/12/2026 (authors_OL34221A_works.json_limit_2.json); keys renamed by src/booklibrary-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.links": "object",
+  "$.links.self": "string",
+  "$.links.author": "string",
+  "$.links.next": "string",
+  "$.total": "number",
+  "$.items": "array",
+  "$.items[]": "object",
+  "$.items[].type": "object",
+  "$.items[].type.key": "string",
+  "$.items[].title": "string",
+  "$.items[].authors": "array",
+  "$.items[].authors[]": "object",
+  "$.items[].authors[].type": "object",
+  "$.items[].authors[].type.key": "string",
+  "$.items[].authors[].author": "object",
+  "$.items[].authors[].author.key": "string",
+  "$.items[].authors[].role": "string",
+  "$.items[].key": "string",
+  "$.items[].created": "object",
+  "$.items[].created.type": "string",
+  "$.items[].created.value": "string",
+  "$.items[].last_modified": "object",
+  "$.items[].last_modified.type": "string",
+  "$.items[].last_modified.value": "string"
+ }
+}

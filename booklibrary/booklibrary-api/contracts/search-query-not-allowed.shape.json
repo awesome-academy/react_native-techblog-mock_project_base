@@ -1,0 +1,15 @@
+{
+ "source": "Open Library response captured 29/12/2026 (search.json_q_the.json); keys renamed by src/booklibrary-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.detail": "array",
+  "$.detail[]": "object",
+  "$.detail[].type": "string",
+  "$.detail[].loc": "array",
+  "$.detail[].loc[]": "string",
+  "$.detail[].msg": "string",
+  "$.detail[].input": "string",
+  "$.detail[].ctx": "object",
+  "$.detail[].ctx.error": "object"
+ }
+}

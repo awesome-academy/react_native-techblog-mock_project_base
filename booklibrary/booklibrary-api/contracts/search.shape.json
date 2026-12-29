@@ -1,0 +1,21 @@
+{
+ "source": "Open Library response captured 29/12/2026 (search.json_q_dune_limit_2_fields_key_title_author_name_auth.json); keys renamed by src/booklibrary-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.total": "number",
+  "$.start": "number",
+  "$.q": "string",
+  "$.offset": "null",
+  "$.results": "array",
+  "$.results[]": "object",
+  "$.results[].author_ids": "array",
+  "$.results[].author_ids[]": "string",
+  "$.results[].author_names": "array",
+  "$.results[].author_names[]": "string",
+  "$.results[].cover_id": "number",
+  "$.results[].editions_total": "number",
+  "$.results[].first_published": "number",
+  "$.results[].key": "string",
+  "$.results[].title": "string"
+ }
+}

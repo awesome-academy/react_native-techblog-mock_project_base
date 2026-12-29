@@ -1,0 +1,29 @@
+{
+ "source": "TMDB OpenAPI (developer.themoviedb.org) GET /3/movie/now_playing; keys renamed by src/moviedb-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.dates": "object",
+  "$.dates.maximum": "string",
+  "$.dates.minimum": "string",
+  "$.page": "number",
+  "$.results": "array",
+  "$.results[]": "object",
+  "$.results[].adult": "boolean",
+  "$.results[].backdrop": "string",
+  "$.results[].genre_refs": "array",
+  "$.results[].genre_refs[]": "number",
+  "$.results[].id": "number",
+  "$.results[].original_language": "string",
+  "$.results[].title_original": "string",
+  "$.results[].summary": "string",
+  "$.results[].popularity": "number",
+  "$.results[].poster": "string",
+  "$.results[].released_on": "string",
+  "$.results[].title": "string",
+  "$.results[].video": "boolean",
+  "$.results[].rating": "number",
+  "$.results[].rating_count": "number",
+  "$.page_count": "number",
+  "$.result_count": "number"
+ }
+}

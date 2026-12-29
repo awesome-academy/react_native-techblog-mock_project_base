@@ -1,0 +1,13 @@
+{
+ "source": "Coinranking API docs, coins/coin-price-history; keys renamed by src/crypto-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.status": "string",
+  "$.data": "object",
+  "$.data.changePercent": "string",
+  "$.data.history": "array",
+  "$.data.history[]": "object",
+  "$.data.history[].price": "string",
+  "$.data.history[].timestamp": "number"
+ }
+}

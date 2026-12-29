@@ -1,0 +1,2007 @@
+{
+ "note": "Fictional data for the Mock Project React Native (CryptoCurrency). Not Coinranking content; prices are simulated.",
+ "epoch": 1798502400,
+ "coins": [
+  {
+   "uuid": "4GCzD_irDfGS",
+   "name": "Lotuscoin",
+   "symbol": "LTSC",
+   "color": "#f7931a",
+   "tags": [
+    "layer-1",
+    "staking"
+   ],
+   "icon": "png",
+   "basePrice": 61250,
+   "circulating": 19200000,
+   "total": 20736000,
+   "max": 21000000,
+   "listedOffsetDays": -3653,
+   "curve": {
+    "drift": 0.067,
+    "a1": 0.023,
+    "p1": 104400,
+    "a2": 0.068,
+    "p2": 6912000,
+    "a3": 0.442,
+    "p3": 27734400,
+    "phase": [
+     1.0496206832118333,
+     2.384680153736845,
+     0.9065518067218363
+    ]
+   },
+   "volumeShare": 0.1047,
+   "numberOfMarkets": 698,
+   "numberOfExchanges": 6,
+   "websiteUrl": "https://example.com/lotuscoin",
+   "links": [
+    {
+     "name": "Lotuscoin",
+     "url": "https://example.com/lotuscoin",
+     "type": "website"
+    },
+    {
+     "name": "Lotuscoin on X",
+     "url": "https://x.example.com/lotuscoin",
+     "type": "twitter"
+    },
+    {
+     "name": "r/lotuscoin",
+     "url": "https://reddit.example.com/r/lotuscoin",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Lotuscoin</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and stake it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "7eqRKDD-KbCN",
+   "name": "Ethera",
+   "symbol": "ETRA",
+   "color": "#627eea",
+   "tags": [
+    "layer-1",
+    "defi",
+    "staking"
+   ],
+   "icon": "svg",
+   "basePrice": 3120,
+   "circulating": 120400000,
+   "total": 120400000,
+   "max": null,
+   "listedOffsetDays": -2919,
+   "curve": {
+    "drift": 0.067,
+    "a1": 0.028,
+    "p1": 18000,
+    "a2": 0.151,
+    "p2": 6480000,
+    "a3": 0.322,
+    "p3": 63504000,
+    "phase": [
+     2.6479305319767446,
+     5.557479262882844,
+     5.529603262338788
+    ]
+   },
+   "volumeShare": 0.1177,
+   "numberOfMarkets": 483,
+   "numberOfExchanges": 82,
+   "websiteUrl": "https://example.com/ethera",
+   "links": [
+    {
+     "name": "Ethera",
+     "url": "https://example.com/ethera",
+     "type": "website"
+    },
+    {
+     "name": "Ethera on X",
+     "url": "https://x.example.com/ethera",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Ethera</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and stake it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "hhtxVHfM81Hb",
+   "name": "Saigon Dollar",
+   "symbol": "SGDX",
+   "color": "#26a17b",
+   "tags": [
+    "stablecoin"
+   ],
+   "icon": "png",
+   "basePrice": 1,
+   "circulating": 82100000000,
+   "total": 82100000000,
+   "max": null,
+   "listedOffsetDays": -2218,
+   "curve": {
+    "drift": 0,
+    "a1": 0.001,
+    "p1": 43200,
+    "a2": 0.002,
+    "p2": 1209600,
+    "a3": 0,
+    "p3": 1,
+    "phase": [
+     2.753428308116272,
+     1.2950961281545461,
+     0
+    ]
+   },
+   "volumeShare": 0.0597,
+   "numberOfMarkets": 685,
+   "numberOfExchanges": 9,
+   "websiteUrl": "https://example.com/saigon-dollar",
+   "links": [
+    {
+     "name": "Saigon Dollar",
+     "url": "https://example.com/saigon-dollar",
+     "type": "website"
+    },
+    {
+     "name": "Saigon Dollar on X",
+     "url": "https://x.example.com/saigon-dollar",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Saigon Dollar</strong> is a stablecoin that tracks the value of a fiat currency. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "g9apD_NLSA-L",
+   "name": "Mekong Chain",
+   "symbol": "MKNG",
+   "color": "#14b8a6",
+   "tags": [
+    "layer-1"
+   ],
+   "icon": "png",
+   "basePrice": 142.7,
+   "circulating": 410000000,
+   "total": 442800000,
+   "max": 600000000,
+   "listedOffsetDays": -1519,
+   "curve": {
+    "drift": -0.051,
+    "a1": 0.039,
+    "p1": 97200,
+    "a2": 0.055,
+    "p2": 2678400,
+    "a3": 0.498,
+    "p3": 49420800,
+    "phase": [
+     0.2847630848735571,
+     5.176269774110988,
+     3.041284201759845
+    ]
+   },
+   "volumeShare": 0.1017,
+   "numberOfMarkets": 346,
+   "numberOfExchanges": 108,
+   "websiteUrl": "https://example.com/mekongchain",
+   "links": [
+    {
+     "name": "Mekong Chain",
+     "url": "https://example.com/mekongchain",
+     "type": "website"
+    },
+    {
+     "name": "Mekong Chain on X",
+     "url": "https://x.example.com/mekongchain",
+     "type": "twitter"
+    },
+    {
+     "name": "r/mekongchain",
+     "url": "https://reddit.example.com/r/mekongchain",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Mekong Chain</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "RJ4SWMPrx1Sx",
+   "name": "Pho Token",
+   "symbol": "PHOT",
+   "color": "#f59e0b",
+   "tags": [
+    "meme"
+   ],
+   "icon": "png",
+   "basePrice": 0.000034,
+   "circulating": 420000000000000,
+   "total": 420000000000000,
+   "max": null,
+   "listedOffsetDays": -915,
+   "curve": {
+    "drift": -0.187,
+    "a1": 0.026,
+    "p1": 140400,
+    "a2": 0.309,
+    "p2": 5270400,
+    "a3": 0.435,
+    "p3": 70588800,
+    "phase": [
+     2.74959672300145,
+     3.7645994080603122,
+     5.937508532544598
+    ]
+   },
+   "volumeShare": 0.0817,
+   "numberOfMarkets": 704,
+   "numberOfExchanges": 10,
+   "websiteUrl": "https://example.com/photoken",
+   "links": [
+    {
+     "name": "Pho Token",
+     "url": "https://example.com/photoken",
+     "type": "website"
+    },
+    {
+     "name": "Pho Token on X",
+     "url": "https://x.example.com/photoken",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Pho Token</strong> is a community meme coin with no promised utility. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [
+    {
+     "type": "MESSAGE",
+     "value": "This fictional coin is very volatile in the simulation."
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "uuid": "KS6P-41TgvZf",
+   "name": "Halong Swap",
+   "symbol": "HLSW",
+   "color": "#0ea5e9",
+   "tags": [
+    "defi"
+   ],
+   "icon": "svg",
+   "basePrice": 7.42,
+   "circulating": 590000000,
+   "total": 637200000,
+   "max": 1000000000,
+   "listedOffsetDays": -415,
+   "curve": {
+    "drift": 0.315,
+    "a1": 0.033,
+    "p1": 39600,
+    "a2": 0.092,
+    "p2": 6393600,
+    "a3": 0.461,
+    "p3": 28252800,
+    "phase": [
+     1.081769635602832,
+     2.292040536440909,
+     5.66019547790289
+    ]
+   },
+   "volumeShare": 0.0783,
+   "numberOfMarkets": 891,
+   "numberOfExchanges": 119,
+   "websiteUrl": "https://example.com/halongswap",
+   "links": [
+    {
+     "name": "Halong Swap",
+     "url": "https://example.com/halongswap",
+     "type": "website"
+    },
+    {
+     "name": "Halong Swap on X",
+     "url": "https://x.example.com/halongswap",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Halong Swap</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "80t3zAn-awzD",
+   "name": "Banh Mi Inu",
+   "symbol": "BMIN",
+   "color": "#d97706",
+   "tags": [
+    "meme"
+   ],
+   "icon": "png",
+   "basePrice": 0.0000081,
+   "circulating": 589000000000000,
+   "total": 589000000000000,
+   "max": null,
+   "listedOffsetDays": -124,
+   "curve": {
+    "drift": -0.171,
+    "a1": 0.08,
+    "p1": 46800,
+    "a2": 0.234,
+    "p2": 1728000,
+    "a3": 0.709,
+    "p3": 89769600,
+    "phase": [
+     2.1033818333875387,
+     0.9285312196053565,
+     3.1467803563456984
+    ]
+   },
+   "volumeShare": 0.2991,
+   "numberOfMarkets": 515,
+   "numberOfExchanges": 15,
+   "websiteUrl": null,
+   "links": [],
+   "description": "<p><strong>Banh Mi Inu</strong> is a community meme coin with no promised utility. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "bNhuzx5Nfx3u",
+   "name": "Copper Credit",
+   "symbol": "CPRC",
+   "color": "#b45309",
+   "tags": [
+    "stablecoin",
+    "defi"
+   ],
+   "icon": "png",
+   "basePrice": 1,
+   "circulating": 4300000000,
+   "total": 4300000000,
+   "max": null,
+   "listedOffsetDays": -46,
+   "curve": {
+    "drift": 0,
+    "a1": 0.001,
+    "p1": 28800,
+    "a2": 0.002,
+    "p2": 2419200,
+    "a3": 0,
+    "p3": 1,
+    "phase": [
+     4.02586761020124,
+     4.791259638415649,
+     0
+    ]
+   },
+   "volumeShare": 0.1088,
+   "numberOfMarkets": 79,
+   "numberOfExchanges": 30,
+   "websiteUrl": "https://example.com/coppercredit",
+   "links": [
+    {
+     "name": "Copper Credit",
+     "url": "https://example.com/coppercredit",
+     "type": "website"
+    },
+    {
+     "name": "Copper Credit on X",
+     "url": "https://x.example.com/coppercredit",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Copper Credit</strong> is a stablecoin that tracks the value of a fiat currency. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "m70Rpn6qjiZQ",
+   "name": "Nimbus Layer",
+   "symbol": "NMBS",
+   "color": "#6366f1",
+   "tags": [
+    "layer-1",
+    "staking"
+   ],
+   "icon": "png",
+   "basePrice": 0.62,
+   "circulating": 35500000000,
+   "total": 38340000000,
+   "max": 45000000000,
+   "listedOffsetDays": -3668,
+   "curve": {
+    "drift": 0.364,
+    "a1": 0.02,
+    "p1": 82800,
+    "a2": 0.062,
+    "p2": 2246400,
+    "a3": 0.215,
+    "p3": 82598400,
+    "phase": [
+     6.248599743358791,
+     5.552930803364143,
+     5.241692863143981
+    ]
+   },
+   "volumeShare": 0.0786,
+   "numberOfMarkets": 803,
+   "numberOfExchanges": 110,
+   "websiteUrl": "https://example.com/nimbuslayer",
+   "links": [
+    {
+     "name": "Nimbus Layer",
+     "url": "https://example.com/nimbuslayer",
+     "type": "website"
+    },
+    {
+     "name": "Nimbus Layer on X",
+     "url": "https://x.example.com/nimbuslayer",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Nimbus Layer</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and stake it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "Y-7uVHsgfCM5",
+   "name": "Kite Protocol",
+   "symbol": "KITE",
+   "color": "#ec4899",
+   "tags": [
+    "defi"
+   ],
+   "icon": "svg",
+   "basePrice": 18.9,
+   "circulating": 74000000,
+   "total": 79920000,
+   "max": 100000000,
+   "listedOffsetDays": -2921,
+   "curve": {
+    "drift": -0.23,
+    "a1": 0.036,
+    "p1": 54000,
+    "a2": 0.052,
+    "p2": 4492800,
+    "a3": 0.35,
+    "p3": 93744000,
+    "phase": [
+     5.549259971389548,
+     2.9580698425322773,
+     3.7686822725832463
+    ]
+   },
+   "volumeShare": 0.0945,
+   "numberOfMarkets": 511,
+   "numberOfExchanges": 48,
+   "websiteUrl": "https://example.com/kiteprotocol",
+   "links": [
+    {
+     "name": "Kite Protocol",
+     "url": "https://example.com/kiteprotocol",
+     "type": "website"
+    },
+    {
+     "name": "Kite Protocol on X",
+     "url": "https://x.example.com/kiteprotocol",
+     "type": "twitter"
+    },
+    {
+     "name": "r/kiteprotocol",
+     "url": "https://reddit.example.com/r/kiteprotocol",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Kite Protocol</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "B9kw6hZ_cREn",
+   "name": "Rice Paper",
+   "symbol": "RICE",
+   "color": "#a3a3a3",
+   "tags": [
+    "meme"
+   ],
+   "icon": "png",
+   "basePrice": 0.0021,
+   "circulating": 92000000000,
+   "total": 92000000000,
+   "max": null,
+   "listedOffsetDays": -2223,
+   "curve": {
+    "drift": 0.378,
+    "a1": 0.068,
+    "p1": 140400,
+    "a2": 0.364,
+    "p2": 4838400,
+    "a3": 0.39,
+    "p3": 79747200,
+    "phase": [
+     6.131517105251551,
+     5.008904524333775,
+     2.0527673822361976
+    ]
+   },
+   "volumeShare": 0.0648,
+   "numberOfMarkets": 201,
+   "numberOfExchanges": 15,
+   "websiteUrl": "https://example.com/ricepaper",
+   "links": [
+    {
+     "name": "Rice Paper",
+     "url": "https://example.com/ricepaper",
+     "type": "website"
+    },
+    {
+     "name": "Rice Paper on X",
+     "url": "https://x.example.com/ricepaper",
+     "type": "twitter"
+    }
+   ],
+   "description": null,
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "UU03SZQXYkCP",
+   "name": "Atlas Ledger",
+   "symbol": "ATLG",
+   "color": "#0f766e",
+   "tags": [
+    "layer-1"
+   ],
+   "icon": "png",
+   "basePrice": 24.6,
+   "circulating": 388000000,
+   "total": 419040000,
+   "max": 720000000,
+   "listedOffsetDays": -1500,
+   "curve": {
+    "drift": 0.301,
+    "a1": 0.019,
+    "p1": 115200,
+    "a2": 0.151,
+    "p2": 4752000,
+    "a3": 0.415,
+    "p3": 69638400,
+    "phase": [
+     0.2657951939851046,
+     2.590234707677737,
+     0.42720841329544784
+    ]
+   },
+   "volumeShare": 0.11,
+   "numberOfMarkets": 313,
+   "numberOfExchanges": 78,
+   "websiteUrl": "https://example.com/atlasledger",
+   "links": [
+    {
+     "name": "Atlas Ledger",
+     "url": "https://example.com/atlasledger",
+     "type": "website"
+    },
+    {
+     "name": "Atlas Ledger on X",
+     "url": "https://x.example.com/atlasledger",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Atlas Ledger</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "_pLVnVcbV9Ze",
+   "name": "Orchid Lend",
+   "symbol": "ORLD",
+   "color": "#a855f7",
+   "tags": [
+    "defi"
+   ],
+   "icon": "png",
+   "basePrice": 211.4,
+   "circulating": 14800000,
+   "total": 15984000.000000002,
+   "max": 16000000,
+   "listedOffsetDays": -918,
+   "curve": {
+    "drift": -0.151,
+    "a1": 0.019,
+    "p1": 133200,
+    "a2": 0.087,
+    "p2": 3888000,
+    "a3": 0.487,
+    "p3": 67046400,
+    "phase": [
+     0.24631215932779016,
+     5.195099822701886,
+     3.7489622147381305
+    ]
+   },
+   "volumeShare": 0.056,
+   "numberOfMarkets": 528,
+   "numberOfExchanges": 49,
+   "websiteUrl": "https://example.com/orchidlend",
+   "links": [
+    {
+     "name": "Orchid Lend",
+     "url": "https://example.com/orchidlend",
+     "type": "website"
+    },
+    {
+     "name": "Orchid Lend on X",
+     "url": "https://x.example.com/orchidlend",
+     "type": "twitter"
+    },
+    {
+     "name": "r/orchidlend",
+     "url": "https://reddit.example.com/r/orchidlend",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Orchid Lend</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "rQL0fr1ZnN_2",
+   "name": "Harbor USD",
+   "symbol": "HUSD",
+   "color": "#22c55e",
+   "tags": [
+    "stablecoin"
+   ],
+   "icon": "svg",
+   "basePrice": 1,
+   "circulating": 11600000000,
+   "total": 11600000000,
+   "max": null,
+   "listedOffsetDays": -416,
+   "curve": {
+    "drift": 0,
+    "a1": 0.001,
+    "p1": 21600,
+    "a2": 0.002,
+    "p2": 1987200,
+    "a3": 0,
+    "p3": 1,
+    "phase": [
+     2.5731325977947566,
+     0.24721684444695713,
+     0
+    ]
+   },
+   "volumeShare": 0.0928,
+   "numberOfMarkets": 307,
+   "numberOfExchanges": 68,
+   "websiteUrl": null,
+   "links": [],
+   "description": "<p><strong>Harbor USD</strong> is a stablecoin that tracks the value of a fiat currency. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "DvdsBd2AAvuy",
+   "name": "Comet Fox",
+   "symbol": "CFOX",
+   "color": "#fb923c",
+   "tags": [
+    "meme"
+   ],
+   "icon": "png",
+   "basePrice": 0.41,
+   "circulating": 1200000000,
+   "total": 1296000000,
+   "max": 2000000000,
+   "listedOffsetDays": -142,
+   "curve": {
+    "drift": 0.247,
+    "a1": 0.069,
+    "p1": 64800,
+    "a2": 0.391,
+    "p2": 7776000,
+    "a3": 0.408,
+    "p3": 28339200,
+    "phase": [
+     2.231336871907115,
+     3.925029854718596,
+     4.16584744302556
+    ]
+   },
+   "volumeShare": 0.3713,
+   "numberOfMarkets": 374,
+   "numberOfExchanges": 95,
+   "websiteUrl": "https://example.com/cometfox",
+   "links": [
+    {
+     "name": "Comet Fox",
+     "url": "https://example.com/cometfox",
+     "type": "website"
+    },
+    {
+     "name": "Comet Fox on X",
+     "url": "https://x.example.com/cometfox",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Comet Fox</strong> is a community meme coin with no promised utility. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "LBwqNMVYQe4f",
+   "name": "Granite Net",
+   "symbol": "GRNT",
+   "color": "#64748b",
+   "tags": [
+    "layer-1",
+    "staking"
+   ],
+   "icon": "png",
+   "basePrice": 5.87,
+   "circulating": 1100000000,
+   "total": 1100000000,
+   "max": null,
+   "listedOffsetDays": -73,
+   "curve": {
+    "drift": 0.422,
+    "a1": 0.038,
+    "p1": 75600,
+    "a2": 0.076,
+    "p2": 6566400,
+    "a3": 0.466,
+    "p3": 37411200,
+    "phase": [
+     2.3997429032623767,
+     0.35320609610527753,
+     5.690322623364628
+    ]
+   },
+   "volumeShare": 0.0534,
+   "numberOfMarkets": 116,
+   "numberOfExchanges": 58,
+   "websiteUrl": "https://example.com/granitenet",
+   "links": [
+    {
+     "name": "Granite Net",
+     "url": "https://example.com/granitenet",
+     "type": "website"
+    },
+    {
+     "name": "Granite Net on X",
+     "url": "https://x.example.com/granitenet",
+     "type": "twitter"
+    },
+    {
+     "name": "r/granitenet",
+     "url": "https://reddit.example.com/r/granitenet",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Granite Net</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and stake it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "_QrVBUU-DEKW",
+   "name": "Velvet Vault",
+   "symbol": "VLVT",
+   "color": "#be123c",
+   "tags": [
+    "defi",
+    "staking"
+   ],
+   "icon": "png",
+   "basePrice": 0.93,
+   "circulating": 860000000,
+   "total": 928800000.0000001,
+   "max": 1000000000,
+   "listedOffsetDays": -3674,
+   "curve": {
+    "drift": 0.475,
+    "a1": 0.032,
+    "p1": 118800,
+    "a2": 0.171,
+    "p2": 6393600,
+    "a3": 0.17,
+    "p3": 65059200,
+    "phase": [
+     4.122159236874432,
+     3.285778173925355,
+     2.7139872551709416
+    ]
+   },
+   "volumeShare": 0.0947,
+   "numberOfMarkets": 430,
+   "numberOfExchanges": 69,
+   "websiteUrl": "https://example.com/velvetvault",
+   "links": [
+    {
+     "name": "Velvet Vault",
+     "url": "https://example.com/velvetvault",
+     "type": "website"
+    },
+    {
+     "name": "Velvet Vault on X",
+     "url": "https://x.example.com/velvetvault",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Velvet Vault</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and stake it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "ByCPcqn6yUxk",
+   "name": "Pixel Panda",
+   "symbol": "PXPD",
+   "color": null,
+   "tags": [
+    "meme"
+   ],
+   "icon": "svg",
+   "basePrice": 0.00071,
+   "circulating": 690000000000,
+   "total": 690000000000,
+   "max": null,
+   "listedOffsetDays": -2901,
+   "curve": {
+    "drift": 0.28,
+    "a1": 0.036,
+    "p1": 32400,
+    "a2": 0.274,
+    "p2": 4838400,
+    "a3": 0.617,
+    "p3": 56246400,
+    "phase": [
+     1.4628793820086867,
+     5.975041576828808,
+     2.0532112229708583
+    ]
+   },
+   "volumeShare": 0.2214,
+   "numberOfMarkets": 879,
+   "numberOfExchanges": 91,
+   "websiteUrl": "https://example.com/pixelpanda",
+   "links": [
+    {
+     "name": "Pixel Panda",
+     "url": "https://example.com/pixelpanda",
+     "type": "website"
+    },
+    {
+     "name": "Pixel Panda on X",
+     "url": "https://x.example.com/pixelpanda",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Pixel Panda</strong> is a community meme coin with no promised utility. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "ebWx6q6vt7i1",
+   "name": "Tidal Bridge",
+   "symbol": "TDBR",
+   "color": "#0284c7",
+   "tags": [
+    "defi"
+   ],
+   "icon": "png",
+   "basePrice": 2.14,
+   "circulating": 2600000000,
+   "total": 2808000000,
+   "max": 5000000000,
+   "listedOffsetDays": -2221,
+   "curve": {
+    "drift": 0.326,
+    "a1": 0.024,
+    "p1": 61200,
+    "a2": 0.074,
+    "p2": 7171200,
+    "a3": 0.466,
+    "p3": 76809600,
+    "phase": [
+     2.282866705460474,
+     3.270984053993598,
+     4.209890813296661
+    ]
+   },
+   "volumeShare": 0.0782,
+   "numberOfMarkets": 578,
+   "numberOfExchanges": 81,
+   "websiteUrl": "https://example.com/tidalbridge",
+   "links": [
+    {
+     "name": "Tidal Bridge",
+     "url": "https://example.com/tidalbridge",
+     "type": "website"
+    },
+    {
+     "name": "Tidal Bridge on X",
+     "url": "https://x.example.com/tidalbridge",
+     "type": "twitter"
+    },
+    {
+     "name": "r/tidalbridge",
+     "url": "https://reddit.example.com/r/tidalbridge",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Tidal Bridge</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "mCwbN1nS50Jf",
+   "name": "Solace Chain",
+   "symbol": "SOLC",
+   "color": "#9333ea",
+   "tags": [
+    "layer-1"
+   ],
+   "icon": "png",
+   "basePrice": 0.0185,
+   "circulating": 88000000000,
+   "total": 95040000000,
+   "max": 100000000000,
+   "listedOffsetDays": -1508,
+   "curve": {
+    "drift": 0.423,
+    "a1": 0.013,
+    "p1": 64800,
+    "a2": 0.109,
+    "p2": 7516800,
+    "a3": 0.437,
+    "p3": 56937600,
+    "phase": [
+     5.797693258905784,
+     3.215844495743513,
+     3.522482931865379
+    ]
+   },
+   "volumeShare": 0.0513,
+   "numberOfMarkets": 127,
+   "numberOfExchanges": 55,
+   "websiteUrl": "https://example.com/solacechain",
+   "links": [
+    {
+     "name": "Solace Chain",
+     "url": "https://example.com/solacechain",
+     "type": "website"
+    },
+    {
+     "name": "Solace Chain on X",
+     "url": "https://x.example.com/solacechain",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Solace Chain</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "ZVsqXY98XDD5",
+   "name": "Jade Euro",
+   "symbol": "JEUR",
+   "color": "#059669",
+   "tags": [
+    "stablecoin"
+   ],
+   "icon": "png",
+   "basePrice": 1.08,
+   "circulating": 310000000,
+   "total": 310000000,
+   "max": null,
+   "listedOffsetDays": -916,
+   "curve": {
+    "drift": 0,
+    "a1": 0.001,
+    "p1": 28800,
+    "a2": 0.002,
+    "p2": 1641600,
+    "a3": 0,
+    "p3": 1,
+    "phase": [
+     0.3605654933303595,
+     3.4526863648928705,
+     0
+    ]
+   },
+   "volumeShare": 0.0536,
+   "numberOfMarkets": 709,
+   "numberOfExchanges": 3,
+   "websiteUrl": null,
+   "links": [],
+   "description": "<p><strong>Jade Euro</strong> is a stablecoin that tracks the value of a fiat currency. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "Cbr8hKMVvbrr",
+   "name": "Monsoon Fi",
+   "symbol": "MNSF",
+   "color": "#1d4ed8",
+   "tags": [
+    "defi"
+   ],
+   "icon": "svg",
+   "basePrice": 0.274,
+   "circulating": 3900000000,
+   "total": 4212000000.0000005,
+   "max": 10000000000,
+   "listedOffsetDays": -400,
+   "curve": {
+    "drift": 0.489,
+    "a1": 0.025,
+    "p1": 79200,
+    "a2": 0.111,
+    "p2": 1555200,
+    "a3": 0.326,
+    "p3": 74304000,
+    "phase": [
+     2.719161615399644,
+     3.138773590736091,
+     1.6365590319782497
+    ]
+   },
+   "volumeShare": 0.0896,
+   "numberOfMarkets": 453,
+   "numberOfExchanges": 16,
+   "websiteUrl": "https://example.com/monsoonfi",
+   "links": [
+    {
+     "name": "Monsoon Fi",
+     "url": "https://example.com/monsoonfi",
+     "type": "website"
+    },
+    {
+     "name": "Monsoon Fi on X",
+     "url": "https://x.example.com/monsoonfi",
+     "type": "twitter"
+    },
+    {
+     "name": "r/monsoonfi",
+     "url": "https://reddit.example.com/r/monsoonfi",
+     "type": "reddit"
+    }
+   ],
+   "description": null,
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "7WvLivFVMesk",
+   "name": "Lantern Dog",
+   "symbol": "LNDG",
+   "color": "#facc15",
+   "tags": [
+    "meme"
+   ],
+   "icon": "png",
+   "basePrice": 0.0153,
+   "circulating": 14000000000,
+   "total": 14000000000,
+   "max": null,
+   "listedOffsetDays": -132,
+   "curve": {
+    "drift": -0.046,
+    "a1": 0.058,
+    "p1": 54000,
+    "a2": 0.214,
+    "p2": 6134400,
+    "a3": 0.449,
+    "p3": 45273600,
+    "phase": [
+     2.859762595398352,
+     5.853678892394528,
+     1.4213215508498251
+    ]
+   },
+   "volumeShare": 0.1264,
+   "numberOfMarkets": 734,
+   "numberOfExchanges": 38,
+   "websiteUrl": "https://example.com/lanterndog",
+   "links": [
+    {
+     "name": "Lantern Dog",
+     "url": "https://example.com/lanterndog",
+     "type": "website"
+    },
+    {
+     "name": "Lantern Dog on X",
+     "url": "https://x.example.com/lanterndog",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Lantern Dog</strong> is a community meme coin with no promised utility. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "X5g8HGUsphcA",
+   "name": "Quartz One",
+   "symbol": "QRTZ",
+   "color": "#e11d48",
+   "tags": [
+    "layer-1",
+    "staking"
+   ],
+   "icon": "png",
+   "basePrice": 48.3,
+   "circulating": 52000000,
+   "total": 56160000,
+   "max": 120000000,
+   "listedOffsetDays": -63,
+   "curve": {
+    "drift": 0.569,
+    "a1": 0.027,
+    "p1": 28800,
+    "a2": 0.12,
+    "p2": 2851200,
+    "a3": 0.449,
+    "p3": 83548800,
+    "phase": [
+     2.894735153792426,
+     4.113526316136122,
+     2.338058628635481
+    ]
+   },
+   "volumeShare": 0.046,
+   "numberOfMarkets": 341,
+   "numberOfExchanges": 94,
+   "websiteUrl": "https://example.com/quartzone",
+   "links": [
+    {
+     "name": "Quartz One",
+     "url": "https://example.com/quartzone",
+     "type": "website"
+    },
+    {
+     "name": "Quartz One on X",
+     "url": "https://x.example.com/quartzone",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Quartz One</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and stake it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "vhN_C4Xr8ZNk",
+   "name": "Bamboo Yield",
+   "symbol": "BMBY",
+   "color": "#65a30d",
+   "tags": [
+    "defi",
+    "staking"
+   ],
+   "icon": "png",
+   "basePrice": 1.37,
+   "circulating": 470000000,
+   "total": 507600000.00000006,
+   "max": 800000000,
+   "listedOffsetDays": -3663,
+   "curve": {
+    "drift": -0.196,
+    "a1": 0.017,
+    "p1": 18000,
+    "a2": 0.106,
+    "p2": 7689600,
+    "a3": 0.25,
+    "p3": 50284800,
+    "phase": [
+     4.190262495325879,
+     4.577980847908184,
+     4.969056002292782
+    ]
+   },
+   "volumeShare": 0.0879,
+   "numberOfMarkets": 552,
+   "numberOfExchanges": 55,
+   "websiteUrl": "https://example.com/bambooyield",
+   "links": [
+    {
+     "name": "Bamboo Yield",
+     "url": "https://example.com/bambooyield",
+     "type": "website"
+    },
+    {
+     "name": "Bamboo Yield on X",
+     "url": "https://x.example.com/bambooyield",
+     "type": "twitter"
+    },
+    {
+     "name": "r/bambooyield",
+     "url": "https://reddit.example.com/r/bambooyield",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Bamboo Yield</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and stake it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "ihrxy9i721Aq",
+   "name": "Ferry Pay",
+   "symbol": "FRYP",
+   "color": "#0891b2",
+   "tags": [
+    "layer-1"
+   ],
+   "icon": "svg",
+   "basePrice": 0.0947,
+   "circulating": 9400000000,
+   "total": 10152000000,
+   "max": 12000000000,
+   "listedOffsetDays": -2928,
+   "curve": {
+    "drift": -0.052,
+    "a1": 0.034,
+    "p1": 43200,
+    "a2": 0.16,
+    "p2": 5270400,
+    "a3": 0.205,
+    "p3": 35596800,
+    "phase": [
+     1.6586149839498103,
+     1.669681308437139,
+     4.171954198079184
+    ]
+   },
+   "volumeShare": 0.1014,
+   "numberOfMarkets": 825,
+   "numberOfExchanges": 69,
+   "websiteUrl": "https://example.com/ferrypay",
+   "links": [
+    {
+     "name": "Ferry Pay",
+     "url": "https://example.com/ferrypay",
+     "type": "website"
+    },
+    {
+     "name": "Ferry Pay on X",
+     "url": "https://x.example.com/ferrypay",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Ferry Pay</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "mMRU3GR-wy_q",
+   "name": "Mango Moon",
+   "symbol": "MGMN",
+   "color": "#f97316",
+   "tags": [
+    "meme"
+   ],
+   "icon": "png",
+   "basePrice": 0.000192,
+   "circulating": 51000000000000,
+   "total": 51000000000000,
+   "max": null,
+   "listedOffsetDays": -2227,
+   "curve": {
+    "drift": 0.396,
+    "a1": 0.062,
+    "p1": 108000,
+    "a2": 0.096,
+    "p2": 2419200,
+    "a3": 0.814,
+    "p3": 27734400,
+    "phase": [
+     1.265801323708147,
+     2.4307491779234263,
+     0.6339934428129346
+    ]
+   },
+   "volumeShare": 0.2757,
+   "numberOfMarkets": 835,
+   "numberOfExchanges": 4,
+   "websiteUrl": "https://example.com/mangomoon",
+   "links": [
+    {
+     "name": "Mango Moon",
+     "url": "https://example.com/mangomoon",
+     "type": "website"
+    },
+    {
+     "name": "Mango Moon on X",
+     "url": "https://x.example.com/mangomoon",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Mango Moon</strong> is a community meme coin with no promised utility. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "sYeFpRB6jgin",
+   "name": "Summit DAO",
+   "symbol": "SMDO",
+   "color": "#4f46e5",
+   "tags": [
+    "defi"
+   ],
+   "icon": "png",
+   "basePrice": 64.8,
+   "circulating": 3100000,
+   "total": 3348000,
+   "max": 5000000,
+   "listedOffsetDays": -1511,
+   "curve": {
+    "drift": -0.168,
+    "a1": 0.025,
+    "p1": 133200,
+    "a2": 0.13,
+    "p2": 3369600,
+    "a3": 0.242,
+    "p3": 31795200,
+    "phase": [
+     5.633058544676751,
+     0.8367305465135724,
+     2.519364808155224
+    ]
+   },
+   "volumeShare": 0.1083,
+   "numberOfMarkets": 65,
+   "numberOfExchanges": 23,
+   "websiteUrl": null,
+   "links": [],
+   "description": "<p><strong>Summit DAO</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "_F-SxxruxewN",
+   "name": "Cobalt Cash",
+   "symbol": "CBLT",
+   "color": "#2563eb",
+   "tags": [
+    "stablecoin",
+    "defi"
+   ],
+   "icon": "png",
+   "basePrice": 1,
+   "circulating": 960000000,
+   "total": 960000000,
+   "max": null,
+   "listedOffsetDays": -907,
+   "curve": {
+    "drift": 0,
+    "a1": 0.001,
+    "p1": 14400,
+    "a2": 0.002,
+    "p2": 950400,
+    "a3": 0,
+    "p3": 1,
+    "phase": [
+     3.8023904870077967,
+     4.386845630295575,
+     0
+    ]
+   },
+   "volumeShare": 0.1147,
+   "numberOfMarkets": 831,
+   "numberOfExchanges": 68,
+   "websiteUrl": "https://example.com/cobaltcash",
+   "links": [
+    {
+     "name": "Cobalt Cash",
+     "url": "https://example.com/cobaltcash",
+     "type": "website"
+    },
+    {
+     "name": "Cobalt Cash on X",
+     "url": "https://x.example.com/cobaltcash",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Cobalt Cash</strong> is a stablecoin that tracks the value of a fiat currency. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "Tzi_Rw9trcr9",
+   "name": "Ember Grid",
+   "symbol": "EMBR",
+   "color": "#dc2626",
+   "tags": [
+    "layer-1"
+   ],
+   "icon": "svg",
+   "basePrice": 3.08,
+   "circulating": 640000000,
+   "total": 691200000,
+   "max": 1000000000,
+   "listedOffsetDays": -409,
+   "curve": {
+    "drift": -0.155,
+    "a1": 0.016,
+    "p1": 104400,
+    "a2": 0.091,
+    "p2": 1468800,
+    "a3": 0.186,
+    "p3": 39398400,
+    "phase": [
+     3.4094167213700715,
+     0.5145369597896934,
+     5.889588169269264
+    ]
+   },
+   "volumeShare": 0.0443,
+   "numberOfMarkets": 147,
+   "numberOfExchanges": 61,
+   "websiteUrl": "https://example.com/embergrid",
+   "links": [
+    {
+     "name": "Ember Grid",
+     "url": "https://example.com/embergrid",
+     "type": "website"
+    },
+    {
+     "name": "Ember Grid on X",
+     "url": "https://x.example.com/embergrid",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Ember Grid</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 1
+  },
+  {
+   "uuid": "S7mHDk2ph48w",
+   "name": "Origami Finance",
+   "symbol": "ORGM",
+   "color": "#db2777",
+   "tags": [
+    "defi"
+   ],
+   "icon": "png",
+   "basePrice": 0.0532,
+   "circulating": 18000000000,
+   "total": 19440000000,
+   "max": 25000000000,
+   "listedOffsetDays": -134,
+   "curve": {
+    "drift": -0.23,
+    "a1": 0.021,
+    "p1": 36000,
+    "a2": 0.089,
+    "p2": 7344000,
+    "a3": 0.465,
+    "p3": 35337600,
+    "phase": [
+     2.902449096636847,
+     1.4008197476807982,
+     3.0287672885786745
+    ]
+   },
+   "volumeShare": 0.0423,
+   "numberOfMarkets": 166,
+   "numberOfExchanges": 109,
+   "websiteUrl": "https://example.com/origamifinance",
+   "links": [
+    {
+     "name": "Origami Finance",
+     "url": "https://example.com/origamifinance",
+     "type": "website"
+    },
+    {
+     "name": "Origami Finance on X",
+     "url": "https://x.example.com/origamifinance",
+     "type": "twitter"
+    },
+    {
+     "name": "r/origamifinance",
+     "url": "https://reddit.example.com/r/origamifinance",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Origami Finance</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 2
+  },
+  {
+   "uuid": "BNMEkSyw_kew",
+   "name": "Turtle Coin Pro",
+   "symbol": "TTLP",
+   "color": "#16a34a",
+   "tags": [
+    "meme"
+   ],
+   "icon": "png",
+   "basePrice": 0.0067,
+   "circulating": 2400000000000,
+   "total": 2400000000000,
+   "max": null,
+   "listedOffsetDays": -50,
+   "curve": {
+    "drift": 0.286,
+    "a1": 0.039,
+    "p1": 133200,
+    "a2": 0.352,
+    "p2": 6134400,
+    "a3": 0.433,
+    "p3": 62035200,
+    "phase": [
+     5.75286055315286,
+     0.5821132600866258,
+     2.848756443858147
+    ]
+   },
+   "volumeShare": 0.3673,
+   "numberOfMarkets": 606,
+   "numberOfExchanges": 71,
+   "websiteUrl": "https://example.com/turtlecoinpro",
+   "links": [
+    {
+     "name": "Turtle Coin Pro",
+     "url": "https://example.com/turtlecoinpro",
+     "type": "website"
+    },
+    {
+     "name": "Turtle Coin Pro on X",
+     "url": "https://x.example.com/turtlecoinpro",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Turtle Coin Pro</strong> is a community meme coin with no promised utility. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 2
+  },
+  {
+   "uuid": "CWJew9jzPS3E",
+   "name": "Prism Layer",
+   "symbol": "PRSM",
+   "color": "#7c3aed",
+   "tags": [
+    "layer-1",
+    "staking"
+   ],
+   "icon": "png",
+   "basePrice": 11.2,
+   "circulating": 270000000,
+   "total": 291600000,
+   "max": 500000000,
+   "listedOffsetDays": -3656,
+   "curve": {
+    "drift": 0.301,
+    "a1": 0.02,
+    "p1": 93600,
+    "a2": 0.144,
+    "p2": 1382400,
+    "a3": 0.187,
+    "p3": 52963200,
+    "phase": [
+     2.586251572361216,
+     1.2849839045014233,
+     3.536806495636702
+    ]
+   },
+   "volumeShare": 0.02,
+   "numberOfMarkets": 233,
+   "numberOfExchanges": 49,
+   "websiteUrl": "https://example.com/prismlayer",
+   "links": [
+    {
+     "name": "Prism Layer",
+     "url": "https://example.com/prismlayer",
+     "type": "website"
+    },
+    {
+     "name": "Prism Layer on X",
+     "url": "https://x.example.com/prismlayer",
+     "type": "twitter"
+    }
+   ],
+   "description": null,
+   "notices": [],
+   "tier": 2
+  },
+  {
+   "uuid": "4mm8t6yYgF62",
+   "name": "Delta Rice Index",
+   "symbol": "DRIX",
+   "color": "#ca8a04",
+   "tags": [
+    "defi"
+   ],
+   "icon": "svg",
+   "basePrice": 0.882,
+   "circulating": 120000000,
+   "total": 129600000.00000001,
+   "max": 150000000,
+   "listedOffsetDays": -2909,
+   "curve": {
+    "drift": 0.296,
+    "a1": 0.025,
+    "p1": 50400,
+    "a2": 0.185,
+    "p2": 2851200,
+    "a3": 0.368,
+    "p3": 38188800,
+    "phase": [
+     3.6606837872508913,
+     0.08978368695825338,
+     5.333317776778713
+    ]
+   },
+   "volumeShare": 0.0328,
+   "numberOfMarkets": 569,
+   "numberOfExchanges": 47,
+   "websiteUrl": "https://example.com/deltaricex",
+   "links": [
+    {
+     "name": "Delta Rice Index",
+     "url": "https://example.com/deltaricex",
+     "type": "website"
+    },
+    {
+     "name": "Delta Rice Index on X",
+     "url": "https://x.example.com/deltaricex",
+     "type": "twitter"
+    },
+    {
+     "name": "r/deltaricex",
+     "url": "https://reddit.example.com/r/deltaricex",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Delta Rice Index</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 2
+  },
+  {
+   "uuid": "WfLGAvKT4Y5k",
+   "name": "Cloud Kitten",
+   "symbol": "CLKT",
+   "color": "#38bdf8",
+   "tags": [
+    "meme"
+   ],
+   "icon": "png",
+   "basePrice": 0.0000412,
+   "circulating": 900000000000000,
+   "total": 900000000000000,
+   "max": null,
+   "listedOffsetDays": -2224,
+   "curve": {
+    "drift": 0.146,
+    "a1": 0.04,
+    "p1": 21600,
+    "a2": 0.075,
+    "p2": 2246400,
+    "a3": 0.243,
+    "p3": 79660800,
+    "phase": [
+     4.918409506082535,
+     3.3363087063841523,
+     5.77847297004424
+    ]
+   },
+   "volumeShare": 0.3963,
+   "numberOfMarkets": 438,
+   "numberOfExchanges": 41,
+   "websiteUrl": null,
+   "links": [],
+   "description": "<p><strong>Cloud Kitten</strong> is a community meme coin with no promised utility. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 2
+  },
+  {
+   "uuid": "-JtxiJme_wvB",
+   "name": "Basalt",
+   "symbol": "BSLT",
+   "color": "#475569",
+   "tags": [
+    "layer-1"
+   ],
+   "icon": "png",
+   "basePrice": 0.335,
+   "circulating": 7700000000,
+   "total": 8316000000.000001,
+   "max": 10000000000,
+   "listedOffsetDays": -1530,
+   "curve": {
+    "drift": 0.218,
+    "a1": 0.018,
+    "p1": 129600,
+    "a2": 0.19,
+    "p2": 7430400,
+    "a3": 0.236,
+    "p3": 75600000,
+    "phase": [
+     3.83923260467127,
+     5.01653718771413,
+     3.060979143800214
+    ]
+   },
+   "volumeShare": 0.0134,
+   "numberOfMarkets": 807,
+   "numberOfExchanges": 58,
+   "websiteUrl": "https://example.com/basalt",
+   "links": [
+    {
+     "name": "Basalt",
+     "url": "https://example.com/basalt",
+     "type": "website"
+    },
+    {
+     "name": "Basalt on X",
+     "url": "https://x.example.com/basalt",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Basalt</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 2
+  },
+  {
+   "uuid": "2AXSgwFiwgZT",
+   "name": "Lagoon Stable",
+   "symbol": "LGNS",
+   "color": "#10b981",
+   "tags": [
+    "stablecoin"
+   ],
+   "icon": "png",
+   "basePrice": 1,
+   "circulating": 2200000000,
+   "total": 2200000000,
+   "max": null,
+   "listedOffsetDays": -900,
+   "curve": {
+    "drift": 0,
+    "a1": 0.001,
+    "p1": 18000,
+    "a2": 0.002,
+    "p2": 1296000,
+    "a3": 0,
+    "p3": 1,
+    "phase": [
+     4.681781856017188,
+     4.350637395363301,
+     0
+    ]
+   },
+   "volumeShare": 0.0347,
+   "numberOfMarkets": 567,
+   "numberOfExchanges": 28,
+   "websiteUrl": "https://example.com/lagoonstable",
+   "links": [
+    {
+     "name": "Lagoon Stable",
+     "url": "https://example.com/lagoonstable",
+     "type": "website"
+    },
+    {
+     "name": "Lagoon Stable on X",
+     "url": "https://x.example.com/lagoonstable",
+     "type": "twitter"
+    },
+    {
+     "name": "r/lagoonstable",
+     "url": "https://reddit.example.com/r/lagoonstable",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Lagoon Stable</strong> is a stablecoin that tracks the value of a fiat currency. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 2
+  },
+  {
+   "uuid": "piACNgWqgJrs",
+   "name": "Hive Lending",
+   "symbol": "HIVL",
+   "color": "#eab308",
+   "tags": [
+    "defi",
+    "staking"
+   ],
+   "icon": "svg",
+   "basePrice": 9.71,
+   "circulating": 45000000,
+   "total": 48600000,
+   "max": 60000000,
+   "listedOffsetDays": -405,
+   "curve": {
+    "drift": 0.418,
+    "a1": 0.017,
+    "p1": 122400,
+    "a2": 0.106,
+    "p2": 6825600,
+    "a3": 0.307,
+    "p3": 50457600,
+    "phase": [
+     3.381366012673825,
+     1.7465298295672984,
+     0.7323250234872103
+    ]
+   },
+   "volumeShare": 0.0566,
+   "numberOfMarkets": 841,
+   "numberOfExchanges": 47,
+   "websiteUrl": "https://example.com/hivelending",
+   "links": [
+    {
+     "name": "Hive Lending",
+     "url": "https://example.com/hivelending",
+     "type": "website"
+    },
+    {
+     "name": "Hive Lending on X",
+     "url": "https://x.example.com/hivelending",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Hive Lending</strong> is a decentralised finance protocol. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and stake it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 2
+  },
+  {
+   "uuid": "AVbj0RD7C1ZW",
+   "name": "Night Market",
+   "symbol": "NMKT",
+   "color": "#f43f5e",
+   "tags": [
+    "meme",
+    "defi"
+   ],
+   "icon": "png",
+   "basePrice": 0.118,
+   "circulating": 6600000000,
+   "total": 7128000000,
+   "max": 10000000000,
+   "listedOffsetDays": -140,
+   "curve": {
+    "drift": -0.204,
+    "a1": 0.02,
+    "p1": 118800,
+    "a2": 0.073,
+    "p2": 2419200,
+    "a3": 0.799,
+    "p3": 90374400,
+    "phase": [
+     0.2528112148586661,
+     1.7674954731203616,
+     1.0109373125527055
+    ]
+   },
+   "volumeShare": 0.1488,
+   "numberOfMarkets": 788,
+   "numberOfExchanges": 117,
+   "websiteUrl": "https://example.com/nightmarket",
+   "links": [
+    {
+     "name": "Night Market",
+     "url": "https://example.com/nightmarket",
+     "type": "website"
+    },
+    {
+     "name": "Night Market on X",
+     "url": "https://x.example.com/nightmarket",
+     "type": "twitter"
+    }
+   ],
+   "description": "<p><strong>Night Market</strong> is a community meme coin with no promised utility. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and trade it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 2
+  },
+  {
+   "uuid": "BZJ8fZPjcxkG",
+   "name": "Zenith Core",
+   "symbol": "ZNTH",
+   "color": "#0d9488",
+   "tags": [
+    "layer-1",
+    "staking"
+   ],
+   "icon": "png",
+   "basePrice": 0.0049,
+   "circulating": 150000000000,
+   "total": 162000000000,
+   "max": 200000000000,
+   "listedOffsetDays": -68,
+   "curve": {
+    "drift": -0.061,
+    "a1": 0.013,
+    "p1": 50400,
+    "a2": 0.053,
+    "p2": 5356800,
+    "a3": 0.254,
+    "p3": 90892800,
+    "phase": [
+     3.7528222772013398,
+     3.1629900224506855,
+     0.8817163289804012
+    ]
+   },
+   "volumeShare": 0.0611,
+   "numberOfMarkets": 466,
+   "numberOfExchanges": 100,
+   "websiteUrl": "https://example.com/zenithcore",
+   "links": [
+    {
+     "name": "Zenith Core",
+     "url": "https://example.com/zenithcore",
+     "type": "website"
+    },
+    {
+     "name": "Zenith Core on X",
+     "url": "https://x.example.com/zenithcore",
+     "type": "twitter"
+    },
+    {
+     "name": "r/zenithcore",
+     "url": "https://reddit.example.com/r/zenithcore",
+     "type": "reddit"
+    }
+   ],
+   "description": "<p><strong>Zenith Core</strong> is a layer 1 blockchain with its own validators. It is a <em>fictional</em> asset created for the Sun* React Native Mock Project and has no real market.</p><h3>What can it do?</h3><p>Holders can send, receive and stake it in the training app.</p><ul><li>Prices are simulated.</li><li>Do not use this data for investment decisions.</li></ul>",
+   "notices": [],
+   "tier": 2
+  }
+ ],
+ "tags": [
+  {
+   "slug": "defi",
+   "name": "DeFi",
+   "description": "Decentralised finance: lending, swaps and yield."
+  },
+  {
+   "slug": "stablecoin",
+   "name": "Stablecoins",
+   "description": "Coins designed to keep a stable price against a fiat currency."
+  },
+  {
+   "slug": "layer-1",
+   "name": "Layer 1",
+   "description": "Base blockchains that settle their own transactions."
+  },
+  {
+   "slug": "meme",
+   "name": "Meme",
+   "description": "Community coins that started as a joke."
+  },
+  {
+   "slug": "staking",
+   "name": "Staking",
+   "description": "Coins that can be locked to help secure a network."
+  }
+ ],
+ "fiat": [
+  {
+   "uuid": "yhjMzLPhuIDl",
+   "symbol": "USD",
+   "name": "US Dollar",
+   "sign": "$",
+   "usd": 1
+  },
+  {
+   "uuid": "5k-_VTxqtCEI",
+   "symbol": "EUR",
+   "name": "Euro",
+   "sign": "€",
+   "usd": 1.08
+  },
+  {
+   "uuid": "vnd-fiat-mock",
+   "symbol": "VND",
+   "name": "Vietnamese Dong",
+   "sign": "₫",
+   "usd": 0.00003937007874015748
+  },
+  {
+   "uuid": "jpy-fiat-mock",
+   "symbol": "JPY",
+   "name": "Japanese Yen",
+   "sign": "¥",
+   "usd": 0.006613756613756614
+  }
+ ]
+}

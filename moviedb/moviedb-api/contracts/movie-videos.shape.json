@@ -1,0 +1,19 @@
+{
+ "source": "TMDB OpenAPI (developer.themoviedb.org) GET /3/movie/{movie_id}/videos; keys renamed by src/moviedb-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.id": "number",
+  "$.results": "array",
+  "$.results[]": "object",
+  "$.results[].iso_639_1": "string",
+  "$.results[].iso_3166_1": "string",
+  "$.results[].name": "string",
+  "$.results[].key": "string",
+  "$.results[].site": "string",
+  "$.results[].size": "number",
+  "$.results[].type": "string",
+  "$.results[].official": "boolean",
+  "$.results[].published_at": "string",
+  "$.results[].id": "string"
+ }
+}

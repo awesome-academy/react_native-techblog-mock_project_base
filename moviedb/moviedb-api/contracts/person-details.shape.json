@@ -1,0 +1,21 @@
+{
+ "source": "TMDB OpenAPI (developer.themoviedb.org) GET /3/person/{person_id}; keys renamed by src/moviedb-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.adult": "boolean",
+  "$.also_known_as": "array",
+  "$.also_known_as[]": "string",
+  "$.biography": "string",
+  "$.birthday": "string",
+  "$.deathday": "null",
+  "$.gender": "number",
+  "$.homepage": "null",
+  "$.id": "number",
+  "$.imdb_id": "string",
+  "$.main_department": "string",
+  "$.name": "string",
+  "$.birthplace": "string",
+  "$.popularity": "number",
+  "$.photo": "string"
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "moviedb-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API giả lập TMDB (dữ liệu hư cấu) cho đề Movie DB, Mock Project React Native",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "start:test": "API_DELAY_MS=0 node server.mjs",
+    "generate-data": "node tools/generate-moviedb-data.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

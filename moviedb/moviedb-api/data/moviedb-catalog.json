@@ -1,0 +1,4495 @@
+{
+ "note": "Fictional data for the Mock Project React Native (Movie DB). Not TMDB content.",
+ "genres": [
+  {
+   "id": 28,
+   "name": {
+    "en": "Action",
+    "vi": "Phim Hành Động"
+   }
+  },
+  {
+   "id": 12,
+   "name": {
+    "en": "Adventure",
+    "vi": "Phim Phiêu Lưu"
+   }
+  },
+  {
+   "id": 16,
+   "name": {
+    "en": "Animation",
+    "vi": "Phim Hoạt Hình"
+   }
+  },
+  {
+   "id": 35,
+   "name": {
+    "en": "Comedy",
+    "vi": "Phim Hài"
+   }
+  },
+  {
+   "id": 80,
+   "name": {
+    "en": "Crime",
+    "vi": "Phim Hình Sự"
+   }
+  },
+  {
+   "id": 99,
+   "name": {
+    "en": "Documentary",
+    "vi": "Phim Tài Liệu"
+   }
+  },
+  {
+   "id": 18,
+   "name": {
+    "en": "Drama",
+    "vi": "Phim Chính Kịch"
+   }
+  },
+  {
+   "id": 10751,
+   "name": {
+    "en": "Family",
+    "vi": "Phim Gia Đình"
+   }
+  },
+  {
+   "id": 14,
+   "name": {
+    "en": "Fantasy",
+    "vi": "Phim Giả Tượng"
+   }
+  },
+  {
+   "id": 36,
+   "name": {
+    "en": "History",
+    "vi": "Phim Lịch Sử"
+   }
+  },
+  {
+   "id": 27,
+   "name": {
+    "en": "Horror",
+    "vi": "Phim Kinh Dị"
+   }
+  },
+  {
+   "id": 10402,
+   "name": {
+    "en": "Music",
+    "vi": "Phim Nhạc"
+   }
+  },
+  {
+   "id": 9648,
+   "name": {
+    "en": "Mystery",
+    "vi": "Phim Bí Ẩn"
+   }
+  },
+  {
+   "id": 10749,
+   "name": {
+    "en": "Romance",
+    "vi": "Phim Lãng Mạn"
+   }
+  },
+  {
+   "id": 878,
+   "name": {
+    "en": "Science Fiction",
+    "vi": "Phim Khoa Học Viễn Tưởng"
+   }
+  },
+  {
+   "id": 10770,
+   "name": {
+    "en": "TV Movie",
+    "vi": "Chương Trình Truyền Hình"
+   }
+  },
+  {
+   "id": 53,
+   "name": {
+    "en": "Thriller",
+    "vi": "Phim Gây Cấn"
+   }
+  },
+  {
+   "id": 10752,
+   "name": {
+    "en": "War",
+    "vi": "Phim Chiến Tranh"
+   }
+  },
+  {
+   "id": 37,
+   "name": {
+    "en": "Western",
+    "vi": "Phim Miền Tây"
+   }
+  }
+ ],
+ "movies": [
+  {
+   "id": 50100,
+   "title": {
+    "en": "The Lantern Keeper",
+    "vi": "Người Giữ Đèn"
+   },
+   "overview": {
+    "en": "An old lighthouse keeper teaches a runaway girl to read the sea before the last storm of the season.",
+    "vi": "Ông lão giữ hải đăng dạy cô bé bỏ nhà đi cách đọc biển trước cơn bão cuối mùa."
+   },
+   "tagline": {
+    "en": "Some lights are meant to be shared.",
+    "vi": "Có những ngọn đèn sinh ra để sẻ chia."
+   },
+   "genre_ids": [
+    18,
+    10751
+   ],
+   "release_offset_days": -35,
+   "runtime": 126,
+   "popularity": 398.083,
+   "vote_average": 6.908,
+   "vote_count": 31189,
+   "budget": 35000000,
+   "revenue": 50000000,
+   "original_language": "en",
+   "company_ids": [
+    9303
+   ],
+   "cast": [
+    {
+     "person_id": 7112,
+     "order": 0,
+     "character": {
+      "en": "Hoshino, the captain",
+      "vi": "Hoshino, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7132,
+     "order": 1,
+     "character": {
+      "en": "Lan, the captain",
+      "vi": "Lan, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7117,
+     "order": 2,
+     "character": {
+      "en": "Benoit, the teacher",
+      "vi": "Benoit, cô giáo"
+     }
+    },
+    {
+     "person_id": 7123,
+     "order": 3,
+     "character": {
+      "en": "Quân, the mother",
+      "vi": "Quân, người mẹ"
+     }
+    },
+    {
+     "person_id": 7135,
+     "order": 4,
+     "character": {
+      "en": "Chi, the courier",
+      "vi": "Chi, người giao hàng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7100,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "v-VvrAftYP7",
+     "lang": "en",
+     "region": "US",
+     "name": "The Lantern Keeper | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -65
+    },
+    {
+     "key": "-aA8Wz8eu8G",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Người Giữ Đèn | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -55
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 0
+  },
+  {
+   "id": 50107,
+   "title": {
+    "en": "Neon Monsoon",
+    "vi": "Gió Mùa Neon"
+   },
+   "overview": {
+    "en": "A courier caught in a citywide blackout must deliver a package that three gangs want back.",
+    "vi": "Một shipper kẹt trong đêm cả thành phố mất điện phải giao gói hàng mà ba băng nhóm đều muốn đòi lại."
+   },
+   "tagline": {
+    "en": "One night. No lights. No mercy.",
+    "vi": "Một đêm. Không đèn. Không khoan nhượng."
+   },
+   "genre_ids": [
+    28,
+    80,
+    53
+   ],
+   "release_offset_days": -27,
+   "runtime": 106,
+   "popularity": 277.961,
+   "vote_average": 8.806,
+   "vote_count": 25982,
+   "budget": 6000000,
+   "revenue": 322000000,
+   "original_language": "en",
+   "company_ids": [
+    9304
+   ],
+   "cast": [
+    {
+     "person_id": 7120,
+     "order": 0,
+     "character": {
+      "en": "An, the engineer",
+      "vi": "An, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7125,
+     "order": 1,
+     "character": {
+      "en": "Thảo, the captain",
+      "vi": "Thảo, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7139,
+     "order": 2,
+     "character": {
+      "en": "Hà, the teacher",
+      "vi": "Hà, cô giáo"
+     }
+    },
+    {
+     "person_id": 7110,
+     "order": 3,
+     "character": {
+      "en": "Ruiz, the old friend",
+      "vi": "Ruiz, bạn cũ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7101,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "SwCx7_W2gdi",
+     "lang": "en",
+     "region": "US",
+     "name": "Neon Monsoon | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -57
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 1
+  },
+  {
+   "id": 50114,
+   "title": {
+    "en": "Paper Moons",
+    "vi": "Trăng Giấy"
+   },
+   "overview": {
+    "en": "Two siblings fold paper animals that come alive only under a full moon.",
+    "vi": "Hai chị em gấp những con vật bằng giấy chỉ sống dậy vào đêm trăng tròn."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    16,
+    10751,
+    14
+   ],
+   "release_offset_days": -18,
+   "runtime": 85,
+   "popularity": 71.971,
+   "vote_average": 5.676,
+   "vote_count": 23938,
+   "budget": 0,
+   "revenue": 207000000,
+   "original_language": "en",
+   "company_ids": [
+    9301,
+    9304
+   ],
+   "cast": [
+    {
+     "person_id": 7129,
+     "order": 0,
+     "character": {
+      "en": "Vy, the detective",
+      "vi": "Vy, thanh tra"
+     }
+    },
+    {
+     "person_id": 7121,
+     "order": 1,
+     "character": {
+      "en": "Phúc, the stranger",
+      "vi": "Phúc, người lạ"
+     }
+    },
+    {
+     "person_id": 7123,
+     "order": 2,
+     "character": {
+      "en": "Quân, the teacher",
+      "vi": "Quân, cô giáo"
+     }
+    },
+    {
+     "person_id": 7113,
+     "order": 3,
+     "character": {
+      "en": "Reyes, the captain",
+      "vi": "Reyes, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 4,
+     "character": {
+      "en": "Holm, the captain",
+      "vi": "Holm, thuyền trưởng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7102,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "bTrtqUEmGVj",
+     "lang": "en",
+     "region": "US",
+     "name": "Paper Moons | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -48
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 2
+  },
+  {
+   "id": 50121,
+   "title": {
+    "en": "Orbit of Silence",
+    "vi": "Quỹ Đạo Im Lặng"
+   },
+   "overview": {
+    "en": "The last engineer on a research station hears a voice on a channel that was shut down years ago.",
+    "vi": "Kỹ sư cuối cùng trên trạm nghiên cứu nghe thấy giọng nói trên một kênh đã ngừng phát từ nhiều năm."
+   },
+   "tagline": {
+    "en": "Space is not empty.",
+    "vi": "Không gian không hề trống rỗng."
+   },
+   "genre_ids": [
+    878,
+    18
+   ],
+   "release_offset_days": -34,
+   "runtime": 121,
+   "popularity": 178.524,
+   "vote_average": 5.251,
+   "vote_count": 35570,
+   "budget": 81000000,
+   "revenue": 359000000,
+   "original_language": "vi",
+   "company_ids": [
+    9301
+   ],
+   "cast": [
+    {
+     "person_id": 7117,
+     "order": 0,
+     "character": {
+      "en": "Benoit, the engineer",
+      "vi": "Benoit, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7120,
+     "order": 1,
+     "character": {
+      "en": "An, the old friend",
+      "vi": "An, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7108,
+     "order": 2,
+     "character": {
+      "en": "Brandt, the captain",
+      "vi": "Brandt, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7109,
+     "order": 3,
+     "character": {
+      "en": "Takeda, the mother",
+      "vi": "Takeda, người mẹ"
+     }
+    },
+    {
+     "person_id": 7124,
+     "order": 4,
+     "character": {
+      "en": "Chi, the mother",
+      "vi": "Chi, người mẹ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7103,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 3
+  },
+  {
+   "id": 50128,
+   "title": {
+    "en": "Rice Field Rhapsody",
+    "vi": "Khúc Ca Đồng Lúa"
+   },
+   "overview": {
+    "en": "A village brass band enters a national contest with borrowed instruments and one week of practice.",
+    "vi": "Ban nhạc kèn của một ngôi làng dự thi toàn quốc với nhạc cụ đi mượn và đúng một tuần tập."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    10402,
+    35
+   ],
+   "release_offset_days": -16,
+   "runtime": 148,
+   "popularity": 371.459,
+   "vote_average": 7.933,
+   "vote_count": 33534,
+   "budget": 65000000,
+   "revenue": 286000000,
+   "original_language": "en",
+   "company_ids": [
+    9308
+   ],
+   "cast": [
+    {
+     "person_id": 7114,
+     "order": 0,
+     "character": {
+      "en": "Holm, the teacher",
+      "vi": "Holm, cô giáo"
+     }
+    },
+    {
+     "person_id": 7119,
+     "order": 1,
+     "character": {
+      "en": "Novak, the mother",
+      "vi": "Novak, người mẹ"
+     }
+    },
+    {
+     "person_id": 7134,
+     "order": 2,
+     "character": {
+      "en": "Minh, the old friend",
+      "vi": "Minh, bạn cũ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7104,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "aymbW3VsKdA",
+     "lang": "en",
+     "region": "US",
+     "name": "Rice Field Rhapsody | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -46
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 4
+  },
+  {
+   "id": 50135,
+   "title": {
+    "en": "The Ninth Floor",
+    "vi": "Tầng Chín"
+   },
+   "overview": {
+    "en": "A night guard notices the elevator keeps stopping at a floor the building does not have.",
+    "vi": "Người bảo vệ ca đêm phát hiện thang máy cứ dừng ở một tầng mà tòa nhà không có."
+   },
+   "tagline": {
+    "en": "Press nine. If you dare.",
+    "vi": "Bấm số chín. Nếu bạn dám."
+   },
+   "genre_ids": [
+    27,
+    9648
+   ],
+   "release_offset_days": -12,
+   "runtime": 108,
+   "popularity": 135.404,
+   "vote_average": 8.547,
+   "vote_count": 23537,
+   "budget": 41000000,
+   "revenue": 385000000,
+   "original_language": "en",
+   "company_ids": [
+    9306,
+    9304
+   ],
+   "cast": [
+    {
+     "person_id": 7128,
+     "order": 0,
+     "character": {
+      "en": "Hà, the stranger",
+      "vi": "Hà, người lạ"
+     }
+    },
+    {
+     "person_id": 7126,
+     "order": 1,
+     "character": {
+      "en": "Dũng, the detective",
+      "vi": "Dũng, thanh tra"
+     }
+    },
+    {
+     "person_id": 7108,
+     "order": 2,
+     "character": {
+      "en": "Brandt, the courier",
+      "vi": "Brandt, người giao hàng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7105,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "kUyYGNZQHt7",
+     "lang": "en",
+     "region": "US",
+     "name": "The Ninth Floor | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -42
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 5
+  },
+  {
+   "id": 50142,
+   "title": {
+    "en": "Harbor of Glass",
+    "vi": "Bến Cảng Thủy Tinh"
+   },
+   "overview": {
+    "en": "A glassblower and a ferry captain meet every evening for one summer, never asking each other’s name.",
+    "vi": "Một người thổi thủy tinh và một thuyền trưởng phà gặp nhau mỗi chiều suốt một mùa hè, không ai hỏi tên ai."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    18,
+    10749
+   ],
+   "release_offset_days": -11,
+   "runtime": 117,
+   "popularity": 787.878,
+   "vote_average": 7.222,
+   "vote_count": 23091,
+   "budget": 36000000,
+   "revenue": 83000000,
+   "original_language": "en",
+   "company_ids": [
+    9304
+   ],
+   "cast": [
+    {
+     "person_id": 7131,
+     "order": 0,
+     "character": {
+      "en": "An, the teacher",
+      "vi": "An, cô giáo"
+     }
+    },
+    {
+     "person_id": 7108,
+     "order": 1,
+     "character": {
+      "en": "Brandt, the engineer",
+      "vi": "Brandt, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7126,
+     "order": 2,
+     "character": {
+      "en": "Dũng, the courier",
+      "vi": "Dũng, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7130,
+     "order": 3,
+     "character": {
+      "en": "Khoa, the teacher",
+      "vi": "Khoa, cô giáo"
+     }
+    },
+    {
+     "person_id": 7109,
+     "order": 4,
+     "character": {
+      "en": "Takeda, the old friend",
+      "vi": "Takeda, bạn cũ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7106,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "6cSN24spEuP",
+     "lang": "en",
+     "region": "US",
+     "name": "Harbor of Glass | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -41
+    },
+    {
+     "key": "HYKjE6amLpN",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Bến Cảng Thủy Tinh | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -31
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": false,
+   "palette": 6
+  },
+  {
+   "id": 50149,
+   "title": {
+    "en": "Copper Canyon Run",
+    "vi": "Cuộc Đua Hẻm Núi Đồng"
+   },
+   "overview": {
+    "en": "A retired rider escorts a mapmaker across a canyon claimed by rival mining towns.",
+    "vi": "Một tay đua đã giải nghệ hộ tống người vẽ bản đồ băng qua hẻm núi mà hai thị trấn mỏ tranh giành."
+   },
+   "tagline": {
+    "en": "The map is worth more than the gold.",
+    "vi": "Tấm bản đồ đáng giá hơn cả vàng."
+   },
+   "genre_ids": [
+    37,
+    12,
+    28
+   ],
+   "release_offset_days": -1,
+   "runtime": 140,
+   "popularity": 25.713,
+   "vote_average": 7.952,
+   "vote_count": 20908,
+   "budget": 0,
+   "revenue": 253000000,
+   "original_language": "vi",
+   "company_ids": [
+    9301
+   ],
+   "cast": [
+    {
+     "person_id": 7108,
+     "order": 0,
+     "character": {
+      "en": "Brandt, the stranger",
+      "vi": "Brandt, người lạ"
+     }
+    },
+    {
+     "person_id": 7115,
+     "order": 1,
+     "character": {
+      "en": "Silva, the captain",
+      "vi": "Silva, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7137,
+     "order": 2,
+     "character": {
+      "en": "Dũng, the captain",
+      "vi": "Dũng, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7131,
+     "order": 3,
+     "character": {
+      "en": "An, the captain",
+      "vi": "An, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7113,
+     "order": 4,
+     "character": {
+      "en": "Reyes, the captain",
+      "vi": "Reyes, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7135,
+     "order": 5,
+     "character": {
+      "en": "Chi, the captain",
+      "vi": "Chi, thuyền trưởng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7107,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 7
+  },
+  {
+   "id": 50156,
+   "title": {
+    "en": "Little Robot, Big Rain",
+    "vi": "Rô-bốt Nhỏ, Mưa To"
+   },
+   "overview": {
+    "en": "A cleaning robot leaves its apartment for the first time to find the owner’s lost cat.",
+    "vi": "Chú rô-bốt dọn nhà lần đầu ra khỏi căn hộ để tìm con mèo đi lạc của chủ."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    16,
+    878,
+    10751
+   ],
+   "release_offset_days": -27,
+   "runtime": 161,
+   "popularity": 358.407,
+   "vote_average": 7.086,
+   "vote_count": 35662,
+   "budget": 6000000,
+   "revenue": 131000000,
+   "original_language": "en",
+   "company_ids": [
+    9303
+   ],
+   "cast": [
+    {
+     "person_id": 7108,
+     "order": 0,
+     "character": {
+      "en": "Brandt, the mother",
+      "vi": "Brandt, người mẹ"
+     }
+    },
+    {
+     "person_id": 7134,
+     "order": 1,
+     "character": {
+      "en": "Minh, the stranger",
+      "vi": "Minh, người lạ"
+     }
+    },
+    {
+     "person_id": 7109,
+     "order": 2,
+     "character": {
+      "en": "Takeda, the old friend",
+      "vi": "Takeda, bạn cũ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7100,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "Pu_HURdsNrv",
+     "lang": "en",
+     "region": "US",
+     "name": "Little Robot, Big Rain | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -57
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 0
+  },
+  {
+   "id": 50163,
+   "title": {
+    "en": "The Quiet Archive",
+    "vi": "Kho Lưu Trữ Lặng Im"
+   },
+   "overview": {
+    "en": "A librarian finds that one record in the city archive is rewritten every night.",
+    "vi": "Một thủ thư phát hiện có một hồ sơ trong kho lưu trữ thành phố bị viết lại mỗi đêm."
+   },
+   "tagline": {
+    "en": "Someone is editing the past.",
+    "vi": "Có ai đó đang sửa lại quá khứ."
+   },
+   "genre_ids": [
+    9648,
+    53
+   ],
+   "release_offset_days": -27,
+   "runtime": 78,
+   "popularity": 397.397,
+   "vote_average": 6.302,
+   "vote_count": 31970,
+   "budget": 22000000,
+   "revenue": 264000000,
+   "original_language": "vi",
+   "company_ids": [
+    9308
+   ],
+   "cast": [
+    {
+     "person_id": 7111,
+     "order": 0,
+     "character": {
+      "en": "Dorne, the engineer",
+      "vi": "Dorne, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7110,
+     "order": 1,
+     "character": {
+      "en": "Ruiz, the engineer",
+      "vi": "Ruiz, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7127,
+     "order": 2,
+     "character": {
+      "en": "Tùng, the engineer",
+      "vi": "Tùng, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7136,
+     "order": 3,
+     "character": {
+      "en": "Ngọc, the captain",
+      "vi": "Ngọc, thuyền trưởng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7101,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "NPnyUMCYXCs",
+     "lang": "en",
+     "region": "US",
+     "name": "The Quiet Archive | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -57
+    },
+    {
+     "key": "XduAVszDGLL",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Kho Lưu Trữ Lặng Im | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -47
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 1
+  },
+  {
+   "id": 50170,
+   "title": {
+    "en": "Summer at Station Twelve",
+    "vi": "Mùa Hè Ở Ga Mười Hai"
+   },
+   "overview": {
+    "en": "A trainee ticket seller falls for a passenger who misses the same train every day.",
+    "vi": "Cô nhân viên bán vé thực tập phải lòng hành khách ngày nào cũng lỡ đúng một chuyến tàu."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    35,
+    10749
+   ],
+   "release_offset_days": -23,
+   "runtime": 151,
+   "popularity": 209.669,
+   "vote_average": 6.82,
+   "vote_count": 361,
+   "budget": 51000000,
+   "revenue": 67000000,
+   "original_language": "en",
+   "company_ids": [
+    9301,
+    9302
+   ],
+   "cast": [
+    {
+     "person_id": 7138,
+     "order": 0,
+     "character": {
+      "en": "Phúc, the engineer",
+      "vi": "Phúc, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7115,
+     "order": 1,
+     "character": {
+      "en": "Silva, the captain",
+      "vi": "Silva, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 2,
+     "character": {
+      "en": "Holm, the teacher",
+      "vi": "Holm, cô giáo"
+     }
+    },
+    {
+     "person_id": 7135,
+     "order": 3,
+     "character": {
+      "en": "Chi, the stranger",
+      "vi": "Chi, người lạ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7102,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "9Rj72NGq4hc",
+     "lang": "en",
+     "region": "US",
+     "name": "Summer at Station Twelve | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -53
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 2
+  },
+  {
+   "id": 50177,
+   "title": {
+    "en": "Iron Delta",
+    "vi": "Châu Thổ Sắt"
+   },
+   "overview": {
+    "en": "A radio operator keeps a small delta outpost connected during a long flood season.",
+    "vi": "Người lính truyền tin giữ liên lạc cho một tiền đồn nhỏ giữa châu thổ suốt mùa lũ dài."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    10752,
+    36,
+    18
+   ],
+   "release_offset_days": -5,
+   "runtime": 96,
+   "popularity": 742.403,
+   "vote_average": 5.972,
+   "vote_count": 21901,
+   "budget": 72000000,
+   "revenue": 229000000,
+   "original_language": "vi",
+   "company_ids": [
+    9301,
+    9303
+   ],
+   "cast": [
+    {
+     "person_id": 7110,
+     "order": 0,
+     "character": {
+      "en": "Ruiz, the detective",
+      "vi": "Ruiz, thanh tra"
+     }
+    },
+    {
+     "person_id": 7122,
+     "order": 1,
+     "character": {
+      "en": "Bảo, the mother",
+      "vi": "Bảo, người mẹ"
+     }
+    },
+    {
+     "person_id": 7123,
+     "order": 2,
+     "character": {
+      "en": "Quân, the courier",
+      "vi": "Quân, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7137,
+     "order": 3,
+     "character": {
+      "en": "Dũng, the courier",
+      "vi": "Dũng, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7139,
+     "order": 4,
+     "character": {
+      "en": "Hà, the courier",
+      "vi": "Hà, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7118,
+     "order": 5,
+     "character": {
+      "en": "Cole, the captain",
+      "vi": "Cole, thuyền trưởng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7103,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 3
+  },
+  {
+   "id": 50184,
+   "title": {
+    "en": "Kitchen of Echoes",
+    "vi": "Gian Bếp Vọng Âm"
+   },
+   "overview": {
+    "en": "A young chef can taste the memories of whoever cooked a dish before her.",
+    "vi": "Cô đầu bếp trẻ nếm được ký ức của người đã nấu món ăn trước mình."
+   },
+   "tagline": {
+    "en": "Every recipe remembers.",
+    "vi": "Công thức nào cũng biết nhớ."
+   },
+   "genre_ids": [
+    18,
+    14
+   ],
+   "release_offset_days": 34,
+   "runtime": 126,
+   "popularity": 876.447,
+   "vote_average": 0,
+   "vote_count": 0,
+   "budget": 0,
+   "revenue": 0,
+   "original_language": "en",
+   "company_ids": [
+    9307
+   ],
+   "cast": [
+    {
+     "person_id": 7117,
+     "order": 0,
+     "character": {
+      "en": "Benoit, the captain",
+      "vi": "Benoit, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7121,
+     "order": 1,
+     "character": {
+      "en": "Phúc, the engineer",
+      "vi": "Phúc, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 2,
+     "character": {
+      "en": "Holm, the stranger",
+      "vi": "Holm, người lạ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7104,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "pWREVSPmJyY",
+     "lang": "en",
+     "region": "US",
+     "name": "Kitchen of Echoes | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": 4
+    },
+    {
+     "key": "a6n4Hwze82P",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Gian Bếp Vọng Âm | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": 14
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 4
+  },
+  {
+   "id": 50191,
+   "title": {
+    "en": "Zero Gravity Zoo",
+    "vi": "Sở Thú Không Trọng Lực"
+   },
+   "overview": {
+    "en": "Animals on an orbiting zoo plan a great escape when the keeper falls asleep.",
+    "vi": "Các con vật ở sở thú trên quỹ đạo lên kế hoạch vượt ngục khi người trông coi ngủ quên."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    16,
+    35,
+    878
+   ],
+   "release_offset_days": 23,
+   "runtime": 0,
+   "popularity": 396.101,
+   "vote_average": 0,
+   "vote_count": 0,
+   "budget": 84000000,
+   "revenue": 0,
+   "original_language": "vi",
+   "company_ids": [
+    9302,
+    9301
+   ],
+   "cast": [
+    {
+     "person_id": 7139,
+     "order": 0,
+     "character": {
+      "en": "Hà, the engineer",
+      "vi": "Hà, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7124,
+     "order": 1,
+     "character": {
+      "en": "Chi, the old friend",
+      "vi": "Chi, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7111,
+     "order": 2,
+     "character": {
+      "en": "Dorne, the teacher",
+      "vi": "Dorne, cô giáo"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7105,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "kQ6pkFmXQef",
+     "lang": "en",
+     "region": "US",
+     "name": "Zero Gravity Zoo | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -7
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 5
+  },
+  {
+   "id": 50198,
+   "title": {
+    "en": "The Long Way to Hoi Lake",
+    "vi": "Đường Dài Về Hồ Hội"
+   },
+   "overview": {
+    "en": "Three old friends walk to the lake where they promised to meet again after forty years.",
+    "vi": "Ba người bạn già đi bộ về hồ nơi họ hẹn gặp lại sau bốn mươi năm."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    12,
+    18
+   ],
+   "release_offset_days": 44,
+   "runtime": 115,
+   "popularity": 573.818,
+   "vote_average": 0,
+   "vote_count": 0,
+   "budget": 90000000,
+   "revenue": 0,
+   "original_language": "en",
+   "company_ids": [
+    9304
+   ],
+   "cast": [
+    {
+     "person_id": 7114,
+     "order": 0,
+     "character": {
+      "en": "Holm, the stranger",
+      "vi": "Holm, người lạ"
+     }
+    },
+    {
+     "person_id": 7113,
+     "order": 1,
+     "character": {
+      "en": "Reyes, the engineer",
+      "vi": "Reyes, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7131,
+     "order": 2,
+     "character": {
+      "en": "An, the stranger",
+      "vi": "An, người lạ"
+     }
+    },
+    {
+     "person_id": 7138,
+     "order": 3,
+     "character": {
+      "en": "Phúc, the stranger",
+      "vi": "Phúc, người lạ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7106,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "ZYHWJkrJFMt",
+     "lang": "en",
+     "region": "US",
+     "name": "The Long Way to Hoi Lake | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": 14
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 6
+  },
+  {
+   "id": 50205,
+   "title": {
+    "en": "Static Hearts",
+    "vi": "Trái Tim Nhiễu Sóng"
+   },
+   "overview": {
+    "en": "Two late-night radio hosts on rival stations start answering each other on air.",
+    "vi": "Hai người dẫn chương trình đêm khuya của hai đài đối thủ bắt đầu trả lời nhau ngay trên sóng."
+   },
+   "tagline": {
+    "en": "Love on a frequency.",
+    "vi": "Tình yêu trên một tần số."
+   },
+   "genre_ids": [
+    10749,
+    10402
+   ],
+   "release_offset_days": 66,
+   "runtime": 0,
+   "popularity": 857.318,
+   "vote_average": 0,
+   "vote_count": 0,
+   "budget": 68000000,
+   "revenue": 0,
+   "original_language": "en",
+   "company_ids": [
+    9301
+   ],
+   "cast": [
+    {
+     "person_id": 7124,
+     "order": 0,
+     "character": {
+      "en": "Chi, the engineer",
+      "vi": "Chi, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7108,
+     "order": 1,
+     "character": {
+      "en": "Brandt, the courier",
+      "vi": "Brandt, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7111,
+     "order": 2,
+     "character": {
+      "en": "Dorne, the stranger",
+      "vi": "Dorne, người lạ"
+     }
+    },
+    {
+     "person_id": 7137,
+     "order": 3,
+     "character": {
+      "en": "Dũng, the engineer",
+      "vi": "Dũng, kỹ sư"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7107,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 7
+  },
+  {
+   "id": 50212,
+   "title": {
+    "en": "Cold Case Ninety-One",
+    "vi": "Hồ Sơ Lạnh 91"
+   },
+   "overview": {
+    "en": "A detective on her last week reopens a case her father could never close.",
+    "vi": "Nữ thanh tra trong tuần làm việc cuối mở lại vụ án mà cha cô chưa bao giờ khép được."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    80,
+    9648,
+    18
+   ],
+   "release_offset_days": 56,
+   "runtime": 118,
+   "popularity": 287.398,
+   "vote_average": 0,
+   "vote_count": 0,
+   "budget": 70000000,
+   "revenue": 0,
+   "original_language": "en",
+   "company_ids": [
+    9303,
+    9307
+   ],
+   "cast": [
+    {
+     "person_id": 7131,
+     "order": 0,
+     "character": {
+      "en": "An, the detective",
+      "vi": "An, thanh tra"
+     }
+    },
+    {
+     "person_id": 7113,
+     "order": 1,
+     "character": {
+      "en": "Reyes, the detective",
+      "vi": "Reyes, thanh tra"
+     }
+    },
+    {
+     "person_id": 7128,
+     "order": 2,
+     "character": {
+      "en": "Hà, the detective",
+      "vi": "Hà, thanh tra"
+     }
+    },
+    {
+     "person_id": 7135,
+     "order": 3,
+     "character": {
+      "en": "Chi, the teacher",
+      "vi": "Chi, cô giáo"
+     }
+    },
+    {
+     "person_id": 7111,
+     "order": 4,
+     "character": {
+      "en": "Dorne, the courier",
+      "vi": "Dorne, người giao hàng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7100,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "ZYT5TyMN4p6",
+     "lang": "en",
+     "region": "US",
+     "name": "Cold Case Ninety-One | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": 26
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 0
+  },
+  {
+   "id": 50219,
+   "title": {
+    "en": "The Kite Republic",
+    "vi": "Cộng Hòa Diều Giấy"
+   },
+   "overview": {
+    "en": "Children of a seaside town declare their own country on a sandbar for one weekend.",
+    "vi": "Lũ trẻ ở thị trấn ven biển tuyên bố lập quốc gia riêng trên một cồn cát trong đúng một cuối tuần."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    10751,
+    35,
+    12
+   ],
+   "release_offset_days": 60,
+   "runtime": 0,
+   "popularity": 608.557,
+   "vote_average": 0,
+   "vote_count": 0,
+   "budget": 0,
+   "revenue": 0,
+   "original_language": "en",
+   "company_ids": [
+    9305
+   ],
+   "cast": [
+    {
+     "person_id": 7113,
+     "order": 0,
+     "character": {
+      "en": "Reyes, the courier",
+      "vi": "Reyes, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7131,
+     "order": 1,
+     "character": {
+      "en": "An, the detective",
+      "vi": "An, thanh tra"
+     }
+    },
+    {
+     "person_id": 7136,
+     "order": 2,
+     "character": {
+      "en": "Ngọc, the teacher",
+      "vi": "Ngọc, cô giáo"
+     }
+    },
+    {
+     "person_id": 7124,
+     "order": 3,
+     "character": {
+      "en": "Chi, the stranger",
+      "vi": "Chi, người lạ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7101,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "TGHXkx2ryNa",
+     "lang": "en",
+     "region": "US",
+     "name": "The Kite Republic | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": 30
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 1
+  },
+  {
+   "id": 50226,
+   "title": {
+    "en": "Ash and Lotus",
+    "vi": "Tro Và Sen"
+   },
+   "overview": {
+    "en": "A potter rebuilds her family kiln after a war, one bowl at a time.",
+    "vi": "Người thợ gốm dựng lại lò nung của gia đình sau chiến tranh, từng chiếc bát một."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    36,
+    18
+   ],
+   "release_offset_days": 8,
+   "runtime": 125,
+   "popularity": 851.332,
+   "vote_average": 0,
+   "vote_count": 0,
+   "budget": 41000000,
+   "revenue": 0,
+   "original_language": "en",
+   "company_ids": [
+    9304,
+    9306
+   ],
+   "cast": [
+    {
+     "person_id": 7109,
+     "order": 0,
+     "character": {
+      "en": "Takeda, the captain",
+      "vi": "Takeda, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7138,
+     "order": 1,
+     "character": {
+      "en": "Phúc, the captain",
+      "vi": "Phúc, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7120,
+     "order": 2,
+     "character": {
+      "en": "An, the mother",
+      "vi": "An, người mẹ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7102,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "tCBqZ5Wugz5",
+     "lang": "en",
+     "region": "US",
+     "name": "Ash and Lotus | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -22
+    },
+    {
+     "key": "r6Z-rXUVQPv",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Tro Và Sen | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -12
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 2
+  },
+  {
+   "id": 50233,
+   "title": {
+    "en": "Firewall",
+    "vi": "Tường Lửa"
+   },
+   "overview": {
+    "en": "A junior security analyst is the only one awake when a bank’s systems start talking back.",
+    "vi": "Nhân viên an ninh mạng tập sự là người duy nhất còn thức khi hệ thống ngân hàng bắt đầu tự trả lời."
+   },
+   "tagline": {
+    "en": "Access denied. To everyone.",
+    "vi": "Từ chối truy cập. Với tất cả mọi người."
+   },
+   "genre_ids": [
+    53,
+    28,
+    878
+   ],
+   "release_offset_days": 21,
+   "runtime": 0,
+   "popularity": 564.96,
+   "vote_average": 0,
+   "vote_count": 0,
+   "budget": 84000000,
+   "revenue": 0,
+   "original_language": "vi",
+   "company_ids": [
+    9303,
+    9308
+   ],
+   "cast": [
+    {
+     "person_id": 7129,
+     "order": 0,
+     "character": {
+      "en": "Vy, the old friend",
+      "vi": "Vy, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7123,
+     "order": 1,
+     "character": {
+      "en": "Quân, the teacher",
+      "vi": "Quân, cô giáo"
+     }
+    },
+    {
+     "person_id": 7121,
+     "order": 2,
+     "character": {
+      "en": "Phúc, the captain",
+      "vi": "Phúc, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7125,
+     "order": 3,
+     "character": {
+      "en": "Thảo, the old friend",
+      "vi": "Thảo, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7130,
+     "order": 4,
+     "character": {
+      "en": "Khoa, the teacher",
+      "vi": "Khoa, cô giáo"
+     }
+    },
+    {
+     "person_id": 7122,
+     "order": 5,
+     "character": {
+      "en": "Bảo, the detective",
+      "vi": "Bảo, thanh tra"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7103,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": false,
+   "palette": 3
+  },
+  {
+   "id": 50240,
+   "title": {
+    "en": "Mango Season",
+    "vi": "Mùa Xoài"
+   },
+   "overview": {
+    "en": "A family reunion goes wrong when everyone claims the grandmother’s mango tree.",
+    "vi": "Buổi họp mặt gia đình rối tung khi ai cũng đòi cây xoài của bà."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    35,
+    10751
+   ],
+   "release_offset_days": -281,
+   "runtime": 162,
+   "popularity": 463.668,
+   "vote_average": 7.626,
+   "vote_count": 965,
+   "budget": 45000000,
+   "revenue": 184000000,
+   "original_language": "en",
+   "company_ids": [
+    9304,
+    9306
+   ],
+   "cast": [
+    {
+     "person_id": 7118,
+     "order": 0,
+     "character": {
+      "en": "Cole, the captain",
+      "vi": "Cole, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 1,
+     "character": {
+      "en": "Holm, the mother",
+      "vi": "Holm, người mẹ"
+     }
+    },
+    {
+     "person_id": 7129,
+     "order": 2,
+     "character": {
+      "en": "Vy, the stranger",
+      "vi": "Vy, người lạ"
+     }
+    },
+    {
+     "person_id": 7111,
+     "order": 3,
+     "character": {
+      "en": "Dorne, the stranger",
+      "vi": "Dorne, người lạ"
+     }
+    },
+    {
+     "person_id": 7123,
+     "order": 4,
+     "character": {
+      "en": "Quân, the mother",
+      "vi": "Quân, người mẹ"
+     }
+    },
+    {
+     "person_id": 7113,
+     "order": 5,
+     "character": {
+      "en": "Reyes, the stranger",
+      "vi": "Reyes, người lạ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7104,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "exnqeQjQzb6",
+     "lang": "en",
+     "region": "US",
+     "name": "Mango Season | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -311
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 4
+  },
+  {
+   "id": 50247,
+   "title": {
+    "en": "Beneath the Pale Tide",
+    "vi": "Dưới Con Nước Nhạt"
+   },
+   "overview": {
+    "en": "Fishermen pull up a bell that rings on its own every high tide.",
+    "vi": "Ngư dân kéo lên một chiếc chuông tự ngân mỗi khi nước lớn."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    27,
+    14
+   ],
+   "release_offset_days": -1282,
+   "runtime": 143,
+   "popularity": 696.117,
+   "vote_average": 6.717,
+   "vote_count": 16940,
+   "budget": 54000000,
+   "revenue": 284000000,
+   "original_language": "vi",
+   "company_ids": [
+    9305
+   ],
+   "cast": [
+    {
+     "person_id": 7119,
+     "order": 0,
+     "character": {
+      "en": "Novak, the teacher",
+      "vi": "Novak, cô giáo"
+     }
+    },
+    {
+     "person_id": 7112,
+     "order": 1,
+     "character": {
+      "en": "Hoshino, the mother",
+      "vi": "Hoshino, người mẹ"
+     }
+    },
+    {
+     "person_id": 7139,
+     "order": 2,
+     "character": {
+      "en": "Hà, the captain",
+      "vi": "Hà, thuyền trưởng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7105,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "5AMU5NMgfKg",
+     "lang": "en",
+     "region": "US",
+     "name": "Beneath the Pale Tide | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -1312
+    },
+    {
+     "key": "7wVh86WpCvn",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Dưới Con Nước Nhạt | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -1302
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 5
+  },
+  {
+   "id": 50254,
+   "title": {
+    "en": "Ledger of Kings",
+    "vi": "Sổ Cái Của Các Vua"
+   },
+   "overview": {
+    "en": "A royal accountant discovers the treasury is funding both sides of a war.",
+    "vi": "Viên quan giữ sổ sách phát hiện ngân khố đang chu cấp cho cả hai phe của một cuộc chiến."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    36,
+    10752,
+    12
+   ],
+   "release_offset_days": -2533,
+   "runtime": 84,
+   "popularity": 451.733,
+   "vote_average": 5.276,
+   "vote_count": 18632,
+   "budget": 0,
+   "revenue": 267000000,
+   "original_language": "en",
+   "company_ids": [
+    9302,
+    9308
+   ],
+   "cast": [
+    {
+     "person_id": 7129,
+     "order": 0,
+     "character": {
+      "en": "Vy, the detective",
+      "vi": "Vy, thanh tra"
+     }
+    },
+    {
+     "person_id": 7124,
+     "order": 1,
+     "character": {
+      "en": "Chi, the teacher",
+      "vi": "Chi, cô giáo"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 2,
+     "character": {
+      "en": "Holm, the teacher",
+      "vi": "Holm, cô giáo"
+     }
+    },
+    {
+     "person_id": 7132,
+     "order": 3,
+     "character": {
+      "en": "Lan, the courier",
+      "vi": "Lan, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7123,
+     "order": 4,
+     "character": {
+      "en": "Quân, the stranger",
+      "vi": "Quân, người lạ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7106,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "r6N2_n97hsM",
+     "lang": "en",
+     "region": "US",
+     "name": "Ledger of Kings | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -2563
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 6
+  },
+  {
+   "id": 50261,
+   "title": {
+    "en": "Pixel Grandma",
+    "vi": "Bà Ngoại Điểm Ảnh"
+   },
+   "overview": {
+    "en": "A grandmother learns to play her grandson’s online game and becomes its best player.",
+    "vi": "Bà ngoại học chơi trò chơi trực tuyến của cháu và trở thành người chơi giỏi nhất."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    16,
+    35,
+    10751
+   ],
+   "release_offset_days": -2124,
+   "runtime": 149,
+   "popularity": 439.569,
+   "vote_average": 8.696,
+   "vote_count": 29010,
+   "budget": 52000000,
+   "revenue": 140000000,
+   "original_language": "vi",
+   "company_ids": [
+    9306,
+    9301
+   ],
+   "cast": [
+    {
+     "person_id": 7138,
+     "order": 0,
+     "character": {
+      "en": "Phúc, the engineer",
+      "vi": "Phúc, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 1,
+     "character": {
+      "en": "Holm, the stranger",
+      "vi": "Holm, người lạ"
+     }
+    },
+    {
+     "person_id": 7108,
+     "order": 2,
+     "character": {
+      "en": "Brandt, the teacher",
+      "vi": "Brandt, cô giáo"
+     }
+    },
+    {
+     "person_id": 7129,
+     "order": 3,
+     "character": {
+      "en": "Vy, the captain",
+      "vi": "Vy, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7127,
+     "order": 4,
+     "character": {
+      "en": "Tùng, the engineer",
+      "vi": "Tùng, kỹ sư"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7107,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 7
+  },
+  {
+   "id": 50268,
+   "title": {
+    "en": "The Bridge at Dawn",
+    "vi": "Cây Cầu Lúc Bình Minh"
+   },
+   "overview": {
+    "en": "Two engineers from opposite banks must finish a bridge before the river floods.",
+    "vi": "Hai kỹ sư ở hai bờ sông phải hoàn thành cây cầu trước khi lũ về."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    18,
+    10749,
+    36
+   ],
+   "release_offset_days": -4936,
+   "runtime": 161,
+   "popularity": 819.43,
+   "vote_average": 8.304,
+   "vote_count": 12288,
+   "budget": 82000000,
+   "revenue": 137000000,
+   "original_language": "en",
+   "company_ids": [
+    9303
+   ],
+   "cast": [
+    {
+     "person_id": 7129,
+     "order": 0,
+     "character": {
+      "en": "Vy, the mother",
+      "vi": "Vy, người mẹ"
+     }
+    },
+    {
+     "person_id": 7111,
+     "order": 1,
+     "character": {
+      "en": "Dorne, the teacher",
+      "vi": "Dorne, cô giáo"
+     }
+    },
+    {
+     "person_id": 7109,
+     "order": 2,
+     "character": {
+      "en": "Takeda, the courier",
+      "vi": "Takeda, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7121,
+     "order": 3,
+     "character": {
+      "en": "Phúc, the courier",
+      "vi": "Phúc, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7126,
+     "order": 4,
+     "character": {
+      "en": "Dũng, the captain",
+      "vi": "Dũng, thuyền trưởng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7100,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "tcjQEtMdNZF",
+     "lang": "en",
+     "region": "US",
+     "name": "The Bridge at Dawn | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -4966
+    },
+    {
+     "key": "NhxpEhGPPVV",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Cây Cầu Lúc Bình Minh | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -4956
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 0
+  },
+  {
+   "id": 50275,
+   "title": {
+    "en": "Echo Protocol",
+    "vi": "Giao Thức Vọng"
+   },
+   "overview": {
+    "en": "An astronaut wakes up on day one of a mission she is sure she already finished.",
+    "vi": "Nữ phi hành gia tỉnh dậy vào ngày đầu của nhiệm vụ mà cô chắc chắn mình đã hoàn thành."
+   },
+   "tagline": {
+    "en": "Repeat until done.",
+    "vi": "Lặp lại cho tới khi xong."
+   },
+   "genre_ids": [
+    878,
+    53
+   ],
+   "release_offset_days": -2240,
+   "runtime": 108,
+   "popularity": 80.452,
+   "vote_average": 5.944,
+   "vote_count": 24496,
+   "budget": 3000000,
+   "revenue": 384000000,
+   "original_language": "en",
+   "company_ids": [
+    9302,
+    9303
+   ],
+   "cast": [
+    {
+     "person_id": 7137,
+     "order": 0,
+     "character": {
+      "en": "Dũng, the detective",
+      "vi": "Dũng, thanh tra"
+     }
+    },
+    {
+     "person_id": 7108,
+     "order": 1,
+     "character": {
+      "en": "Brandt, the stranger",
+      "vi": "Brandt, người lạ"
+     }
+    },
+    {
+     "person_id": 7111,
+     "order": 2,
+     "character": {
+      "en": "Dorne, the stranger",
+      "vi": "Dorne, người lạ"
+     }
+    },
+    {
+     "person_id": 7139,
+     "order": 3,
+     "character": {
+      "en": "Hà, the old friend",
+      "vi": "Hà, bạn cũ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7101,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "3nKdY3Tfay2",
+     "lang": "en",
+     "region": "US",
+     "name": "Echo Protocol | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -2270
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 1
+  },
+  {
+   "id": 50282,
+   "title": {
+    "en": "Street Food Kings",
+    "vi": "Vua Ẩm Thực Đường Phố"
+   },
+   "overview": {
+    "en": "A light-hearted look at night markets through the eyes of five fictional food stall owners.",
+    "vi": "Góc nhìn vui vẻ về chợ đêm qua câu chuyện của năm chủ quầy ăn hư cấu."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    99,
+    35
+   ],
+   "release_offset_days": -2779,
+   "runtime": 118,
+   "popularity": 451.224,
+   "vote_average": 7.734,
+   "vote_count": 30136,
+   "budget": 1000000,
+   "revenue": 343000000,
+   "original_language": "en",
+   "company_ids": [
+    9305,
+    9306
+   ],
+   "cast": [
+    {
+     "person_id": 7129,
+     "order": 0,
+     "character": {
+      "en": "Vy, the engineer",
+      "vi": "Vy, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7124,
+     "order": 1,
+     "character": {
+      "en": "Chi, the mother",
+      "vi": "Chi, người mẹ"
+     }
+    },
+    {
+     "person_id": 7133,
+     "order": 2,
+     "character": {
+      "en": "Bảo, the captain",
+      "vi": "Bảo, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7111,
+     "order": 3,
+     "character": {
+      "en": "Dorne, the old friend",
+      "vi": "Dorne, bạn cũ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7102,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "sEnzr4rc_3D",
+     "lang": "en",
+     "region": "US",
+     "name": "Street Food Kings | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -2809
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 2
+  },
+  {
+   "id": 50289,
+   "title": {
+    "en": "Midnight Tailor",
+    "vi": "Thợ May Lúc Nửa Đêm"
+   },
+   "overview": {
+    "en": "A tailor sews clothes that make the wearer briefly invisible, and a thief orders a suit.",
+    "vi": "Người thợ may may những bộ đồ khiến người mặc tàng hình trong chốc lát, và một tên trộm đặt may vest."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    14,
+    9648
+   ],
+   "release_offset_days": -4489,
+   "runtime": 88,
+   "popularity": 525.873,
+   "vote_average": 8.871,
+   "vote_count": 34269,
+   "budget": 0,
+   "revenue": 75000000,
+   "original_language": "vi",
+   "company_ids": [
+    9308,
+    9307
+   ],
+   "cast": [
+    {
+     "person_id": 7134,
+     "order": 0,
+     "character": {
+      "en": "Minh, the detective",
+      "vi": "Minh, thanh tra"
+     }
+    },
+    {
+     "person_id": 7108,
+     "order": 1,
+     "character": {
+      "en": "Brandt, the courier",
+      "vi": "Brandt, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7119,
+     "order": 2,
+     "character": {
+      "en": "Novak, the mother",
+      "vi": "Novak, người mẹ"
+     }
+    },
+    {
+     "person_id": 7115,
+     "order": 3,
+     "character": {
+      "en": "Silva, the teacher",
+      "vi": "Silva, cô giáo"
+     }
+    },
+    {
+     "person_id": 7135,
+     "order": 4,
+     "character": {
+      "en": "Chi, the courier",
+      "vi": "Chi, người giao hàng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7103,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 3
+  },
+  {
+   "id": 50296,
+   "title": {
+    "en": "Thunder Valley",
+    "vi": "Thung Lũng Sấm"
+   },
+   "overview": {
+    "en": "A park ranger and a lost hiker race a landslide down a mountain valley.",
+    "vi": "Một kiểm lâm và người leo núi lạc đường chạy đua với trận sạt lở xuống thung lũng."
+   },
+   "tagline": {
+    "en": "Run downhill. Faster.",
+    "vi": "Chạy xuống núi. Nhanh hơn nữa."
+   },
+   "genre_ids": [
+    28,
+    12
+   ],
+   "release_offset_days": -2523,
+   "runtime": 156,
+   "popularity": 545.761,
+   "vote_average": 6.159,
+   "vote_count": 21490,
+   "budget": 83000000,
+   "revenue": 287000000,
+   "original_language": "en",
+   "company_ids": [
+    9306,
+    9303
+   ],
+   "cast": [
+    {
+     "person_id": 7111,
+     "order": 0,
+     "character": {
+      "en": "Dorne, the detective",
+      "vi": "Dorne, thanh tra"
+     }
+    },
+    {
+     "person_id": 7113,
+     "order": 1,
+     "character": {
+      "en": "Reyes, the old friend",
+      "vi": "Reyes, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7139,
+     "order": 2,
+     "character": {
+      "en": "Hà, the detective",
+      "vi": "Hà, thanh tra"
+     }
+    },
+    {
+     "person_id": 7131,
+     "order": 3,
+     "character": {
+      "en": "An, the old friend",
+      "vi": "An, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7115,
+     "order": 4,
+     "character": {
+      "en": "Silva, the courier",
+      "vi": "Silva, người giao hàng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7104,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "iGyD83CPukk",
+     "lang": "en",
+     "region": "US",
+     "name": "Thunder Valley | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -2553
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 4
+  },
+  {
+   "id": 50303,
+   "title": {
+    "en": "A Letter for Mr. Bao",
+    "vi": "Lá Thư Gửi Ông Bảo"
+   },
+   "overview": {
+    "en": "A postman spends a year delivering letters to a man who never opens his door.",
+    "vi": ""
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    18
+   ],
+   "release_offset_days": -4811,
+   "runtime": 89,
+   "popularity": 336.762,
+   "vote_average": 6.625,
+   "vote_count": 35121,
+   "budget": 2000000,
+   "revenue": 114000000,
+   "original_language": "vi",
+   "company_ids": [
+    9303
+   ],
+   "cast": [
+    {
+     "person_id": 7111,
+     "order": 0,
+     "character": {
+      "en": "Dorne, the captain",
+      "vi": "Dorne, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7110,
+     "order": 1,
+     "character": {
+      "en": "Ruiz, the teacher",
+      "vi": "Ruiz, cô giáo"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 2,
+     "character": {
+      "en": "Holm, the stranger",
+      "vi": "Holm, người lạ"
+     }
+    },
+    {
+     "person_id": 7126,
+     "order": 3,
+     "character": {
+      "en": "Dũng, the captain",
+      "vi": "Dũng, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7133,
+     "order": 4,
+     "character": {
+      "en": "Bảo, the teacher",
+      "vi": "Bảo, cô giáo"
+     }
+    },
+    {
+     "person_id": 7134,
+     "order": 5,
+     "character": {
+      "en": "Minh, the teacher",
+      "vi": "Minh, cô giáo"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7105,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "XtaCEENHZAz",
+     "lang": "en",
+     "region": "US",
+     "name": "A Letter for Mr. Bao | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -4841
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 5
+  },
+  {
+   "id": 50310,
+   "title": {
+    "en": "Ghost Signal",
+    "vi": "Tín Hiệu Ma"
+   },
+   "overview": {
+    "en": "Students fixing an old satellite dish receive a broadcast from their own future.",
+    "vi": "Nhóm sinh viên sửa chảo vệ tinh cũ bắt được chương trình phát từ chính tương lai của họ."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    27,
+    878
+   ],
+   "release_offset_days": -1677,
+   "runtime": 104,
+   "popularity": 203.323,
+   "vote_average": 5.017,
+   "vote_count": 13157,
+   "budget": 3000000,
+   "revenue": 384000000,
+   "original_language": "en",
+   "company_ids": [
+    9301
+   ],
+   "cast": [
+    {
+     "person_id": 7112,
+     "order": 0,
+     "character": {
+      "en": "Hoshino, the stranger",
+      "vi": "Hoshino, người lạ"
+     }
+    },
+    {
+     "person_id": 7115,
+     "order": 1,
+     "character": {
+      "en": "Silva, the mother",
+      "vi": "Silva, người mẹ"
+     }
+    },
+    {
+     "person_id": 7129,
+     "order": 2,
+     "character": {
+      "en": "Vy, the old friend",
+      "vi": "Vy, bạn cũ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7106,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "6kwk-_78-v5",
+     "lang": "en",
+     "region": "US",
+     "name": "Ghost Signal | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -1707
+    },
+    {
+     "key": "E82Hec5fKXM",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Tín Hiệu Ma | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -1697
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 6
+  },
+  {
+   "id": 50317,
+   "title": {
+    "en": "The Last Ferry Home",
+    "vi": "Chuyến Phà Cuối Về Nhà"
+   },
+   "overview": {
+    "en": "On the eve of the new year, strangers share the final ferry crossing and their stories.",
+    "vi": "Đêm giao thừa, những người xa lạ đi chung chuyến phà cuối và kể cho nhau nghe chuyện đời."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    18,
+    10751
+   ],
+   "release_offset_days": -1736,
+   "runtime": 119,
+   "popularity": 767.824,
+   "vote_average": 8.55,
+   "vote_count": 31108,
+   "budget": 82000000,
+   "revenue": 209000000,
+   "original_language": "en",
+   "company_ids": [
+    9301
+   ],
+   "cast": [
+    {
+     "person_id": 7126,
+     "order": 0,
+     "character": {
+      "en": "Dũng, the stranger",
+      "vi": "Dũng, người lạ"
+     }
+    },
+    {
+     "person_id": 7121,
+     "order": 1,
+     "character": {
+      "en": "Phúc, the courier",
+      "vi": "Phúc, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7131,
+     "order": 2,
+     "character": {
+      "en": "An, the stranger",
+      "vi": "An, người lạ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7107,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 7
+  },
+  {
+   "id": 50324,
+   "title": {
+    "en": "Sugarcane Detective",
+    "vi": "Thám Tử Mía Đường"
+   },
+   "overview": {
+    "en": "A juice vendor solves petty crimes at the market using only what she overhears.",
+    "vi": "Cô bán nước mía phá các vụ trộm vặt ở chợ chỉ nhờ những gì nghe lỏm được."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    80,
+    35
+   ],
+   "release_offset_days": -1468,
+   "runtime": 137,
+   "popularity": 407.134,
+   "vote_average": 5.501,
+   "vote_count": 27857,
+   "budget": 0,
+   "revenue": 85000000,
+   "original_language": "en",
+   "company_ids": [
+    9306
+   ],
+   "cast": [
+    {
+     "person_id": 7137,
+     "order": 0,
+     "character": {
+      "en": "Dũng, the engineer",
+      "vi": "Dũng, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7108,
+     "order": 1,
+     "character": {
+      "en": "Brandt, the teacher",
+      "vi": "Brandt, cô giáo"
+     }
+    },
+    {
+     "person_id": 7109,
+     "order": 2,
+     "character": {
+      "en": "Takeda, the courier",
+      "vi": "Takeda, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7135,
+     "order": 3,
+     "character": {
+      "en": "Chi, the teacher",
+      "vi": "Chi, cô giáo"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7100,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "RGx-gpzZ73H",
+     "lang": "en",
+     "region": "US",
+     "name": "Sugarcane Detective | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -1498
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": false,
+   "palette": 0
+  },
+  {
+   "id": 50331,
+   "title": {
+    "en": "Crown of Salt",
+    "vi": "Vương Miện Muối"
+   },
+   "overview": {
+    "en": "A salt farmer’s son must return a stolen crown to a kingdom under the sea.",
+    "vi": "Con trai người làm muối phải trả chiếc vương miện bị đánh cắp về vương quốc dưới biển."
+   },
+   "tagline": {
+    "en": "The sea wants it back.",
+    "vi": "Biển muốn đòi lại."
+   },
+   "genre_ids": [
+    14,
+    12,
+    28
+   ],
+   "release_offset_days": -5921,
+   "runtime": 158,
+   "popularity": 756.281,
+   "vote_average": 8.155,
+   "vote_count": 26065,
+   "budget": 76000000,
+   "revenue": 195000000,
+   "original_language": "vi",
+   "company_ids": [
+    9301,
+    9307
+   ],
+   "cast": [
+    {
+     "person_id": 7133,
+     "order": 0,
+     "character": {
+      "en": "Bảo, the detective",
+      "vi": "Bảo, thanh tra"
+     }
+    },
+    {
+     "person_id": 7132,
+     "order": 1,
+     "character": {
+      "en": "Lan, the old friend",
+      "vi": "Lan, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7110,
+     "order": 2,
+     "character": {
+      "en": "Ruiz, the courier",
+      "vi": "Ruiz, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7111,
+     "order": 3,
+     "character": {
+      "en": "Dorne, the detective",
+      "vi": "Dorne, thanh tra"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7101,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "ivKJKE_svt9",
+     "lang": "en",
+     "region": "US",
+     "name": "Crown of Salt | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -5951
+    },
+    {
+     "key": "ZE_zKPhNibn",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Vương Miện Muối | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -5941
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 1
+  },
+  {
+   "id": 50338,
+   "title": {
+    "en": "Night Shift Symphony",
+    "vi": "Bản Giao Hưởng Ca Đêm"
+   },
+   "overview": {
+    "en": "Hospital workers form an orchestra to play for patients who cannot sleep.",
+    "vi": "Nhân viên bệnh viện lập dàn nhạc chơi cho những bệnh nhân không ngủ được."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    10402,
+    18
+   ],
+   "release_offset_days": -5163,
+   "runtime": 112,
+   "popularity": 516.885,
+   "vote_average": 8.688,
+   "vote_count": 5689,
+   "budget": 11000000,
+   "revenue": 97000000,
+   "original_language": "en",
+   "company_ids": [
+    9307,
+    9302
+   ],
+   "cast": [
+    {
+     "person_id": 7119,
+     "order": 0,
+     "character": {
+      "en": "Novak, the captain",
+      "vi": "Novak, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7118,
+     "order": 1,
+     "character": {
+      "en": "Cole, the stranger",
+      "vi": "Cole, người lạ"
+     }
+    },
+    {
+     "person_id": 7131,
+     "order": 2,
+     "character": {
+      "en": "An, the mother",
+      "vi": "An, người mẹ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7102,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "dGiqSrgG_Vf",
+     "lang": "en",
+     "region": "US",
+     "name": "Night Shift Symphony | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -5193
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 2
+  },
+  {
+   "id": 50345,
+   "title": {
+    "en": "Red Dust Highway",
+    "vi": "Xa Lộ Bụi Đỏ"
+   },
+   "overview": {
+    "en": "Two truck drivers discover their cargo is evidence in a case nobody wants solved.",
+    "vi": "Hai tài xế xe tải phát hiện hàng mình chở là chứng cứ của vụ án mà không ai muốn phá."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    28,
+    80
+   ],
+   "release_offset_days": -5038,
+   "runtime": 131,
+   "popularity": 590.457,
+   "vote_average": 8.618,
+   "vote_count": 23720,
+   "budget": 76000000,
+   "revenue": 93000000,
+   "original_language": "vi",
+   "company_ids": [
+    9308,
+    9301
+   ],
+   "cast": [
+    {
+     "person_id": 7115,
+     "order": 0,
+     "character": {
+      "en": "Silva, the engineer",
+      "vi": "Silva, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 1,
+     "character": {
+      "en": "Holm, the old friend",
+      "vi": "Holm, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7124,
+     "order": 2,
+     "character": {
+      "en": "Chi, the captain",
+      "vi": "Chi, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7137,
+     "order": 3,
+     "character": {
+      "en": "Dũng, the stranger",
+      "vi": "Dũng, người lạ"
+     }
+    },
+    {
+     "person_id": 7127,
+     "order": 4,
+     "character": {
+      "en": "Tùng, the mother",
+      "vi": "Tùng, người mẹ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7103,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 3
+  },
+  {
+   "id": 50352,
+   "title": {
+    "en": "The Gardener of Mars",
+    "vi": "Người Làm Vườn Trên Sao Hỏa"
+   },
+   "overview": {
+    "en": "A botanist and her daughter grow the first tree inside a dome on Mars.",
+    "vi": "Nhà thực vật học và con gái trồng cái cây đầu tiên trong mái vòm trên Sao Hỏa."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    878,
+    10751
+   ],
+   "release_offset_days": -4249,
+   "runtime": 80,
+   "popularity": 291.441,
+   "vote_average": 7.745,
+   "vote_count": 6607,
+   "budget": 31000000,
+   "revenue": 347000000,
+   "original_language": "en",
+   "company_ids": [
+    9301,
+    9302
+   ],
+   "cast": [
+    {
+     "person_id": 7123,
+     "order": 0,
+     "character": {
+      "en": "Quân, the captain",
+      "vi": "Quân, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7119,
+     "order": 1,
+     "character": {
+      "en": "Novak, the mother",
+      "vi": "Novak, người mẹ"
+     }
+    },
+    {
+     "person_id": 7131,
+     "order": 2,
+     "character": {
+      "en": "An, the detective",
+      "vi": "An, thanh tra"
+     }
+    },
+    {
+     "person_id": 7132,
+     "order": 3,
+     "character": {
+      "en": "Lan, the mother",
+      "vi": "Lan, người mẹ"
+     }
+    },
+    {
+     "person_id": 7135,
+     "order": 4,
+     "character": {
+      "en": "Chi, the courier",
+      "vi": "Chi, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7110,
+     "order": 5,
+     "character": {
+      "en": "Ruiz, the captain",
+      "vi": "Ruiz, thuyền trưởng"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7104,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "L3HNmJUdhKR",
+     "lang": "en",
+     "region": "US",
+     "name": "The Gardener of Mars | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -4279
+    },
+    {
+     "key": "_9-gb9DXtc9",
+     "lang": "vi",
+     "region": "VN",
+     "name": "Người Làm Vườn Trên Sao Hỏa | Trailer chính thức",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -4269
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 4
+  },
+  {
+   "id": 50359,
+   "title": {
+    "en": "Fog over Tam Dao",
+    "vi": "Sương Phủ Tam Đảo"
+   },
+   "overview": {
+    "en": "A writer rents a mountain house and finds unsent letters hidden in the walls.",
+    "vi": "Một nhà văn thuê căn nhà trên núi và tìm thấy những lá thư chưa gửi giấu trong tường."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    9648,
+    10749
+   ],
+   "release_offset_days": -4158,
+   "runtime": 107,
+   "popularity": 646.682,
+   "vote_average": 8.793,
+   "vote_count": 14677,
+   "budget": 0,
+   "revenue": 334000000,
+   "original_language": "vi",
+   "company_ids": [
+    9303,
+    9304
+   ],
+   "cast": [
+    {
+     "person_id": 7111,
+     "order": 0,
+     "character": {
+      "en": "Dorne, the old friend",
+      "vi": "Dorne, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 1,
+     "character": {
+      "en": "Holm, the teacher",
+      "vi": "Holm, cô giáo"
+     }
+    },
+    {
+     "person_id": 7135,
+     "order": 2,
+     "character": {
+      "en": "Chi, the courier",
+      "vi": "Chi, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7110,
+     "order": 3,
+     "character": {
+      "en": "Ruiz, the engineer",
+      "vi": "Ruiz, kỹ sư"
+     }
+    },
+    {
+     "person_id": 7127,
+     "order": 4,
+     "character": {
+      "en": "Tùng, the teacher",
+      "vi": "Tùng, cô giáo"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7105,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "mrXVt3-xNJb",
+     "lang": "en",
+     "region": "US",
+     "name": "Fog over Tam Dao | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -4188
+    }
+   ],
+   "has_poster": false,
+   "has_backdrop": true,
+   "palette": 5
+  },
+  {
+   "id": 50366,
+   "title": {
+    "en": "Rooftop Football Club",
+    "vi": "Câu Lạc Bộ Bóng Đá Sân Thượng"
+   },
+   "overview": {
+    "en": "Office workers start a five-a-side team on the roof of their building to save it from demolition.",
+    "vi": "Dân văn phòng lập đội bóng năm người trên sân thượng để cứu tòa nhà khỏi bị phá dỡ."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    35,
+    18
+   ],
+   "release_offset_days": -3130,
+   "runtime": 97,
+   "popularity": 592.707,
+   "vote_average": 8.663,
+   "vote_count": 24883,
+   "budget": 79000000,
+   "revenue": 108000000,
+   "original_language": "en",
+   "company_ids": [
+    9301
+   ],
+   "cast": [
+    {
+     "person_id": 7132,
+     "order": 0,
+     "character": {
+      "en": "Lan, the courier",
+      "vi": "Lan, người giao hàng"
+     }
+    },
+    {
+     "person_id": 7108,
+     "order": 1,
+     "character": {
+      "en": "Brandt, the teacher",
+      "vi": "Brandt, cô giáo"
+     }
+    },
+    {
+     "person_id": 7111,
+     "order": 2,
+     "character": {
+      "en": "Dorne, the captain",
+      "vi": "Dorne, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7118,
+     "order": 3,
+     "character": {
+      "en": "Cole, the mother",
+      "vi": "Cole, người mẹ"
+     }
+    },
+    {
+     "person_id": 7116,
+     "order": 4,
+     "character": {
+      "en": "Arai, the mother",
+      "vi": "Arai, người mẹ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7106,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [
+    {
+     "key": "QDTAf-mkriV",
+     "lang": "en",
+     "region": "US",
+     "name": "Rooftop Football Club | Official Trailer",
+     "type": "Trailer",
+     "official": true,
+     "published_offset_days": -3160
+    }
+   ],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 6
+  },
+  {
+   "id": 50373,
+   "title": {
+    "en": "The Clockmaker’s Promise",
+    "vi": "Lời Hứa Của Thợ Đồng Hồ"
+   },
+   "overview": {
+    "en": "A clockmaker builds a clock that can pause one minute for the person who winds it.",
+    "vi": "Người thợ đồng hồ làm ra chiếc đồng hồ dừng được một phút cho người lên dây."
+   },
+   "tagline": {
+    "en": "",
+    "vi": ""
+   },
+   "genre_ids": [
+    14,
+    18,
+    10751
+   ],
+   "release_offset_days": -5310,
+   "runtime": 144,
+   "popularity": 504.341,
+   "vote_average": 7.599,
+   "vote_count": 20256,
+   "budget": 34000000,
+   "revenue": 343000000,
+   "original_language": "vi",
+   "company_ids": [
+    9302
+   ],
+   "cast": [
+    {
+     "person_id": 7122,
+     "order": 0,
+     "character": {
+      "en": "Bảo, the captain",
+      "vi": "Bảo, thuyền trưởng"
+     }
+    },
+    {
+     "person_id": 7113,
+     "order": 1,
+     "character": {
+      "en": "Reyes, the stranger",
+      "vi": "Reyes, người lạ"
+     }
+    },
+    {
+     "person_id": 7128,
+     "order": 2,
+     "character": {
+      "en": "Hà, the old friend",
+      "vi": "Hà, bạn cũ"
+     }
+    },
+    {
+     "person_id": 7114,
+     "order": 3,
+     "character": {
+      "en": "Holm, the mother",
+      "vi": "Holm, người mẹ"
+     }
+    },
+    {
+     "person_id": 7125,
+     "order": 4,
+     "character": {
+      "en": "Thảo, the stranger",
+      "vi": "Thảo, người lạ"
+     }
+    }
+   ],
+   "crew": [
+    {
+     "person_id": 7107,
+     "job": "Director",
+     "department": "Directing"
+    }
+   ],
+   "videos": [],
+   "has_poster": true,
+   "has_backdrop": true,
+   "palette": 7
+  }
+ ],
+ "people": [
+  {
+   "id": 7100,
+   "name": "Mara Quill",
+   "gender": 2,
+   "known_for_department": "Directing",
+   "birthday": "1995-08-05",
+   "deathday": null,
+   "place_of_birth": "Toronto, Canada",
+   "biography": {
+    "en": "Mara Quill is a fictional film director created for this training API. Born in Toronto, Mara started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Mara Quill là đạo diễn hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Toronto, Mara Quill bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 54.185,
+   "has_profile": true,
+   "palette": 0,
+   "also_known_as": [
+    "MARA QUILL"
+   ]
+  },
+  {
+   "id": 7101,
+   "name": "Theo Lindqvist",
+   "gender": 1,
+   "known_for_department": "Directing",
+   "birthday": "1964-05-05",
+   "deathday": null,
+   "place_of_birth": "Valencia, Spain",
+   "biography": {
+    "en": "Theo Lindqvist is a fictional film director created for this training API. Born in Valencia, Theo started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Theo Lindqvist là đạo diễn hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Valencia, Theo Lindqvist bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 37.973,
+   "has_profile": true,
+   "palette": 1,
+   "also_known_as": [
+    "THEO LINDQVIST"
+   ]
+  },
+  {
+   "id": 7102,
+   "name": "Iris Calloway",
+   "gender": 2,
+   "known_for_department": "Directing",
+   "birthday": "1988-10-12",
+   "deathday": null,
+   "place_of_birth": "Melbourne, Australia",
+   "biography": {
+    "en": "Iris Calloway is a fictional film director created for this training API. Born in Melbourne, Iris started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Iris Calloway là đạo diễn hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Melbourne, Iris Calloway bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 18.084,
+   "has_profile": true,
+   "palette": 2,
+   "also_known_as": [
+    "IRIS CALLOWAY"
+   ]
+  },
+  {
+   "id": 7103,
+   "name": "Rafael Montoya",
+   "gender": 1,
+   "known_for_department": "Directing",
+   "birthday": "1958-07-27",
+   "deathday": null,
+   "place_of_birth": "Melbourne, Australia",
+   "biography": {
+    "en": "Rafael Montoya is a fictional film director created for this training API. Born in Melbourne, Rafael started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Rafael Montoya là đạo diễn hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Melbourne, Rafael Montoya bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 14.433,
+   "has_profile": true,
+   "palette": 3,
+   "also_known_as": [
+    "RAFAEL MONTOYA"
+   ]
+  },
+  {
+   "id": 7104,
+   "name": "Hana Okabe",
+   "gender": 2,
+   "known_for_department": "Directing",
+   "birthday": "1993-09-02",
+   "deathday": null,
+   "place_of_birth": "Toronto, Canada",
+   "biography": {
+    "en": "",
+    "vi": ""
+   },
+   "popularity": 52.722,
+   "has_profile": true,
+   "palette": 4,
+   "also_known_as": [
+    "HANA OKABE"
+   ]
+  },
+  {
+   "id": 7105,
+   "name": "Leo Marchetti",
+   "gender": 1,
+   "known_for_department": "Directing",
+   "birthday": "1962-06-07",
+   "deathday": null,
+   "place_of_birth": "Gothenburg, Sweden",
+   "biography": {
+    "en": "Leo Marchetti is a fictional film director created for this training API. Born in Gothenburg, Leo started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Leo Marchetti là đạo diễn hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Gothenburg, Leo Marchetti bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 53.651,
+   "has_profile": true,
+   "palette": 5,
+   "also_known_as": [
+    "LEO MARCHETTI"
+   ]
+  },
+  {
+   "id": 7106,
+   "name": "Nadia Varga",
+   "gender": 2,
+   "known_for_department": "Directing",
+   "birthday": "2000-10-16",
+   "deathday": null,
+   "place_of_birth": "Toronto, Canada",
+   "biography": {
+    "en": "Nadia Varga is a fictional film director created for this training API. Born in Toronto, Nadia started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Nadia Varga là đạo diễn hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Toronto, Nadia Varga bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 3.449,
+   "has_profile": true,
+   "palette": 6,
+   "also_known_as": [
+    "NADIA VARGA"
+   ]
+  },
+  {
+   "id": 7107,
+   "name": "Owen Pryce",
+   "gender": 1,
+   "known_for_department": "Directing",
+   "birthday": "1967-08-14",
+   "deathday": null,
+   "place_of_birth": "Valencia, Spain",
+   "biography": {
+    "en": "Owen Pryce is a fictional film director created for this training API. Born in Valencia, Owen started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": ""
+   },
+   "popularity": 29.883,
+   "has_profile": true,
+   "palette": 7,
+   "also_known_as": [
+    "OWEN PRYCE"
+   ]
+  },
+  {
+   "id": 7108,
+   "name": "Sofia Brandt",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1992-12-23",
+   "deathday": null,
+   "place_of_birth": "Valencia, Spain",
+   "biography": {
+    "en": "Sofia Brandt is a fictional actor created for this training API. Born in Valencia, Sofia started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Sofia Brandt là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Valencia, Sofia Brandt bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 31.02,
+   "has_profile": true,
+   "palette": 0,
+   "also_known_as": [
+    "SOFIA BRANDT"
+   ]
+  },
+  {
+   "id": 7109,
+   "name": "Kai Takeda",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1973-01-08",
+   "deathday": null,
+   "place_of_birth": "Valencia, Spain",
+   "biography": {
+    "en": "Kai Takeda is a fictional actor created for this training API. Born in Valencia, Kai started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Kai Takeda là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Valencia, Kai Takeda bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 42.563,
+   "has_profile": false,
+   "palette": 1,
+   "also_known_as": [
+    "KAI TAKEDA"
+   ]
+  },
+  {
+   "id": 7110,
+   "name": "Elena Ruiz",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1998-05-13",
+   "deathday": null,
+   "place_of_birth": null,
+   "biography": {
+    "en": "Elena Ruiz is a fictional actor created for this training API. Born in Melbourne, Elena started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Elena Ruiz là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Melbourne, Elena Ruiz bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 51.081,
+   "has_profile": true,
+   "palette": 2,
+   "also_known_as": [
+    "ELENA RUIZ"
+   ]
+  },
+  {
+   "id": 7111,
+   "name": "Felix Dorne",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1958-08-24",
+   "deathday": null,
+   "place_of_birth": "Gothenburg, Sweden",
+   "biography": {
+    "en": "Felix Dorne is a fictional actor created for this training API. Born in Gothenburg, Felix started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Felix Dorne là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Gothenburg, Felix Dorne bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 10.91,
+   "has_profile": true,
+   "palette": 3,
+   "also_known_as": [
+    "FELIX DORNE"
+   ]
+  },
+  {
+   "id": 7112,
+   "name": "Aiko Hoshino",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1965-10-15",
+   "deathday": null,
+   "place_of_birth": "Lyon, France",
+   "biography": {
+    "en": "Aiko Hoshino is a fictional actor created for this training API. Born in Lyon, Aiko started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Aiko Hoshino là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Lyon, Aiko Hoshino bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 5.974,
+   "has_profile": true,
+   "palette": 4,
+   "also_known_as": [
+    "AIKO HOSHINO"
+   ]
+  },
+  {
+   "id": 7113,
+   "name": "Jonah Reyes",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1985-06-21",
+   "deathday": "2055-03-02",
+   "place_of_birth": "Gothenburg, Sweden",
+   "biography": {
+    "en": "",
+    "vi": ""
+   },
+   "popularity": 38.484,
+   "has_profile": true,
+   "palette": 5,
+   "also_known_as": [
+    "JONAH REYES"
+   ]
+  },
+  {
+   "id": 7114,
+   "name": "Greta Holm",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1959-09-14",
+   "deathday": null,
+   "place_of_birth": "Toronto, Canada",
+   "biography": {
+    "en": "Greta Holm is a fictional actor created for this training API. Born in Toronto, Greta started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Greta Holm là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Toronto, Greta Holm bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 46.737,
+   "has_profile": true,
+   "palette": 6,
+   "also_known_as": [
+    "GRETA HOLM"
+   ]
+  },
+  {
+   "id": 7115,
+   "name": "Mateo Silva",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1955-06-25",
+   "deathday": null,
+   "place_of_birth": "Valencia, Spain",
+   "biography": {
+    "en": "Mateo Silva is a fictional actor created for this training API. Born in Valencia, Mateo started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Mateo Silva là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Valencia, Mateo Silva bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 40.121,
+   "has_profile": true,
+   "palette": 7,
+   "also_known_as": [
+    "MATEO SILVA"
+   ]
+  },
+  {
+   "id": 7116,
+   "name": "Yuki Arai",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1999-07-15",
+   "deathday": null,
+   "place_of_birth": "Melbourne, Australia",
+   "biography": {
+    "en": "Yuki Arai is a fictional actor created for this training API. Born in Melbourne, Yuki started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": ""
+   },
+   "popularity": 45.071,
+   "has_profile": true,
+   "palette": 0,
+   "also_known_as": [
+    "YUKI ARAI"
+   ]
+  },
+  {
+   "id": 7117,
+   "name": "Clara Benoit",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1991-08-27",
+   "deathday": null,
+   "place_of_birth": "Valencia, Spain",
+   "biography": {
+    "en": "Clara Benoit is a fictional actor created for this training API. Born in Valencia, Clara started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Clara Benoit là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Valencia, Clara Benoit bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 28.29,
+   "has_profile": true,
+   "palette": 1,
+   "also_known_as": [
+    "CLARA BENOIT"
+   ]
+  },
+  {
+   "id": 7118,
+   "name": "Idris Cole",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1991-05-18",
+   "deathday": null,
+   "place_of_birth": "Osaka, Japan",
+   "biography": {
+    "en": "Idris Cole is a fictional actor created for this training API. Born in Osaka, Idris started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Idris Cole là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Osaka, Idris Cole bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 1.382,
+   "has_profile": true,
+   "palette": 2,
+   "also_known_as": [
+    "IDRIS COLE"
+   ]
+  },
+  {
+   "id": 7119,
+   "name": "Lena Novak",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1980-01-04",
+   "deathday": null,
+   "place_of_birth": "Gothenburg, Sweden",
+   "biography": {
+    "en": "Lena Novak is a fictional actor created for this training API. Born in Gothenburg, Lena started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Lena Novak là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Gothenburg, Lena Novak bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 33.608,
+   "has_profile": false,
+   "palette": 3,
+   "also_known_as": [
+    "LENA NOVAK"
+   ]
+  },
+  {
+   "id": 7120,
+   "name": "Nguyễn An",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1954-11-28",
+   "deathday": null,
+   "place_of_birth": "Đà Nẵng, Việt Nam",
+   "biography": {
+    "en": "Nguyễn An is a fictional actor created for this training API. Born in Đà Nẵng, Nguyễn started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Nguyễn An là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Đà Nẵng, Nguyễn An bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 8.475,
+   "has_profile": true,
+   "palette": 4,
+   "also_known_as": []
+  },
+  {
+   "id": 7121,
+   "name": "Nguyễn Khoa Phúc",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1956-03-21",
+   "deathday": null,
+   "place_of_birth": null,
+   "biography": {
+    "en": "Nguyễn Khoa Phúc is a fictional actor created for this training API. Born in TP. Hồ Chí Minh, Nguyễn started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Nguyễn Khoa Phúc là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại TP. Hồ Chí Minh, Nguyễn Khoa Phúc bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 33.813,
+   "has_profile": true,
+   "palette": 5,
+   "also_known_as": []
+  },
+  {
+   "id": 7122,
+   "name": "Trần Bảo",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "2000-03-26",
+   "deathday": null,
+   "place_of_birth": "Huế, Việt Nam",
+   "biography": {
+    "en": "",
+    "vi": ""
+   },
+   "popularity": 51.466,
+   "has_profile": true,
+   "palette": 6,
+   "also_known_as": []
+  },
+  {
+   "id": 7123,
+   "name": "Trần Lan Quân",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1972-12-04",
+   "deathday": null,
+   "place_of_birth": "Hà Nội, Việt Nam",
+   "biography": {
+    "en": "Trần Lan Quân is a fictional actor created for this training API. Born in Hà Nội, Trần started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Trần Lan Quân là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Hà Nội, Trần Lan Quân bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 48.544,
+   "has_profile": true,
+   "palette": 7,
+   "also_known_as": []
+  },
+  {
+   "id": 7124,
+   "name": "Lê Chi",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1975-03-07",
+   "deathday": null,
+   "place_of_birth": "Hà Nội, Việt Nam",
+   "biography": {
+    "en": "Lê Chi is a fictional actor created for this training API. Born in Hà Nội, Lê started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Lê Chi là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Hà Nội, Lê Chi bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 19.362,
+   "has_profile": true,
+   "palette": 0,
+   "also_known_as": []
+  },
+  {
+   "id": 7125,
+   "name": "Lê Minh Thảo",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1987-03-26",
+   "deathday": null,
+   "place_of_birth": "Huế, Việt Nam",
+   "biography": {
+    "en": "Lê Minh Thảo is a fictional actor created for this training API. Born in Huế, Lê started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": ""
+   },
+   "popularity": 17.832,
+   "has_profile": true,
+   "palette": 1,
+   "also_known_as": []
+  },
+  {
+   "id": 7126,
+   "name": "Phạm Dũng",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1958-09-20",
+   "deathday": null,
+   "place_of_birth": "TP. Hồ Chí Minh, Việt Nam",
+   "biography": {
+    "en": "Phạm Dũng is a fictional actor created for this training API. Born in TP. Hồ Chí Minh, Phạm started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Phạm Dũng là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại TP. Hồ Chí Minh, Phạm Dũng bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 22.92,
+   "has_profile": true,
+   "palette": 2,
+   "also_known_as": []
+  },
+  {
+   "id": 7127,
+   "name": "Phạm Ngọc Tùng",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1954-05-04",
+   "deathday": null,
+   "place_of_birth": "Huế, Việt Nam",
+   "biography": {
+    "en": "Phạm Ngọc Tùng is a fictional actor created for this training API. Born in Huế, Phạm started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Phạm Ngọc Tùng là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Huế, Phạm Ngọc Tùng bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 33.549,
+   "has_profile": true,
+   "palette": 3,
+   "also_known_as": []
+  },
+  {
+   "id": 7128,
+   "name": "Hoàng Hà",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1962-03-10",
+   "deathday": null,
+   "place_of_birth": "Hà Nội, Việt Nam",
+   "biography": {
+    "en": "Hoàng Hà is a fictional actor created for this training API. Born in Hà Nội, Hoàng started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Hoàng Hà là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Hà Nội, Hoàng Hà bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 15.914,
+   "has_profile": true,
+   "palette": 4,
+   "also_known_as": []
+  },
+  {
+   "id": 7129,
+   "name": "Hoàng Phúc Vy",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1987-07-26",
+   "deathday": null,
+   "place_of_birth": "Hà Nội, Việt Nam",
+   "biography": {
+    "en": "Hoàng Phúc Vy is a fictional actor created for this training API. Born in Hà Nội, Hoàng started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Hoàng Phúc Vy là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Hà Nội, Hoàng Phúc Vy bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 4.965,
+   "has_profile": false,
+   "palette": 5,
+   "also_known_as": []
+  },
+  {
+   "id": 7130,
+   "name": "Vũ Khoa",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1990-10-13",
+   "deathday": null,
+   "place_of_birth": "TP. Hồ Chí Minh, Việt Nam",
+   "biography": {
+    "en": "Vũ Khoa is a fictional actor created for this training API. Born in TP. Hồ Chí Minh, Vũ started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Vũ Khoa là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại TP. Hồ Chí Minh, Vũ Khoa bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 40.841,
+   "has_profile": true,
+   "palette": 6,
+   "also_known_as": []
+  },
+  {
+   "id": 7131,
+   "name": "Vũ Quân An",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1967-03-05",
+   "deathday": null,
+   "place_of_birth": "TP. Hồ Chí Minh, Việt Nam",
+   "biography": {
+    "en": "",
+    "vi": ""
+   },
+   "popularity": 43.844,
+   "has_profile": true,
+   "palette": 7,
+   "also_known_as": []
+  },
+  {
+   "id": 7132,
+   "name": "Đặng Lan",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1960-02-14",
+   "deathday": null,
+   "place_of_birth": null,
+   "biography": {
+    "en": "Đặng Lan is a fictional actor created for this training API. Born in Huế, Đặng started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Đặng Lan là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Huế, Đặng Lan bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 13.376,
+   "has_profile": true,
+   "palette": 0,
+   "also_known_as": []
+  },
+  {
+   "id": 7133,
+   "name": "Đặng Thảo Bảo",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1963-02-19",
+   "deathday": null,
+   "place_of_birth": "Hà Nội, Việt Nam",
+   "biography": {
+    "en": "Đặng Thảo Bảo is a fictional actor created for this training API. Born in Hà Nội, Đặng started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Đặng Thảo Bảo là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Hà Nội, Đặng Thảo Bảo bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 20.387,
+   "has_profile": true,
+   "palette": 1,
+   "also_known_as": []
+  },
+  {
+   "id": 7134,
+   "name": "Bùi Minh",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1962-07-10",
+   "deathday": null,
+   "place_of_birth": "TP. Hồ Chí Minh, Việt Nam",
+   "biography": {
+    "en": "Bùi Minh is a fictional actor created for this training API. Born in TP. Hồ Chí Minh, Bùi started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": ""
+   },
+   "popularity": 10.048,
+   "has_profile": true,
+   "palette": 2,
+   "also_known_as": []
+  },
+  {
+   "id": 7135,
+   "name": "Bùi Tùng Chi",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1979-07-20",
+   "deathday": null,
+   "place_of_birth": "Hà Nội, Việt Nam",
+   "biography": {
+    "en": "Bùi Tùng Chi is a fictional actor created for this training API. Born in Hà Nội, Bùi started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Bùi Tùng Chi là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Hà Nội, Bùi Tùng Chi bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 55.743,
+   "has_profile": true,
+   "palette": 3,
+   "also_known_as": []
+  },
+  {
+   "id": 7136,
+   "name": "Đỗ Ngọc",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1952-04-27",
+   "deathday": null,
+   "place_of_birth": "TP. Hồ Chí Minh, Việt Nam",
+   "biography": {
+    "en": "Đỗ Ngọc is a fictional actor created for this training API. Born in TP. Hồ Chí Minh, Đỗ started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Đỗ Ngọc là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại TP. Hồ Chí Minh, Đỗ Ngọc bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 42.739,
+   "has_profile": true,
+   "palette": 4,
+   "also_known_as": []
+  },
+  {
+   "id": 7137,
+   "name": "Đỗ Vy Dũng",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1982-07-02",
+   "deathday": null,
+   "place_of_birth": "Hà Nội, Việt Nam",
+   "biography": {
+    "en": "Đỗ Vy Dũng is a fictional actor created for this training API. Born in Hà Nội, Đỗ started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Đỗ Vy Dũng là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Hà Nội, Đỗ Vy Dũng bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 15.764,
+   "has_profile": true,
+   "palette": 5,
+   "also_known_as": []
+  },
+  {
+   "id": 7138,
+   "name": "Ngô Phúc",
+   "gender": 2,
+   "known_for_department": "Acting",
+   "birthday": "1992-01-20",
+   "deathday": null,
+   "place_of_birth": "Huế, Việt Nam",
+   "biography": {
+    "en": "Ngô Phúc is a fictional actor created for this training API. Born in Huế, Ngô started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Ngô Phúc là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Huế, Ngô Phúc bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 15.194,
+   "has_profile": true,
+   "palette": 6,
+   "also_known_as": []
+  },
+  {
+   "id": 7139,
+   "name": "Ngô An Hà",
+   "gender": 1,
+   "known_for_department": "Acting",
+   "birthday": "1968-09-06",
+   "deathday": null,
+   "place_of_birth": "Đà Nẵng, Việt Nam",
+   "biography": {
+    "en": "Ngô An Hà is a fictional actor created for this training API. Born in Đà Nẵng, Ngô started in theatre before moving to film, and is known for patient, character-driven work.",
+    "vi": "Ngô An Hà là diễn viên hư cấu, được tạo ra cho API luyện tập này. Sinh ra tại Đà Nẵng, Ngô An Hà bắt đầu từ sân khấu rồi mới chuyển sang điện ảnh, nổi tiếng với lối diễn chậm rãi và giàu chiều sâu."
+   },
+   "popularity": 37.593,
+   "has_profile": false,
+   "palette": 7,
+   "also_known_as": []
+  }
+ ],
+ "companies": [
+  {
+   "id": 9301,
+   "name": "Lotus Bay Pictures",
+   "headquarters": "Hà Nội, VN",
+   "origin_country": "VN",
+   "has_logo": true,
+   "palette": 0,
+   "description": "Lotus Bay Pictures is a fictional studio used only in this training API.",
+   "homepage": ""
+  },
+  {
+   "id": 9302,
+   "name": "Paper Crane Animation",
+   "headquarters": "Đà Nẵng, VN",
+   "origin_country": "VN",
+   "has_logo": true,
+   "palette": 1,
+   "description": "",
+   "homepage": ""
+  },
+  {
+   "id": 9303,
+   "name": "Northlight Studio",
+   "headquarters": "Toronto, CA",
+   "origin_country": "CA",
+   "has_logo": true,
+   "palette": 2,
+   "description": "Northlight Studio is a fictional studio used only in this training API.",
+   "homepage": ""
+  },
+  {
+   "id": 9304,
+   "name": "Saigon Night Films",
+   "headquarters": "TP. Hồ Chí Minh, VN",
+   "origin_country": "VN",
+   "has_logo": true,
+   "palette": 3,
+   "description": "Saigon Night Films is a fictional studio used only in this training API.",
+   "homepage": ""
+  },
+  {
+   "id": 9305,
+   "name": "Blue Kettle Productions",
+   "headquarters": "Lyon, FR",
+   "origin_country": "FR",
+   "has_logo": true,
+   "palette": 4,
+   "description": "",
+   "homepage": ""
+  },
+  {
+   "id": 9306,
+   "name": "Harborline Media",
+   "headquarters": "Osaka, JP",
+   "origin_country": "JP",
+   "has_logo": false,
+   "palette": 5,
+   "description": "Harborline Media is a fictional studio used only in this training API.",
+   "homepage": ""
+  },
+  {
+   "id": 9307,
+   "name": "Red Lantern Works",
+   "headquarters": "Huế, VN",
+   "origin_country": "VN",
+   "has_logo": true,
+   "palette": 6,
+   "description": "Red Lantern Works is a fictional studio used only in this training API.",
+   "homepage": ""
+  },
+  {
+   "id": 9308,
+   "name": "Open Field Documentary",
+   "headquarters": "Melbourne, AU",
+   "origin_country": "AU",
+   "has_logo": true,
+   "palette": 7,
+   "description": "",
+   "homepage": ""
+  }
+ ]
+}

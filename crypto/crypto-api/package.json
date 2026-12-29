@@ -1,0 +1,14 @@
+{
+  "name": "crypto-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API giả lập Coinranking (coin hư cấu, giá mô phỏng) cho đề CryptoCurrency, Mock Project React Native",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "start:test": "API_DELAY_MS=0 node server.mjs",
+    "generate-data": "node tools/generate-crypto-data.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

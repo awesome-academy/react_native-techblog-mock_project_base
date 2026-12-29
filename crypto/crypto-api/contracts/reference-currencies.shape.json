@@ -1,0 +1,25 @@
+{
+ "source": "Coinranking API docs, reference-currencies; keys renamed by src/crypto-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.status": "string",
+  "$.data": "object",
+  "$.data.stats": "object",
+  "$.data.stats.total": "number",
+  "$.data.currencies": "array",
+  "$.data.currencies[]": "object",
+  "$.data.currencies[].id": "string",
+  "$.data.currencies[].type": "string",
+  "$.data.currencies[].symbol": "string",
+  "$.data.currencies[].name": "string",
+  "$.data.currencies[].icon": "string",
+  "$.data.currencies[].sign": "string",
+  "$.data.currencies[].unit": "null",
+  "$.pagination": "object",
+  "$.pagination.limit": "number",
+  "$.pagination.hasNextPage": "boolean",
+  "$.pagination.hasPreviousPage": "boolean",
+  "$.pagination.nextCursor": "string",
+  "$.pagination.previousCursor": "null"
+ }
+}

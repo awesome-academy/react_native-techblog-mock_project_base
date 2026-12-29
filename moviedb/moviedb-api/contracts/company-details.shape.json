@@ -1,0 +1,14 @@
+{
+ "source": "TMDB OpenAPI (developer.themoviedb.org) GET /3/company/{company_id}; keys renamed by src/moviedb-response-key-renames.mjs",
+ "shape": {
+  "$": "object",
+  "$.description": "string",
+  "$.headquarters": "string",
+  "$.homepage": "string",
+  "$.id": "number",
+  "$.logo": "string",
+  "$.name": "string",
+  "$.origin_country": "string",
+  "$.parent_company": "null"
+ }
+}

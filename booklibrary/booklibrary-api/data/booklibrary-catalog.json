@@ -1,0 +1,1559 @@
+{
+ "note": "Fictional data for the Mock Project React Native (Book Library). Not Open Library content.",
+ "works": [
+  {
+   "key": "OL770100W",
+   "title": "The Island That Drifted North",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy",
+    "Islands",
+    "Maps"
+   ],
+   "authors": [
+    "OL900100A"
+   ],
+   "first_publish_year": 1994,
+   "description": {
+    "type": "/type/text",
+    "value": "An apprentice cartographer follows a floating island as it breaks away from its archipelago."
+   },
+   "cover": 9900100,
+   "popularity": 1771,
+   "created": "2009-01-01T00:00:00.000"
+  },
+  {
+   "key": "OL770101W",
+   "title": "Sky Lanterns of Ember Bay",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy",
+    "Magic"
+   ],
+   "authors": [
+    "OL900100A"
+   ],
+   "first_publish_year": 1998,
+   "description": "Every lantern released over Ember Bay carries a wish, and one of them answers back.",
+   "cover": 9900101,
+   "popularity": 4961,
+   "created": "2010-02-02T00:00:00.000"
+  },
+  {
+   "key": "OL770102W",
+   "title": "The Salt Crown",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy",
+    "Kings and rulers",
+    "Sea"
+   ],
+   "authors": [
+    "OL900100A"
+   ],
+   "first_publish_year": 2003,
+   "description": "A salt farmer’s son must return a stolen crown to a kingdom beneath the sea.",
+   "cover": 9900102,
+   "popularity": 1440,
+   "created": "2011-03-03T00:00:00.000"
+  },
+  {
+   "key": "OL770103W",
+   "title": "Rồng Mây Trên Đỉnh Tản",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy",
+    "Rồng",
+    "Truyền thuyết"
+   ],
+   "authors": [
+    "OL900101A"
+   ],
+   "first_publish_year": 2015,
+   "description": "Một cậu bé chăn trâu kết bạn với con rồng mây sống trên đỉnh núi Tản.",
+   "cover": 9900103,
+   "popularity": 2078,
+   "created": "2012-04-04T00:00:00.000"
+  },
+  {
+   "key": "OL770104W",
+   "title": "Cánh Cửa Sau Giếng Làng",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy",
+    "Phép thuật"
+   ],
+   "authors": [
+    "OL900101A"
+   ],
+   "first_publish_year": 2019,
+   "description": null,
+   "cover": null,
+   "popularity": 3468,
+   "created": "2013-05-05T00:00:00.000"
+  },
+  {
+   "key": "OL770105W",
+   "title": "The Clockwork Orchard",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy",
+    "Clocks"
+   ],
+   "authors": [
+    "OL900112A"
+   ],
+   "first_publish_year": 2008,
+   "description": {
+    "type": "/type/text",
+    "value": "In an orchard where trees grow gears, a girl searches for the one that keeps time."
+   },
+   "cover": 9900105,
+   "popularity": 1048,
+   "created": "2014-06-06T00:00:00.000"
+  },
+  {
+   "key": "OL770106W",
+   "title": "Owl Post for the Lost",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy",
+    "Owls",
+    "Letters"
+   ],
+   "authors": [
+    "OL900112A",
+    "OL900100A"
+   ],
+   "first_publish_year": 2011,
+   "description": "Owls deliver letters to people who have forgotten their own names.",
+   "cover": 9900106,
+   "popularity": 2024,
+   "created": "2015-07-07T00:00:00.000"
+  },
+  {
+   "key": "OL770107W",
+   "title": "The Last Glass Wizard",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy",
+    "Wizards"
+   ],
+   "authors": [
+    "OL900112A"
+   ],
+   "first_publish_year": 1987,
+   "description": "The last wizard who can shape glass with words takes an unexpected student.",
+   "cover": 9900107,
+   "popularity": 344,
+   "created": "2016-08-08T00:00:00.000"
+  },
+  {
+   "key": "OL770108W",
+   "title": "Mirror Market",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy"
+   ],
+   "authors": [
+    "OL900113A"
+   ],
+   "first_publish_year": 2021,
+   "description": null,
+   "cover": 9900108,
+   "popularity": 1743,
+   "created": "2017-09-09T00:00:00.000"
+  },
+  {
+   "key": "OL770109W",
+   "title": "The Moth Queen’s Riddle",
+   "subject": "fantasy",
+   "subjects": [
+    "Fantasy",
+    "Riddles"
+   ],
+   "authors": [
+    "OL900100A"
+   ],
+   "first_publish_year": 2010,
+   "description": "Three riddles stand between a thief and the Moth Queen’s library.",
+   "cover": 9900109,
+   "popularity": 4565,
+   "created": "2018-10-10T00:00:00.000"
+  },
+  {
+   "key": "OL770110W",
+   "title": "Why the Sky Is Not Always Blue",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Light",
+    "Atmosphere"
+   ],
+   "authors": [
+    "OL900102A"
+   ],
+   "first_publish_year": 1979,
+   "description": "A friendly tour of light, colour and the atmosphere for curious readers.",
+   "cover": 9900110,
+   "popularity": 2465,
+   "created": "2019-11-11T00:00:00.000"
+  },
+  {
+   "key": "OL770111W",
+   "title": "Small Machines, Big Ideas",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Machines",
+    "Engineering"
+   ],
+   "authors": [
+    "OL900106A"
+   ],
+   "first_publish_year": 2005,
+   "description": {
+    "type": "/type/text",
+    "value": "How levers, pulleys and gears changed the way people work."
+   },
+   "cover": 9900111,
+   "popularity": 398,
+   "created": "2020-12-12T00:00:00.000"
+  },
+  {
+   "key": "OL770112W",
+   "title": "Vũ Trụ Trong Một Hạt Cát",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Vật lý"
+   ],
+   "authors": [
+    "OL900110A"
+   ],
+   "first_publish_year": 2017,
+   "description": "Sách khoa học thường thức giải thích nguyên tử, ngôi sao và mọi thứ ở giữa.",
+   "cover": 9900112,
+   "popularity": 2060,
+   "created": "2021-01-13T00:00:00.000"
+  },
+  {
+   "key": "OL770113W",
+   "title": "The Patient Telescope",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Astronomy"
+   ],
+   "authors": [
+    "OL900114A"
+   ],
+   "first_publish_year": 2012,
+   "description": "An astronomer’s notebook from a year of watching the same patch of sky.",
+   "cover": 9900113,
+   "popularity": 3398,
+   "created": "2022-02-14T00:00:00.000"
+  },
+  {
+   "key": "OL770114W",
+   "title": "Bridges That Breathe",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Bridges",
+    "Engineering"
+   ],
+   "authors": [
+    "OL900106A"
+   ],
+   "first_publish_year": 2014,
+   "description": null,
+   "cover": 9900114,
+   "popularity": 2823,
+   "created": "2023-03-15T00:00:00.000"
+  },
+  {
+   "key": "OL770115W",
+   "title": "Rivers of Electricity",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Electricity"
+   ],
+   "authors": [
+    "OL900102A"
+   ],
+   "first_publish_year": 1985,
+   "description": "From lightning to power grids: the story of electric current.",
+   "cover": null,
+   "popularity": 4727,
+   "created": "2009-04-16T00:00:00.000"
+  },
+  {
+   "key": "OL770116W",
+   "title": "Tiny Worlds Under the Microscope",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Microscopy",
+    "Biology"
+   ],
+   "authors": [
+    "OL900114A",
+    "OL900102A"
+   ],
+   "first_publish_year": 2001,
+   "description": {
+    "type": "/type/text",
+    "value": "A guided look at cells, crystals and creatures too small to see."
+   },
+   "cover": 9900116,
+   "popularity": 3475,
+   "created": "2010-05-17T00:00:00.000"
+  },
+  {
+   "key": "OL770117W",
+   "title": "Khí Hậu Kể Chuyện",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Khí hậu"
+   ],
+   "authors": [
+    "OL900110A"
+   ],
+   "first_publish_year": 2022,
+   "description": "Những câu chuyện ngắn giải thích biến đổi khí hậu cho học sinh trung học.",
+   "cover": 9900117,
+   "popularity": 1930,
+   "created": "2011-06-18T00:00:00.000"
+  },
+  {
+   "key": "OL770118W",
+   "title": "The Weight of Air",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Weather"
+   ],
+   "authors": [
+    "OL900106A"
+   ],
+   "first_publish_year": 1997,
+   "description": "Pressure, weather and the invisible ocean we live inside.",
+   "cover": 9900118,
+   "popularity": 244,
+   "created": "2012-07-19T00:00:00.000"
+  },
+  {
+   "key": "OL770119W",
+   "title": "Codes Before Computers",
+   "subject": "science",
+   "subjects": [
+    "Science",
+    "Cryptography"
+   ],
+   "authors": [
+    "OL900103A"
+   ],
+   "first_publish_year": 2016,
+   "description": null,
+   "cover": 9900119,
+   "popularity": 2288,
+   "created": "2013-08-20T00:00:00.000"
+  },
+  {
+   "key": "OL770120W",
+   "title": "Thương Cảng Hội An Thế Kỷ XVII",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "Thương mại",
+    "Hội An"
+   ],
+   "authors": [
+    "OL900104A"
+   ],
+   "first_publish_year": 1998,
+   "description": "Khảo cứu hư cấu về đời sống buôn bán ở một thương cảng miền Trung.",
+   "cover": 9900120,
+   "popularity": 4307,
+   "created": "2014-09-21T00:00:00.000"
+  },
+  {
+   "key": "OL770121W",
+   "title": "The Spice Ledgers",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "Trade routes"
+   ],
+   "authors": [
+    "OL900111A"
+   ],
+   "first_publish_year": 2009,
+   "description": {
+    "type": "/type/text",
+    "value": "Merchant account books reveal how spices crossed three oceans."
+   },
+   "cover": 9900121,
+   "popularity": 368,
+   "created": "2015-10-22T00:00:00.000"
+  },
+  {
+   "key": "OL770122W",
+   "title": "Roads of Salt and Silk",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "Trade routes",
+    "Silk"
+   ],
+   "authors": [
+    "OL900111A"
+   ],
+   "first_publish_year": 2013,
+   "description": "A history of the overland routes that carried salt, silk and stories.",
+   "cover": 9900122,
+   "popularity": 1984,
+   "created": "2016-11-23T00:00:00.000"
+  },
+  {
+   "key": "OL770123W",
+   "title": "The Clockmakers of Old Prague",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "Guilds"
+   ],
+   "authors": [
+    "OL900108A"
+   ],
+   "first_publish_year": 1921,
+   "description": "A fictional chronicle of the guild that kept a city’s clocks.",
+   "cover": null,
+   "popularity": 1497,
+   "created": "2017-12-24T00:00:00.000"
+  },
+  {
+   "key": "OL770124W",
+   "title": "Những Người Giữ Đèn Biển",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "Hải đăng"
+   ],
+   "authors": [
+    "OL900104A",
+    "OL900115A"
+   ],
+   "first_publish_year": 2006,
+   "description": null,
+   "cover": 9900124,
+   "popularity": 775,
+   "created": "2018-01-25T00:00:00.000"
+  },
+  {
+   "key": "OL770125W",
+   "title": "Letters from the Northern Front",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "War",
+    "Letters"
+   ],
+   "authors": [
+    "OL900108A"
+   ],
+   "first_publish_year": 1934,
+   "description": "Collected fictional letters from soldiers in a long winter campaign.",
+   "cover": 9900125,
+   "popularity": 567,
+   "created": "2019-02-26T00:00:00.000"
+  },
+  {
+   "key": "OL770126W",
+   "title": "A Short History of Bridges",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "Bridges",
+    "Engineering",
+    "Rivers",
+    "Architecture",
+    "Ancient history",
+    "Roman roads",
+    "Stone",
+    "Iron"
+   ],
+   "authors": [
+    "OL900111A",
+    "OL900106A",
+    "OL900102A",
+    "OL900114A"
+   ],
+   "first_publish_year": 2018,
+   "description": "Five thousand years of crossing rivers, told by four fictional authors.",
+   "cover": 9900126,
+   "popularity": 32,
+   "created": "2020-03-27T00:00:00.000"
+  },
+  {
+   "key": "OL770127W",
+   "title": "The Queen Who Counted Stars",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "Queens",
+    "Astronomy"
+   ],
+   "authors": [
+    "OL900109A"
+   ],
+   "first_publish_year": 2020,
+   "description": {
+    "type": "/type/text",
+    "value": "The life of a fictional queen who funded the first observatory in her kingdom."
+   },
+   "cover": 9900127,
+   "popularity": 2317,
+   "created": "2021-04-01T00:00:00.000"
+  },
+  {
+   "key": "OL770128W",
+   "title": "Ghi Chép Về Làng Gốm",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "Gốm"
+   ],
+   "authors": [
+    "OL900115A"
+   ],
+   "first_publish_year": 1995,
+   "description": "Ghi chép về nghề gốm qua bốn thế hệ ở một làng ven sông.",
+   "cover": 9900128,
+   "popularity": 1454,
+   "created": "2022-05-02T00:00:00.000"
+  },
+  {
+   "key": "OL770129W",
+   "title": "Maps That Lied",
+   "subject": "history",
+   "subjects": [
+    "History",
+    "Maps"
+   ],
+   "authors": [
+    "OL900103A"
+   ],
+   "first_publish_year": 2011,
+   "description": "Famous fictional maps that showed places that never existed.",
+   "cover": 9900129,
+   "popularity": 3973,
+   "created": "2023-06-03T00:00:00.000"
+  },
+  {
+   "key": "OL770130W",
+   "title": "Summer at Harbour Lane",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Love stories",
+    "Summer"
+   ],
+   "authors": [
+    "OL900105A"
+   ],
+   "first_publish_year": 2004,
+   "description": "A pastry chef and a ferry captain share one summer on Harbour Lane.",
+   "cover": 9900130,
+   "popularity": 4569,
+   "created": "2009-07-04T00:00:00.000"
+  },
+  {
+   "key": "OL770131W",
+   "title": "The Letters We Kept",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Letters"
+   ],
+   "authors": [
+    "OL900105A"
+   ],
+   "first_publish_year": 2009,
+   "description": {
+    "type": "/type/text",
+    "value": "Two pen pals finally meet after thirty years of letters."
+   },
+   "cover": 9900131,
+   "popularity": 3764,
+   "created": "2010-08-05T00:00:00.000"
+  },
+  {
+   "key": "OL770132W",
+   "title": "Mưa Tháng Bảy",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Tình yêu"
+   ],
+   "authors": [
+    "OL900107A"
+   ],
+   "first_publish_year": 2016,
+   "description": "Chuyện tình của hai người gặp nhau dưới mái hiên trong một chiều mưa tháng bảy.",
+   "cover": 9900132,
+   "popularity": 3998,
+   "created": "2011-09-06T00:00:00.000"
+  },
+  {
+   "key": "OL770133W",
+   "title": "A Lighthouse for Two",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Lighthouses"
+   ],
+   "authors": [
+    "OL900105A"
+   ],
+   "first_publish_year": 2014,
+   "description": "Two strangers inherit the same lighthouse.",
+   "cover": 9900133,
+   "popularity": 1527,
+   "created": "2012-10-07T00:00:00.000"
+  },
+  {
+   "key": "OL770134W",
+   "title": "Ga Cuối Đường Ray",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Tàu hỏa"
+   ],
+   "authors": [
+    "OL900107A",
+    "OL900113A"
+   ],
+   "first_publish_year": 2019,
+   "description": null,
+   "cover": 9900134,
+   "popularity": 1926,
+   "created": "2013-11-08T00:00:00.000"
+  },
+  {
+   "key": "OL770135W",
+   "title": "The Bookshop on Willow Street",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Bookstores"
+   ],
+   "authors": [
+    "OL900109A"
+   ],
+   "first_publish_year": 2018,
+   "description": "A bookseller leaves notes in books for a reader she has never met.",
+   "cover": 9900135,
+   "popularity": 1241,
+   "created": "2014-12-09T00:00:00.000"
+  },
+  {
+   "key": "OL770136W",
+   "title": "Coffee at Seven",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Coffee"
+   ],
+   "authors": [
+    "OL900113A"
+   ],
+   "first_publish_year": 2022,
+   "description": "Two neighbours meet every morning at the same café table.",
+   "cover": null,
+   "popularity": 2163,
+   "created": "2015-01-10T00:00:00.000"
+  },
+  {
+   "key": "OL770137W",
+   "title": "Hẹn Em Ở Đà Lạt",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Đà Lạt"
+   ],
+   "authors": [
+    "OL900107A"
+   ],
+   "first_publish_year": 2012,
+   "description": "Một lời hẹn ở Đà Lạt kéo dài mười năm.",
+   "cover": 9900137,
+   "popularity": 2061,
+   "created": "2016-02-11T00:00:00.000"
+  },
+  {
+   "key": "OL770138W",
+   "title": "The Second Spring",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Gardens"
+   ],
+   "authors": [
+    "OL900105A"
+   ],
+   "first_publish_year": 1999,
+   "description": "Two widowed gardeners compete at the village flower show.",
+   "cover": 9900138,
+   "popularity": 3425,
+   "created": "2017-03-12T00:00:00.000"
+  },
+  {
+   "key": "OL770139W",
+   "title": "Postcards from Nowhere",
+   "subject": "romance",
+   "subjects": [
+    "Romance",
+    "Postcards"
+   ],
+   "authors": [
+    "OL900109A",
+    "OL900105A"
+   ],
+   "first_publish_year": 2023,
+   "description": {
+    "type": "/type/text",
+    "value": "Postcards with no return address start arriving at a flower shop."
+   },
+   "cover": 9900139,
+   "popularity": 1615,
+   "created": "2018-04-13T00:00:00.000"
+  }
+ ],
+ "authors": [
+  {
+   "key": "OL900100A",
+   "name": "Lena Marwick",
+   "birth_date": "12 March 1961",
+   "death_date": null,
+   "bio": {
+    "type": "/type/text",
+    "value": "Lena Marwick writes long fantasy sagas set on floating islands. A fictional author created for the Sun* training API."
+   },
+   "photo": 8800100
+  },
+  {
+   "key": "OL900101A",
+   "name": "Trần Minh Khuê",
+   "birth_date": "1978",
+   "death_date": null,
+   "bio": "Nhà văn hư cấu chuyên viết truyện giả tưởng lấy cảm hứng từ truyền thuyết Việt Nam.",
+   "photo": 8800101
+  },
+  {
+   "key": "OL900102A",
+   "name": "Oskar Feld",
+   "birth_date": "1940",
+   "death_date": "2011",
+   "bio": "Oskar Feld was a fictional physicist who wrote popular science for young readers.",
+   "photo": 8800102
+  },
+  {
+   "key": "OL900103A",
+   "name": "Priya Anand",
+   "birth_date": "June 4, 1983",
+   "death_date": null,
+   "bio": null,
+   "photo": null
+  },
+  {
+   "key": "OL900104A",
+   "name": "Nguyễn Hải Đăng",
+   "birth_date": "02/09/1955",
+   "death_date": "2020",
+   "bio": "Nhà sử học hư cấu, viết về đời sống thương cảng miền Trung.",
+   "photo": 8800104
+  },
+  {
+   "key": "OL900105A",
+   "name": "Margot Ellery",
+   "birth_date": "1972",
+   "death_date": null,
+   "bio": "Margot Ellery writes quiet romance novels set in harbour towns.",
+   "photo": 8800105
+  },
+  {
+   "key": "OL900106A",
+   "name": "Kenji Aoyama",
+   "birth_date": "1969",
+   "death_date": null,
+   "bio": {
+    "type": "/type/text",
+    "value": "A fictional engineer and science writer."
+   },
+   "photo": 8800106
+  },
+  {
+   "key": "OL900107A",
+   "name": "Phạm Thu Trang",
+   "birth_date": "1990",
+   "death_date": null,
+   "bio": "Tác giả hư cấu của nhiều truyện tình cảm ngắn.",
+   "photo": 8800107
+  },
+  {
+   "key": "OL900108A",
+   "name": "Elias Brandt",
+   "birth_date": "c. 1890",
+   "death_date": "c. 1950",
+   "bio": "Elias Brandt is a fictional nineteenth-century historian.",
+   "photo": null
+  },
+  {
+   "key": "OL900109A",
+   "name": "Sofia Lindgren",
+   "birth_date": "1987",
+   "death_date": null,
+   "bio": null,
+   "photo": 8800109
+  },
+  {
+   "key": "OL900110A",
+   "name": "Hoàng Gia Bảo",
+   "birth_date": "1985",
+   "death_date": null,
+   "bio": "Tác giả hư cấu viết khoa học thường thức cho học sinh.",
+   "photo": 8800110
+  },
+  {
+   "key": "OL900111A",
+   "name": "Amara Okoye",
+   "birth_date": "1976",
+   "death_date": null,
+   "bio": "A fictional historian of trade routes.",
+   "photo": 8800111
+  },
+  {
+   "key": "OL900112A",
+   "name": "Victor Hale",
+   "birth_date": "1958",
+   "death_date": null,
+   "bio": {
+    "type": "/type/text",
+    "value": "Victor Hale writes fantasy for children."
+   },
+   "photo": 8800112
+  },
+  {
+   "key": "OL900113A",
+   "name": "Lê Thanh Hà",
+   "birth_date": "1993",
+   "death_date": null,
+   "bio": "Nhà văn trẻ hư cấu, viết tiểu thuyết lãng mạn.",
+   "photo": null
+  },
+  {
+   "key": "OL900114A",
+   "name": "Clara Voss",
+   "birth_date": "1966",
+   "death_date": null,
+   "bio": "A fictional astronomer and author.",
+   "photo": 8800114
+  },
+  {
+   "key": "OL900115A",
+   "name": "Đỗ Quốc Việt",
+   "birth_date": "1949",
+   "death_date": "2018",
+   "bio": null,
+   "photo": 8800115
+  }
+ ],
+ "editions": [
+  {
+   "key": "OL660101M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North",
+   "publishers": [
+    "Harbour Light Press"
+   ],
+   "publish_date": "March 1994",
+   "number_of_pages": 380,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700101,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660102M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North",
+   "publishers": [
+    "NXB Mây Trắng"
+   ],
+   "publish_date": "1998",
+   "number_of_pages": 221,
+   "languages": [
+    "eng"
+   ],
+   "cover": null,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660103M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "1998",
+   "number_of_pages": 273,
+   "languages": [
+    "fre"
+   ],
+   "cover": 7700103,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660104M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North (Anniversary edition)",
+   "publishers": [
+    "Northwind Books"
+   ],
+   "publish_date": "Tháng 6, 2000",
+   "number_of_pages": 502,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700104,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660105M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "1998-05-01",
+   "number_of_pages": null,
+   "languages": [
+    "eng"
+   ],
+   "cover": null,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660106M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North",
+   "publishers": [],
+   "publish_date": "2009",
+   "number_of_pages": 293,
+   "languages": [
+    "fre"
+   ],
+   "cover": 7700106,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660107M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "c2006",
+   "number_of_pages": 495,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700107,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660108M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North (Anniversary edition)",
+   "publishers": [
+    "Northwind Books"
+   ],
+   "publish_date": "2015-05-01",
+   "number_of_pages": 217,
+   "languages": [
+    "eng"
+   ],
+   "cover": null,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660109M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North",
+   "publishers": [
+    "Harbour Light Press"
+   ],
+   "publish_date": "2002-05-01",
+   "number_of_pages": 372,
+   "languages": [
+    "fre"
+   ],
+   "cover": 7700109,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660110M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North",
+   "publishers": [
+    "Northwind Books"
+   ],
+   "publish_date": "2003-05-01",
+   "number_of_pages": null,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700110,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660111M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North",
+   "publishers": [
+    "Lotus Leaf Publishing"
+   ],
+   "publish_date": "2024",
+   "number_of_pages": 253,
+   "languages": [
+    "eng"
+   ],
+   "cover": null,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660112M",
+   "work": "OL770100W",
+   "title": "The Island That Drifted North (Anniversary edition)",
+   "publishers": [],
+   "publish_date": "2016-05-01",
+   "number_of_pages": 207,
+   "languages": [
+    "fre"
+   ],
+   "cover": 7700112,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660113M",
+   "work": "OL770101W",
+   "title": "Sky Lanterns of Ember Bay",
+   "publishers": [
+    "Lotus Leaf Publishing"
+   ],
+   "publish_date": "1998-05-01",
+   "number_of_pages": 238,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700113,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660114M",
+   "work": "OL770102W",
+   "title": "The Salt Crown",
+   "publishers": [
+    "Lotus Leaf Publishing"
+   ],
+   "publish_date": "Tháng 6, 2003",
+   "number_of_pages": 323,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700114,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660115M",
+   "work": "OL770103W",
+   "title": "Rồng Mây Trên Đỉnh Tản",
+   "publishers": [
+    "NXB Mây Trắng"
+   ],
+   "publish_date": "Tháng 6, 2015",
+   "number_of_pages": 225,
+   "languages": [
+    "vie"
+   ],
+   "cover": 7700115,
+   "authors": [
+    "OL900101A"
+   ]
+  },
+  {
+   "key": "OL660116M",
+   "work": "OL770104W",
+   "title": "Cánh Cửa Sau Giếng Làng",
+   "publishers": [
+    "Northwind Books"
+   ],
+   "publish_date": "March 2019",
+   "number_of_pages": 538,
+   "languages": [
+    "vie"
+   ],
+   "cover": null,
+   "authors": [
+    "OL900101A"
+   ]
+  },
+  {
+   "key": "OL660117M",
+   "work": "OL770105W",
+   "title": "The Clockwork Orchard",
+   "publishers": [
+    "Northwind Books"
+   ],
+   "publish_date": "March 2008",
+   "number_of_pages": 98,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700117,
+   "authors": [
+    "OL900112A"
+   ]
+  },
+  {
+   "key": "OL660118M",
+   "work": "OL770106W",
+   "title": "Owl Post for the Lost",
+   "publishers": [
+    "Harbour Light Press"
+   ],
+   "publish_date": "2011",
+   "number_of_pages": 505,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700118,
+   "authors": [
+    "OL900112A",
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660119M",
+   "work": "OL770107W",
+   "title": "The Last Glass Wizard",
+   "publishers": [
+    "Northwind Books"
+   ],
+   "publish_date": "c1987",
+   "number_of_pages": 303,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700119,
+   "authors": [
+    "OL900112A"
+   ]
+  },
+  {
+   "key": "OL660120M",
+   "work": "OL770108W",
+   "title": "Mirror Market",
+   "publishers": [
+    "NXB Mây Trắng"
+   ],
+   "publish_date": "March 2021",
+   "number_of_pages": 601,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700120,
+   "authors": [
+    "OL900113A"
+   ]
+  },
+  {
+   "key": "OL660121M",
+   "work": "OL770109W",
+   "title": "The Moth Queen’s Riddle",
+   "publishers": [
+    "NXB Sông Hồng"
+   ],
+   "publish_date": "c2010",
+   "number_of_pages": 557,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700121,
+   "authors": [
+    "OL900100A"
+   ]
+  },
+  {
+   "key": "OL660122M",
+   "work": "OL770110W",
+   "title": "Why the Sky Is Not Always Blue",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "Tháng 6, 1979",
+   "number_of_pages": 149,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700122,
+   "authors": [
+    "OL900102A"
+   ]
+  },
+  {
+   "key": "OL660123M",
+   "work": "OL770111W",
+   "title": "Small Machines, Big Ideas",
+   "publishers": [
+    "Lotus Leaf Publishing"
+   ],
+   "publish_date": "March 2005",
+   "number_of_pages": 376,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700123,
+   "authors": [
+    "OL900106A"
+   ]
+  },
+  {
+   "key": "OL660124M",
+   "work": "OL770112W",
+   "title": "Vũ Trụ Trong Một Hạt Cát",
+   "publishers": [
+    "NXB Sông Hồng"
+   ],
+   "publish_date": "Tháng 6, 2017",
+   "number_of_pages": 297,
+   "languages": [
+    "vie"
+   ],
+   "cover": 7700124,
+   "authors": [
+    "OL900110A"
+   ]
+  },
+  {
+   "key": "OL660125M",
+   "work": "OL770113W",
+   "title": "The Patient Telescope",
+   "publishers": [
+    "Northwind Books"
+   ],
+   "publish_date": "2012-05-01",
+   "number_of_pages": 304,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700125,
+   "authors": [
+    "OL900114A"
+   ]
+  },
+  {
+   "key": "OL660126M",
+   "work": "OL770114W",
+   "title": "Bridges That Breathe",
+   "publishers": [
+    "Harbour Light Press"
+   ],
+   "publish_date": "c2014",
+   "number_of_pages": 573,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700126,
+   "authors": [
+    "OL900106A"
+   ]
+  },
+  {
+   "key": "OL660127M",
+   "work": "OL770115W",
+   "title": "Rivers of Electricity",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "March 1985",
+   "number_of_pages": 322,
+   "languages": [
+    "eng"
+   ],
+   "cover": null,
+   "authors": [
+    "OL900102A"
+   ]
+  },
+  {
+   "key": "OL660128M",
+   "work": "OL770116W",
+   "title": "Tiny Worlds Under the Microscope",
+   "publishers": [
+    "Harbour Light Press"
+   ],
+   "publish_date": "March 2001",
+   "number_of_pages": 552,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700128,
+   "authors": [
+    "OL900114A",
+    "OL900102A"
+   ]
+  },
+  {
+   "key": "OL660129M",
+   "work": "OL770117W",
+   "title": "Khí Hậu Kể Chuyện",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "2022-05-01",
+   "number_of_pages": 493,
+   "languages": [
+    "vie"
+   ],
+   "cover": 7700129,
+   "authors": [
+    "OL900110A"
+   ]
+  },
+  {
+   "key": "OL660130M",
+   "work": "OL770118W",
+   "title": "The Weight of Air",
+   "publishers": [
+    "Lotus Leaf Publishing"
+   ],
+   "publish_date": "March 1997",
+   "number_of_pages": 609,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700130,
+   "authors": [
+    "OL900106A"
+   ]
+  },
+  {
+   "key": "OL660131M",
+   "work": "OL770119W",
+   "title": "Codes Before Computers",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "March 2016",
+   "number_of_pages": 228,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700131,
+   "authors": [
+    "OL900103A"
+   ]
+  },
+  {
+   "key": "OL660132M",
+   "work": "OL770120W",
+   "title": "Thương Cảng Hội An Thế Kỷ XVII",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "1998-05-01",
+   "number_of_pages": 251,
+   "languages": [
+    "vie"
+   ],
+   "cover": 7700132,
+   "authors": [
+    "OL900104A"
+   ]
+  },
+  {
+   "key": "OL660133M",
+   "work": "OL770121W",
+   "title": "The Spice Ledgers",
+   "publishers": [
+    "Northwind Books"
+   ],
+   "publish_date": "March 2009",
+   "number_of_pages": 575,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700133,
+   "authors": [
+    "OL900111A"
+   ]
+  },
+  {
+   "key": "OL660134M",
+   "work": "OL770122W",
+   "title": "Roads of Salt and Silk",
+   "publishers": [
+    "Harbour Light Press"
+   ],
+   "publish_date": "2013",
+   "number_of_pages": 517,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700134,
+   "authors": [
+    "OL900111A"
+   ]
+  },
+  {
+   "key": "OL660135M",
+   "work": "OL770123W",
+   "title": "The Clockmakers of Old Prague",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "1921-05-01",
+   "number_of_pages": 395,
+   "languages": [
+    "eng"
+   ],
+   "cover": null,
+   "authors": [
+    "OL900108A"
+   ]
+  },
+  {
+   "key": "OL660136M",
+   "work": "OL770124W",
+   "title": "Những Người Giữ Đèn Biển",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "March 2006",
+   "number_of_pages": 124,
+   "languages": [
+    "vie"
+   ],
+   "cover": 7700136,
+   "authors": [
+    "OL900104A",
+    "OL900115A"
+   ]
+  },
+  {
+   "key": "OL660137M",
+   "work": "OL770125W",
+   "title": "Letters from the Northern Front",
+   "publishers": [
+    "NXB Sông Hồng"
+   ],
+   "publish_date": "1934",
+   "number_of_pages": 282,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700137,
+   "authors": [
+    "OL900108A"
+   ]
+  },
+  {
+   "key": "OL660138M",
+   "work": "OL770126W",
+   "title": "A Short History of Bridges",
+   "publishers": [
+    "Lotus Leaf Publishing"
+   ],
+   "publish_date": "Tháng 6, 2018",
+   "number_of_pages": 595,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700138,
+   "authors": [
+    "OL900111A",
+    "OL900106A",
+    "OL900102A",
+    "OL900114A"
+   ]
+  },
+  {
+   "key": "OL660139M",
+   "work": "OL770127W",
+   "title": "The Queen Who Counted Stars",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "2020",
+   "number_of_pages": 597,
+   "languages": [
+    "eng"
+   ],
+   "cover": 7700139,
+   "authors": [
+    "OL900109A"
+   ]
+  },
+  {
+   "key": "OL660140M",
+   "work": "OL770128W",
+   "title": "Ghi Chép Về Làng Gốm",
+   "publishers": [
+    "Paper Kite House"
+   ],
+   "publish_date": "March 1995",
+   "number_of_pages": 431,
+   "languages": [
+    "vie"
+   ],
+   "cover": 7700140,
+   "authors": [
+    "OL900115A"
+   ]
+  }
+ ]
+}
